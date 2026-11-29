@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "speed": 1.15,
+  "guest": "zunko",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！月曜日のニュースの時間なのだ。", "read": "おはようなのだ！げつようびのニュースの時間なのだ。", "face": "smile" },
+      { "who": "zunko", "text": "おはよう、ずんだもん。今週もよろしくね。", "face": "smile" },
+      { "who": "zundamon", "text": "11月30日のニュースは2本なのだ。", "read": "じゅういちがつさんじゅうにちのニュースは、にほんなのだ。" },
+      { "who": "zundamon", "text": "週末で発表が少なかったから、短めなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。Somnium SpaceがDreamportを発表したのだ。", "read": "いっぽんめ。ソムニウムスペースが、ドリームポートを発表したのだ。" },
+      { "who": "zundamon", "text": "PC VRのMODを、仲間と遊べるランチャーなのだ。", "read": "ピーシーブイアールのモッドを、仲間と遊べるランチャーなのだ。" },
+      { "who": "zunko", "text": "MODって、ファンが作ったVR化の改造よね？", "read": "モッドって、ファンが作った、ブイアール化の改造よね？", "face": "look" },
+      { "who": "zundamon", "text": "そうなのだ。自分のアバターのまま入れるのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "友だちと同じMODに、一緒に入ることもできるのだ。", "read": "友だちと同じモッドに、一緒に入ることもできるのだ。" },
+      { "who": "zundamon", "text": "HaloやSkyrimなど、12作品の例を見せていたのだ。", "read": "ヘイローやスカイリムなど、じゅうにさくひんの例を見せていたのだ。" },
+      { "who": "zunko", "text": "ゲーム本体は、自分で持っていないとだめなの？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。提供開始は12月17日の予定なのだ。", "read": "そうなのだ。提供開始は、じゅうにがつじゅうななにちの予定なのだ。" },
+      { "who": "zunko", "text": "みんなで同じゲームに入れるのは楽しそうね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。Sakana AIが上場を目指しているのだ。", "read": "にほんめ。サカナエーアイが、上場を目指しているのだ。" },
+      { "who": "zundamon", "text": "社長がNHKのインタビューで明らかにしたのだ。", "read": "社長が、エヌエイチケーのインタビューで明らかにしたのだ。" },
+      { "who": "zunko", "text": "上場って、いつごろになりそうなの？", "face": "look" },
+      { "who": "zundamon", "text": "早ければ来年を目指している、とのことなのだ。" },
+      { "who": "zundamon", "text": "生成AI専門の会社では、国内初とみられるのだ。", "read": "せいせいエーアイ専門の会社では、国内初とみられるのだ。" },
+      { "who": "zunko", "text": "日本のAIの会社も、どんどん大きくなっているのね。", "read": "日本のエーアイの会社も、どんどん大きくなっているのね。", "face": "surprise" },
+      { "who": "zundamon", "text": "ずんだ餅の会社も、いつか上場したいのだ！", "face": "smile" },
+      { "who": "zunko", "text": "ふふ、まずはずんだ餅をもっと広めないとね。", "face": "smile" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "さそり座", "comment": "やりたいことに一歩近づく日", "lucky": "手帳" },
+        { "rank": 2, "sign": "おうし座", "comment": "友だちとの会話にヒントあり", "lucky": "マグカップ" },
+        { "rank": 3, "sign": "みずがめ座", "comment": "新しい遊びに出会えそう", "lucky": "ゲームのコントローラー" },
+        { "rank": 4, "sign": "しし座", "comment": "朝の準備がうまくいく日", "lucky": "目覚まし時計" },
+        { "rank": 5, "sign": "おとめ座", "comment": "片づけで気分がすっきり", "lucky": "収納ボックス" },
+        { "rank": 6, "sign": "やぎ座", "comment": "コツコツ続けた成果が出る", "lucky": "えんぴつ" },
+        { "rank": 7, "sign": "うお座", "comment": "音楽で気分が上がりそう", "lucky": "ヘッドホン" },
+        { "rank": 8, "sign": "おひつじ座", "comment": "ひと休みで元気が戻る日", "lucky": "温かいお茶" },
+        { "rank": 9, "sign": "ふたご座", "comment": "ていねいな返事が好印象", "lucky": "メモ帳" },
+        { "rank": 10, "sign": "てんびん座", "comment": "早めの行動で余裕が出る", "lucky": "腕時計" },
+        { "rank": 11, "sign": "かに座", "comment": "身近な人の助けがうれしい", "lucky": "ハンカチ" },
+        { "rank": 12, "sign": "いて座", "comment": "ゆっくり進めば大丈夫", "lucky": "ずんだ餅" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、さそり座ですわ。やりたいことに近づけそうです。", "read": "今日のいちいは、さそりざですわ。やりたいことに近づけそうです。", "face": "smile" },
+        { "who": "itako", "text": "2位はおうし座、3位はみずがめ座ですわ。", "read": "にいはおうしざ、さんいはみずがめざですわ。" },
+        { "who": "zundamon", "text": "みずがめ座は、新しい遊びに出会えるのだ？", "read": "みずがめざは、新しい遊びに出会えるのだ？", "face": "surprise" },
+        { "who": "itako", "text": "12位はいて座。ゆっくり進めば大丈夫ですわ。", "read": "じゅうにいは、いてざ。ゆっくり進めば大丈夫ですわ。" },
+        { "who": "zundamon", "text": "ラッキーアイテムはずんだ餅！最高なのだ！", "face": "smile", "style": "あまあま" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "zunko", "text": "今日もありがとう。いい一週間にしようね。", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}

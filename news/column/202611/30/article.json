@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "title": "Somnium SpaceがPC VRのMODランチャー「Dreamport」を発表ほか、今日のニュース2本",
+  "category": "VR機器・技術",
+  "thumb": "",
+  "intro": "週末で発表が少なめのため、今日は2本をお届けします。ソーシャルVR「Somnium Space」が発表した、PC VRのMODを仲間と遊べるランチャー「Dreamport」と、生成AI企業Sakana AIの上場に向けた動きを紹介します。",
+  "items": [
+    {
+      "headline": "Somnium Space、PC VRのMODランチャー「Dreamport」発表",
+      "category": "VR機器・技術",
+      "overview": "ソーシャルVRプラットフォームのSomnium Spaceが、自社イベント「Somnium Connect」で、PC VR向けのMODランチャー「Dreamport」を発表しました。Somnium Spaceの中から、有志が作ったPC VR化MODを探して起動でき、自分のアバターのまま友だちと同じMODに入れる仕組みです。元のゲームはSomnium側では配布せず、遊ぶには各自がゲーム本体を持っている必要があります。正式な提供開始は12月17日の予定です。",
+      "points": [
+        "HaloやSkyrim、GTA Vice Cityなど12作品の対応例を披露",
+        "MODの中でもSomniumのアバターや写真撮影、通話が使える",
+        "Flat2VR Studiosと組んだ有料の対応作品も、12月から順次予定",
+        "PC VR向けで、Meta Questのストアでは提供されていない"
+      ],
+      "sources": [
+        { "name": "Road to VR", "url": "https://roadtovr.com/somnium-space-pc-vr-mod-launcher/" },
+        { "name": "The Ghost Howls", "url": "https://skarredghost.com/2026/11/29/somnium-space-dreamport-vr-mods/" }
+      ]
+    },
+    {
+      "headline": "生成AI企業のSakana AI、早ければ来年の上場を目指す",
+      "category": "AI",
+      "overview": "東京の生成AIスタートアップ、Sakana AIの伊藤錬社長がNHKのインタビューに応じ、株式の上場に向けて準備を進めていることを明らかにしました。早ければ来年の上場を目指すとしています。生成AIを専門に手がける企業の上場は、国内で初めてになるとみられています。上場準備については、11月上旬に日本経済新聞も報じていました。",
+      "points": [
+        "社長自らがインタビューで上場準備を明らかにした",
+        "実現すれば、生成AI専門企業として国内初の上場とみられる",
+        "上場の時期は「早ければ来年」としている"
+      ],
+      "sources": [
+        { "name": "NHKニュース", "url": "https://news.web.nhk/newsweb/na/nd-20261129de83362" },
+        { "name": "日本経済新聞", "url": "https://www.nikkei.com/article/DGXZQOUC067MH0W6A101C2000000/" }
+      ]
+    }
+  ],
+  "outro": "Dreamportは12月17日の提供開始が予定されています。PC VRでMODを遊んでいる人は、続報をチェックしてみてください。"
+}
