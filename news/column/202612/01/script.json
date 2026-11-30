@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-01",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！今日から12月なのだ！", "read": "おはようなのだ！今日から、じゅうにがつなのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "おはようございます。もう年末ですね。", "face": "look" },
+      { "who": "zundamon", "text": "12月1日のVRニュースは3本なのだ。", "read": "じゅうにがつついたちのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの衣装を自動で合わせるツールなのだ。", "read": "いっぽんめ。ブイアールチャットの衣装を、自動で合わせるツールなのだ。" },
+      { "who": "zundamon", "text": "My Fit Dresserのテストが始まったのだ。", "read": "マイフィットドレッサーのテストが、始まったのだ。" },
+      { "who": "kiritan", "text": "対応していない衣装でも、着られるんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。サイズを部位ごとに調整してくれるのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "体が服から突き抜ける所も、見つけて直すのだ。" },
+      { "who": "kiritan", "text": "あの突き抜け、地味に面倒なんですよね。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "テストはDiscordで事前登録した人が参加できるのだ。", "read": "テストは、ディスコードで事前登録した人が参加できるのだ。" },
+      { "who": "zundamon", "text": "正式版は1月中旬の予定なのだ。", "read": "正式版は、いちがつちゅうじゅんの予定なのだ。" },
+      { "who": "kiritan", "text": "着せ替えが手軽になるなら、ちょっと気になります。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。冬にぴったりのワールドの紹介なのだ。", "read": "にほんめ。冬にぴったりのワールドの紹介なのだ。" },
+      { "who": "zundamon", "text": "「青色シャンメリー」という、海の上の家なのだ。" },
+      { "who": "zundamon", "text": "クリスマスのイルミネーションで光っているのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "家ごと光ってるんですか。電気代がすごそう。", "face": "amazement" },
+      { "who": "zundamon", "text": "バーチャルだから心配いらないのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "屋根にはトナカイとソリのライトもあるのだ。" },
+      { "who": "kiritan", "text": "ホームにして、夜にのんびりするのもよさそうです。", "face": "look" },
+      { "who": "zundamon", "text": "ただしPC版で入るワールドなのだ。", "read": "ただし、ピーシー版で入るワールドなのだ。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。Virtual Desktopの新しい版の話なのだ。", "read": "さんぼんめ。バーチャルデスクトップの、新しい版の話なのだ。" },
+      { "who": "zundamon", "text": "Steam Frame用が、12月に出る予定なのだ。", "read": "スチームフレーム用が、じゅうにがつに出る予定なのだ。" },
+      { "who": "kiritan", "text": "PCの画面をワイヤレスで映すアプリですよね。", "read": "ピーシーの画面を、ワイヤレスで映すアプリですよね。", "face": "look" },
+      { "who": "zundamon", "text": "そうなのだ。PC VRのゲームも遊べるのだ。", "read": "そうなのだ。ピーシーブイアールのゲームも遊べるのだ。" },
+      { "who": "zundamon", "text": "モニターをいくつも並べることもできるのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "値段と発売日は、もう決まってるんですか？" },
+      { "who": "zundamon", "text": "まだ発表されていないのだ。続報待ちなのだ。", "face": "surprise" },
+      { "who": "kiritan", "text": "ゲームする方法が増えるのは、素直にうれしいです。", "face": "smile" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "かに座", "comment": "新しい服で気分が明るく", "lucky": "マフラー" },
+        { "rank": 2, "sign": "やぎ座", "comment": "計画どおりに物事が進む", "lucky": "カレンダー" },
+        { "rank": 3, "sign": "ふたご座", "comment": "久しぶりの連絡がうれしい", "lucky": "スマホスタンド" },
+        { "rank": 4, "sign": "さそり座", "comment": "集中力がぐっと高まる日", "lucky": "ノート" },
+        { "rank": 5, "sign": "うお座", "comment": "きれいな景色に癒やされる", "lucky": "カメラ" },
+        { "rank": 6, "sign": "いて座", "comment": "ちょっとした冒険が吉", "lucky": "地図" },
+        { "rank": 7, "sign": "みずがめ座", "comment": "ひらめきをメモしておこう", "lucky": "付箋" },
+        { "rank": 8, "sign": "おとめ座", "comment": "丁寧な作業がほめられる", "lucky": "ボールペン" },
+        { "rank": 9, "sign": "しし座", "comment": "笑顔が人を引きよせる", "lucky": "手鏡" },
+        { "rank": 10, "sign": "おうし座", "comment": "おいしい物で元気チャージ", "lucky": "みかん" },
+        { "rank": 11, "sign": "おひつじ座", "comment": "深呼吸で落ち着いていこう", "lucky": "ブランケット" },
+        { "rank": 12, "sign": "てんびん座", "comment": "休むことも大事な一日", "lucky": "ずんだシェイク" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ。イタコ、よろしくなのだ！", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、かに座ですわ。新しい服で気分が明るくなりそう。", "read": "今日のいちいは、かにざですわ。新しい服で気分が明るくなりそう。", "face": "smile" },
+        { "who": "itako", "text": "2位はやぎ座、3位はふたご座ですわ。", "read": "にいはやぎざ、さんいはふたござですわ。" },
+        { "who": "zundamon", "text": "新しい服なら、さっきの衣装ツールの出番なのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はてんびん座。今日はしっかり休んでくださいね。", "read": "じゅうにいは、てんびんざ。今日はしっかり休んでくださいね。" },
+        { "who": "zundamon", "text": "ラッキーアイテムはずんだシェイク…飲みたいのだ。", "face": "look", "style": "ささやき" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今日もお疲れさまでした。また見てください。", "face": "smile" },
+      { "who": "zundamon", "text": "12月もよろしくなのだ！また明日なのだ！", "read": "じゅうにがつもよろしくなのだ！また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}

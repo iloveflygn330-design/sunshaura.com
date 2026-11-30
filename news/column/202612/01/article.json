@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "title": "VRChat衣装の自動フィッティング「My Fit Dresser」βテスト開始ほか、今日のVRニュース3本",
+  "category": "アバター・制作",
+  "thumb": "",
+  "intro": "12月最初のニュースです。今日は、VRChatの衣装を自分のアバターに自動で合わせるツールのテスト開始、冬のイルミネーションがきれいなVRChatワールド、Steam Frame向けVirtual Desktopの発売予定の3本をお届けします。",
+  "items": [
+    {
+      "headline": "VRChat衣装の自動フィッティングツールがβテスト開始",
+      "category": "アバター・制作",
+      "overview": "トランスコスモスと山九システムが共同開発した、VRChatアバター向け衣装の自動フィッティングツール「My Fit Dresser」のクローズドベータテストが11月30日に始まりました。対応していないアバター用の衣装でも、ブラウザ上で自分のアバターに合わせられるようにするツールです。アバターと衣装の3Dデータを読み込むと、部位ごとのサイズ調整や、体が衣装から突き抜ける部分の検出・補正を行います。正式リリースは2027年1月中旬の予定です。",
+      "points": [
+        "非対応のアバター用衣装も自分のアバターに合わせられる",
+        "3Dプレビューで突き抜け箇所の確認や修正前後の比較ができる",
+        "テスター参加はDiscordでの事前登録が必要",
+        "正式版は単発と月額のプランを予定、価格は発表時に公開"
+      ],
+      "sources": [
+        { "name": "PANORA", "url": "https://panora.tokyo/archives/165221" }
+      ]
+    },
+    {
+      "headline": "冬のイルミネーションが光るワールド「青色シャンメリー」",
+      "category": "ワールド",
+      "overview": "MoguLiveの連載「映えるVRChatワールド」で、ちゅおさんが制作したワールド「青色シャンメリー -Chanmery-」が紹介されました。海の上に建つ灯台のような家を、クリスマスシーズンのイルミネーションで彩ったワールドです。プールにはカメやペンギンなど海の生き物のライト、屋根にはトナカイとソリのライトが飾られています。室内にも動画プレイヤーやデザートカウンター、光る水槽などがあり、ホームワールドにも設定できます。",
+      "points": [
+        "屋外も室内もイルミネーションで写真映えする",
+        "ホームに設定して冬のあいだ過ごす場所にもできる",
+        "PC版での利用が必要なワールド"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/photogenic-vrchat-world-2026-1130/" }
+      ]
+    },
+    {
+      "headline": "Virtual DesktopのSteam Frame版、12月発売予定",
+      "category": "VR機器・技術",
+      "overview": "PCの画面やPC VRゲームをワイヤレスでVRヘッドセットに映すアプリ「Virtual Desktop」の、ValveのヘッドセットSteam Frame向け版のストアページがSteamに公開されました。発売予定は2026年12月で、具体的な日付と価格はまだ公開されていません。PCのデスクトップ操作や動画視聴、PC VRゲームのストリーミング、複数モニターの表示などに対応するとしています。",
+      "points": [
+        "Steam Frame標準の機能に加えて、PC VRを遊ぶ方法がもう1つ増える",
+        "PC VRのストリーミングにはWindows 10/11のVR対応PCが必要",
+        "PCは有線LANで5GHzか6GHzのルーターにつなぐことが推奨されている",
+        "発売日と価格はまだ発表されていない"
+      ],
+      "sources": [
+        { "name": "MIXED", "url": "https://mixed-news.com/en/virtual-desktop-steam-frame-december-pcvr-streaming/" },
+        { "name": "Steam（Virtual Desktop for Steam Frame）", "url": "https://store.steampowered.com/app/4510220/Virtual_Desktop_for_Steam_Frame/" }
+      ]
+    }
+  ],
+  "outro": "衣装の着せ替えがもっと手軽になると、アバター改変の楽しみ方も広がりそうです。今月もよろしくお願いします。"
+}
