@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02",
+  "title": "VRMアバターを顔だけで動かす「Vpoyo」発売ほか、今日のVRニュース3本",
+  "category": "アバター・制作",
+  "thumb": "",
+  "intro": "おはようございます。今日は、VRMアバターを顔のトラッキングだけで動かせる配信向けソフトの話題から始めます。あわせて、12月8日に放送される「VR Games Showcase」の予告と、Meta Horizon+に『Batman: Arkham Shadow』が加わるニュースをお届けします。",
+  "items": [
+    {
+      "headline": "VRMアバターが顔だけで動く配信ソフト「Vpoyo」発売",
+      "category": "アバター・制作",
+      "overview": "VTuber配信向けのトラッキングソフト「Vpoyo」のWindows版が11月25日に発売されました。Webカメラか iPhone の顔トラッキングだけで、VRMアバターの全身を動かせるのが特徴です。歌やゲームなど場面に合わせたポーズ・小物・ライティングのプリセットがあり、OBSへの出力にも対応しています。11月29日のver 1.0.1では、Webカメラでの口の形（あいうえお）の再現や、韓国語・中国語への対応が加わりました。",
+      "points": [
+        "Webカメラだけでも全身のVRMアバターを動かせる",
+        "発売記念価格は12月9日18時まで2,500円（以降3,200円）",
+        "透かし入りの無料体験版で動作を試せる",
+        "楽器のポーズや離席機能などのアップデートを予定"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/vpoyo-monarch-vtuber-tracking-software/" }
+      ]
+    },
+    {
+      "headline": "「VR Games Showcase」12月8日に放送、2027年の注目作が集結",
+      "category": "VR機器・技術",
+      "overview": "VRゲームの新作発表番組「VR Games Showcase」が、12月8日の午前11時（米国太平洋時間）にYouTubeで放送されます。日本時間では12月9日の午前4時です。本編では、Quest・PS VR2・Steam Frame・PC VR向けの20本以上のタイトルが紹介される予定です。本編の20分前には、約10本のインディー作品を紹介する枠もあります。",
+      "points": [
+        "日本時間では12月9日（水）午前4時から放送",
+        "『Into the Dead: Crimson Heights』などの出演が決定",
+        "『Ghosts of Tabor』の開発元がサプライズ発表を予定",
+        "Steam Frame向けタイトルも紹介される"
+      ],
+      "sources": [
+        { "name": "Road to VR", "url": "https://roadtovr.com/vr-games-showcase-dec-26-games-quest-psvr-2-steam-frame/" }
+      ]
+    },
+    {
+      "headline": "『Batman: Arkham Shadow』が12月のHorizon+に登場",
+      "category": "VR機器・技術",
+      "overview": "Metaは、Quest向けのサブスクリプション「Meta Horizon+」の12月のラインナップを発表しました。カタログには、アクションゲーム『Batman: Arkham Shadow』が加わります。このほか『Shop & Stuff: Supermarket Simulator』と『Ghost Town』がカタログに追加され、月替わりで受け取れるゲームは『Kaiju Battle Simulator』と『GORN 2』です。『Gorilla Tag』などの追加アイテムも配布されます。",
+      "points": [
+        "人気作『Batman: Arkham Shadow』がカタログで遊べる",
+        "『GORN 2』など月替わりのゲームも受け取れる",
+        "料金は月7.99ドル・年59.99ドル（米ドル表記）",
+        "1か月の無料体験が用意されている"
+      ],
+      "sources": [
+        { "name": "Meta公式ブログ", "url": "https://www.meta.com/blog/meta-horizon-plus-vr-subscription-service-december-batman-arkham-shadow-shop-and-stuff-ghost-town/" },
+        { "name": "Road to VR", "url": "https://roadtovr.com/batman-arkham-shadow-horizon-plus-quest-3-free-trial/" }
+      ]
+    }
+  ],
+  "outro": "年末に向けて、VRの新作情報も増えてきました。今日も素敵なVRライフを！"
+}

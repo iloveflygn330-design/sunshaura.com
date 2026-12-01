@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "speed": 1.15,
+  "guest": "metan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんなのだ！", "face": "smile" },
+      { "who": "metan", "text": "おはよう。今朝はずいぶん冷えるわね。", "face": "look" },
+      { "who": "zundamon", "text": "12月2日のVRニュースは3本なのだ。", "read": "じゅうにがつふつかのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。配信ソフトのVpoyoが発売されたのだ。", "read": "いっぽんめ。配信ソフトの、ブイポヨが発売されたのだ。" },
+      { "who": "zundamon", "text": "顔の動きだけで、アバターの全身が動くのだ。", "face": "smile" },
+      { "who": "metan", "text": "顔だけで？体はどうやって動かすのよ。", "face": "surprise" },
+      { "who": "zundamon", "text": "歌やゲーム向けのポーズが用意されてるのだ。", "face": "normal" },
+      { "who": "zundamon", "text": "Webカメラで、口の形も合わせてくれるのだ。", "read": "ウェブカメラで、口の形も合わせてくれるのだ。" },
+      { "who": "metan", "text": "で、お値段は？そこが大事なんだけど。", "face": "look" },
+      { "who": "zundamon", "text": "12月9日までは2500円なのだ。", "read": "じゅうにがつここのかまでは、にせんごひゃくえんなのだ。" },
+      { "who": "metan", "text": "無料の体験版から試すことにするわ。", "face": "anger" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。VR Games Showcaseの予告なのだ。", "read": "にほんめ。ブイアールゲームズショーケースの予告なのだ。" },
+      { "who": "zundamon", "text": "VRゲームの新作が、まとめて発表される番組なのだ。", "read": "ブイアールゲームの新作が、まとめて発表される番組なのだ。" },
+      { "who": "metan", "text": "いつ見られるの？", "face": "normal" },
+      { "who": "zundamon", "text": "日本だと12月9日の朝4時からなのだ。", "read": "日本だと、じゅうにがつここのかの、朝よじからなのだ。", "face": "surprise" },
+      { "who": "metan", "text": "朝4時ですって？起きられる気がしないわ。", "read": "朝よじですって？起きられる気がしないわ。", "face": "amazement" },
+      { "who": "zundamon", "text": "20本以上のタイトルが紹介される予定なのだ。", "read": "にじゅっぽん以上のタイトルが、紹介される予定なのだ。" },
+      { "who": "zundamon", "text": "Steam Frame向けのゲームも出るのだ。", "read": "スチームフレーム向けのゲームも出るのだ。", "face": "smile" },
+      { "who": "metan", "text": "どんな新作が出るか、ちょっと気になるわね。", "face": "look" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。Meta Horizon+の12月の話なのだ。", "read": "さんぼんめ。メタホライズンプラスの、じゅうにがつの話なのだ。" },
+      { "who": "zundamon", "text": "バットマンのVRゲームが、カタログに入るのだ。", "read": "バットマンのブイアールゲームが、カタログに入るのだ。", "face": "smile" },
+      { "who": "metan", "text": "サブスクで遊べるってこと？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。GORN 2なども受け取れるのだ。", "read": "そうなのだ。ゴーンツーなども受け取れるのだ。" },
+      { "who": "zundamon", "text": "1か月の無料体験もあるのだ。", "read": "いっかげつの、無料体験もあるのだ。" },
+      { "who": "metan", "text": "無料体験…いい響きね。", "face": "eat", "style": "あまあま" },
+      { "who": "zundamon", "text": "解約の日付は、忘れないようにするのだ。", "face": "look" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "おうし座", "comment": "努力が形になって表れる", "lucky": "手帳" },
+        { "rank": 2, "sign": "いて座", "comment": "新しい趣味に出会えそう", "lucky": "イヤホン" },
+        { "rank": 3, "sign": "うお座", "comment": "やさしい言葉が返ってくる", "lucky": "マグカップ" },
+        { "rank": 4, "sign": "しし座", "comment": "思い切った決断が吉", "lucky": "スニーカー" },
+        { "rank": 5, "sign": "かに座", "comment": "家でのんびりが運気アップ", "lucky": "クッション" },
+        { "rank": 6, "sign": "おとめ座", "comment": "片付けで気分すっきり", "lucky": "収納ボックス" },
+        { "rank": 7, "sign": "ふたご座", "comment": "おしゃべりから名案が出る", "lucky": "メモ帳" },
+        { "rank": 8, "sign": "てんびん座", "comment": "いつもの道で小さな発見", "lucky": "手袋" },
+        { "rank": 9, "sign": "やぎ座", "comment": "ひと息つくと集中できる", "lucky": "緑茶" },
+        { "rank": 10, "sign": "みずがめ座", "comment": "早寝で明日が軽くなる", "lucky": "アイマスク" },
+        { "rank": 11, "sign": "さそり座", "comment": "ゆっくり進めば大丈夫", "lucky": "腕時計" },
+        { "rank": 12, "sign": "おひつじ座", "comment": "温かい飲み物でひと休み", "lucky": "ずんだシェイク" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、おうし座ですわ。努力が実る日です。", "read": "今日のいちいは、おうしざですわ。努力が実る日です。", "face": "smile" },
+        { "who": "itako", "text": "2位はいて座、3位はうお座ですわ。", "read": "にいはいてざ、さんいはうおざですわ。" },
+        { "who": "zundamon", "text": "おうし座のみんな、おめでとうなのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はおひつじ座。温かい飲み物でひと休みを。", "read": "じゅうにいは、おひつじざ。温かい飲み物でひと休みを。" },
+        { "who": "zundamon", "text": "ラッキーアイテムは、ずんだシェイクなのだ！", "face": "surprise" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "metan", "text": "今日はここまでね。付き合ってくれてありがと。", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
