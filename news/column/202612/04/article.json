@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "title": "VketReal冬の街コラボに18店舗が参加ほか、今日のVRニュース4本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "おはようございます。今日は、12月19日・20日に新宿で開かれる「VketReal 2026 Winter」の街コラボ企画の話題から始めます。あわせて、SteamVRのゲームを集めた「VR Forever」フェスティバルの開幕、11月のSteamハードウェア調査でのSteam Frameの伸び、「Walkabout Mini Golf」の新コースのニュースをお届けします。",
+  "items": [
+    {
+      "headline": "VketReal 2026 Winter、街コラボ第3弾に18店舗が参加",
+      "category": "イベント",
+      "overview": "HIKKYは、12月19日・20日に新宿住友ビル三角広場で開く「VketReal 2026 Winter」に合わせた街コラボ企画「街ごとJOIN大作戦！」第3弾の開催を発表しました。新宿13店舗、秋葉原4店舗、渋谷1店舗の計18店舗が参加し、新宿での街コラボは今回が初めてです。飲食店やバー、カラオケなどで、コラボメニューやアバターのイラスト入りカードなどのノベルティが用意されます。多くの店舗では12月5日からコラボが始まります。",
+      "points": [
+        "参加は新宿・秋葉原・渋谷の計18店舗。新宿は初開催",
+        "会計時の合言葉などで、ランダムのノベルティがもらえる店舗も",
+        "有料エリアのリストバンド提示で、割引やドリンクの特典あり",
+        "多くの店舗で12月5日からコラボ開始。内容は店舗ごとに異なる"
+      ],
+      "sources": [
+        {
+          "name": "PANORA",
+          "url": "https://panora.tokyo/archives/165688"
+        }
+      ]
+    },
+    {
+      "headline": "SteamVRのゲーム祭り「VR Forever」が12月9日まで開催",
+      "category": "VR機器・技術",
+      "overview": "VRスタジオのCreatureとパブリッシャーのFuture Friends Gamesが主催する「VR Forever」が、12月3日にSteamで始まりました。主催者によると、約150の開発者による220本以上のVRゲームが参加し、体験版の配信やセールが行われます。主催者は、業界関係者が審査する「VR Forever Awards」の受賞作を、開幕に合わせて発表するとしていました。期間は12月9日までです。",
+      "points": [
+        "220本以上のVRゲームが参加し、体験版やセールがある",
+        "『Half-Life: Alyx』『Gorilla Tag』なども参加作品に含まれる",
+        "アワードは年間最優秀作品やマルチプレイ部門などで選ばれる",
+        "Steam Frame対応の確認済み作品もあるが、全作品ではない"
+      ],
+      "sources": [
+        {
+          "name": "MIXED",
+          "url": "https://mixed-news.com/en/vr-forever-awards-steam-festival-2026-games-december/"
+        },
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/vr-forever-awards-returns-in-december-along-with-a-vr-steam-festival/"
+        }
+      ]
+    },
+    {
+      "headline": "11月のSteam調査、Steam Frameのシェアが8.76%に",
+      "category": "VR機器・技術",
+      "overview": "Valveが公開した2026年11月のSteamハードウェア・ソフトウェア調査で、VRヘッドセットのうちSteam Frameが占める割合は8.76%となり、前月から3.27ポイント増えて5位に入りました。1位はMeta Quest 3（25.80%）、2位はQuest 2（20.54%）で、どちらも割合を下げています。一方、Steamユーザー全体のうちVRヘッドセットを使う人の割合は1.58%で、前月の1.75%から下がりました。",
+      "points": [
+        "Steam FrameはVRヘッドセット中8.76%で5位に上昇",
+        "上位はQuest 3、Quest 2、Quest 3S、Valve Indexの順",
+        "VRユーザーの割合はSteam全体の1.58%で、前月より減少",
+        "調査は回答したPCの集計で、数値は後から修正されることもある"
+      ],
+      "sources": [
+        {
+          "name": "VR.org",
+          "url": "https://vr.org/articles/steam-frame-november-survey-8-76-percent-vr-share-falls-1-58-2026"
+        }
+      ]
+    },
+    {
+      "headline": "Walkabout Mini Golf、バイキングのプール風新コース配信",
+      "category": "VR機器・技術",
+      "overview": "VRミニゴルフゲーム「Walkabout Mini Golf」に、追加コース「Valhalla Splash」が12月3日に登場しました。バイキングが作ったウォーターパークをテーマにしたコースで、2026年最後の追加コースです。コース内には18個の隠しボールがあり、条件を満たすと難しいコースも遊べるようになります。PICO向けには配信されず、PICOで遊べない初めてのコースになりました。",
+      "points": [
+        "Quest、Steam、PS VR2、Galaxy XRで配信。Steam版は4.99ドル",
+        "隠しボール集めや、新しいパターがもらえるやり込み要素あり",
+        "ひつじのショーンのアバター頭部などのセットも同時に追加",
+        "PICO版には新コースが来ないが、既存コースは引き続き遊べる"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/walkabout-mini-golfs-viking-themed-water-park-course-is-out-now/"
+        },
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/5328150/Walkabout_Mini_Golf_Valhalla_Splash/"
+        }
+      ]
+    }
+  ],
+  "outro": "VketRealの街コラボは多くの店舗で12月5日から始まります。週末のお出かけの参考にどうぞ。"
+}

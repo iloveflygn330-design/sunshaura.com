@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-04",
+  "speed": 1.15,
+  "guest": "zunko",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！金曜日のずんだもんなのだ！", "face": "smile" },
+      { "who": "zunko", "text": "おはようございます。今日もよろしくお願いします。", "face": "smile" },
+      { "who": "zundamon", "text": "12月4日のVRニュースは4本なのだ。", "read": "じゅうにがつよっかのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VketRealの街コラボ、第3弾なのだ。", "read": "いっぽんめ。ブイケットリアルの、まちコラボ、だいさんだんなのだ。" },
+      { "who": "zundamon", "text": "12月19日と20日に、新宿で開かれるイベントなのだ。", "read": "じゅうにがつじゅうくにちと、はつかに、しんじゅくで開かれるイベントなのだ。" },
+      { "who": "zunko", "text": "街コラボって、どんなことをするんですか？", "face": "look" },
+      { "who": "zundamon", "text": "まわりのお店で、コラボメニューが食べられるのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "新宿や秋葉原など、全部で18店舗なのだ。", "read": "しんじゅくや、あきはばらなど、ぜんぶで、じゅうはちてんぽなのだ。" },
+      { "who": "zundamon", "text": "合言葉で、ノベルティがもらえるお店もあるのだ。" },
+      { "who": "zunko", "text": "合言葉、ちょっとドキドキしますね。", "face": "smile" },
+      { "who": "zundamon", "text": "多くのお店は、12月5日から始まるのだ。", "read": "多くのお店は、じゅうにがつ、いつかから始まるのだ。" },
+      { "who": "zunko", "text": "ずんだのメニューがあったら、うれしいなあ。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。Steamで「VR Forever」が始まったのだ。", "read": "にほんめ。スチームで、ブイアールフォーエバーが始まったのだ。" },
+      { "who": "zundamon", "text": "220本以上のVRゲームが集まるお祭りなのだ。", "read": "にひゃくにじゅっぽん以上の、ブイアールゲームが集まるお祭りなのだ。", "face": "surprise" },
+      { "who": "zunko", "text": "そんなに！どんなことができるんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "体験版を遊べたり、セールで買えたりするのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "その年のいいゲームを選ぶ、アワードもあるのだ。" },
+      { "who": "zunko", "text": "気になってたゲームを試すチャンスですね。" },
+      { "who": "zundamon", "text": "期間は12月9日までなのだ。", "read": "きかんは、じゅうにがつここのかまでなのだ。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。11月のSteamの調査結果なのだ。", "read": "さんぼんめ。じゅういちがつの、スチームの調査結果なのだ。" },
+      { "who": "zundamon", "text": "Steam Frameが、VR機器の8.76%になったのだ。", "read": "スチームフレームが、ブイアールききの、はってんななろくパーセントになったのだ。" },
+      { "who": "zunko", "text": "それって、多いほうなんですか？", "face": "look" },
+      { "who": "zundamon", "text": "前の月より増えて、5位に上がったのだ。", "read": "前の月より増えて、ごいに上がったのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "1位はQuest 3で、2位はQuest 2なのだ。", "read": "いちいは、クエストスリーで、にいは、クエストツーなのだ。" },
+      { "who": "zundamon", "text": "でもVRを使う人の割合は、少し減ったのだ。", "read": "でも、ブイアールを使う人の割合は、少し減ったのだ。", "face": "amazement" },
+      { "who": "zunko", "text": "新しい機種が、これからどう伸びるか楽しみですね。" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。Walkabout Mini Golfの新コースなのだ。", "read": "よんほんめ。ウォーカバウト、ミニゴルフの、新コースなのだ。" },
+      { "who": "zundamon", "text": "バイキングが作ったプールがテーマなのだ。", "face": "smile" },
+      { "who": "zunko", "text": "ゴルフなのにプール？楽しそうですね。", "face": "surprise" },
+      { "who": "zundamon", "text": "隠しボールが18個あって、探すのも楽しいのだ。", "read": "隠しボールが、じゅうはっこあって、探すのも楽しいのだ。" },
+      { "who": "zundamon", "text": "Steam版は4.99ドルなのだ。", "read": "スチーム版は、よんてんきゅうきゅうドルなのだ。" },
+      { "who": "zundamon", "text": "ただ、PICOには来ないコースなのだ。", "read": "ただ、ピコには来ないコースなのだ。", "face": "surprise", "style": "なみだめ" },
+      { "who": "zunko", "text": "今までのコースは、そのまま遊べるみたいですよ。", "face": "smile" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "てんびん座", "comment": "ひらめきが形になる日", "lucky": "メモ帳" },
+        { "rank": 2, "sign": "おうし座", "comment": "おいしいものに縁あり", "lucky": "あたたかいスープ" },
+        { "rank": 3, "sign": "うお座", "comment": "友だちとの約束が吉", "lucky": "手袋" },
+        { "rank": 4, "sign": "しし座", "comment": "新しい場所で発見あり", "lucky": "地図アプリ" },
+        { "rank": 5, "sign": "かに座", "comment": "コツコツ作業がはかどる", "lucky": "マグカップ" },
+        { "rank": 6, "sign": "おひつじ座", "comment": "思い切りのよさが光る", "lucky": "赤いペン" },
+        { "rank": 7, "sign": "やぎ座", "comment": "片づけで気分すっきり", "lucky": "収納ボックス" },
+        { "rank": 8, "sign": "ふたご座", "comment": "おしゃべりで元気が出る", "lucky": "のど飴" },
+        { "rank": 9, "sign": "みずがめ座", "comment": "ゆっくり休むと運気回復", "lucky": "ブランケット" },
+        { "rank": 10, "sign": "さそり座", "comment": "小さな寄り道が楽しい", "lucky": "スニーカー" },
+        { "rank": 11, "sign": "おとめ座", "comment": "丁寧な確認が味方に", "lucky": "付せん" },
+        { "rank": 12, "sign": "いて座", "comment": "深呼吸で流れが変わる", "lucky": "ホットココア" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、てんびん座。ひらめきが形になる日ですわ。", "read": "今日のいちいは、てんびんざ。ひらめきが形になる日ですわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はおうし座、3位はうお座です。", "read": "にいは、おうしざ。さんいは、うおざです。" },
+        { "who": "zundamon", "text": "てんびん座のみんな、いい一日になるのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はいて座。深呼吸すると流れが変わりますわ。", "read": "じゅうにいは、いてざ。深呼吸すると流れが変わりますわ。" },
+        { "who": "zundamon", "text": "ラッキーアイテムはホットココア。ほっとするのだ…", "read": "ラッキーアイテムは、ホットココア。ほっとするのだ。", "face": "smile", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "zunko", "text": "今日もありがとうございました。よい週末を。", "face": "smile" },
+      { "who": "zundamon", "text": "週末も、VRで楽しくすごすのだ！またなのだ！", "read": "しゅうまつも、ブイアールで楽しくすごすのだ！またなのだ！", "face": "smile" }
+    ]}
+  ]
+}
