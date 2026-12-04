@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-05",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！土曜日のずんだもんなのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "おはようございます。土曜の朝からえらいですね。", "face": "look" },
+      { "who": "zundamon", "text": "12月5日のVRニュースは3本なのだ。", "read": "じゅうにがつ、いつかのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの開発者アップデートなのだ。", "read": "いっぽんめ。ブイアールチャットの、開発者アップデートなのだ。" },
+      { "who": "zundamon", "text": "ワールド用の新しい仕組み「Soba」が、β版に入ったのだ。", "read": "ワールドようの新しい仕組み、ソバが、ベータばんに入ったのだ。" },
+      { "who": "kiritan", "text": "そば？ずんだじゃないんですね。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "名前の話はいいのだ！今のUdonワールドも、そのまま動くのだ。", "read": "名前の話はいいのだ！今のウドンワールドも、そのまま動くのだ。", "face": "amazement" },
+      { "who": "zundamon", "text": "それと、ギフトを贈り合うホリデーイベントも戻ってくるのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "同じ場所で15個贈られると、全員にごほうびなのだ。", "read": "同じ場所で、じゅうごこ贈られると、全員にごほうびなのだ。" },
+      { "who": "kiritan", "text": "みんなで協力するタイプですか。ちょっと燃えますね。", "face": "smile" },
+      { "who": "zundamon", "text": "ワールドが声の大きさを読み取る、実験中の機能もあるのだ。" },
+      { "who": "kiritan", "text": "声で動くゲーム、遊んでみたいです。" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。今日から始まるVketに、エヴァ初号機が登場なのだ。", "read": "にほんめ。今日から始まるブイケットに、エヴァしょごうきが登場なのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "2027年発売予定の、新作XRゲームのブースなのだ。", "read": "にせんにじゅうななねん発売予定の、新作エックスアールゲームのブースなのだ。" },
+      { "who": "kiritan", "text": "ゲームはブースで遊べるんですか？", "face": "look" },
+      { "who": "zundamon", "text": "本編は遊べないけど、クイズのテストがあるのだ。" },
+      { "who": "zundamon", "text": "全問正解すると、限定のアバターアイテムがもらえるのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "全問正解ですか。わたしなら余裕ですね。", "face": "smile" },
+      { "who": "zundamon", "text": "顔写真入りのIDカードも、もらえるのだ。", "read": "顔写真入りの、アイディーカードも、もらえるのだ。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。PCパーツのCrowxisも、Vketに出展なのだ。", "read": "さんぼんめ。ピーシーパーツの、クロウシスも、ブイケットに出展なのだ。" },
+      { "who": "zundamon", "text": "PCを組み立てる速さを競う、タイムアタックゲームなのだ。", "read": "ピーシーを組み立てる速さを競う、タイムアタックゲームなのだ。" },
+      { "who": "kiritan", "text": "それ、実物でもやりたいです。パーツ代は出ませんけど。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "ヒントをくれるガイド役もいるから、安心なのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "公式キャラクターも、今日はじめてお披露目なのだ。" },
+      { "who": "kiritan", "text": "どんな子なのか、ちょっと気になりますね。", "face": "look" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "さそり座", "comment": "集中力が冴えわたる一日", "lucky": "マグカップ" },
+        { "rank": 2, "sign": "やぎ座", "comment": "コツコツ続けたことが実る", "lucky": "手帳" },
+        { "rank": 3, "sign": "おとめ座", "comment": "片づけで運気がすっきり", "lucky": "ブラシ" },
+        { "rank": 4, "sign": "みずがめ座", "comment": "新しい場所に行くと発見あり", "lucky": "マフラー" },
+        { "rank": 5, "sign": "てんびん座", "comment": "人との会話がヒントになる", "lucky": "ホットココア" },
+        { "rank": 6, "sign": "いて座", "comment": "思いきった行動が吉", "lucky": "スニーカー" },
+        { "rank": 7, "sign": "ふたご座", "comment": "情報集めがうまくいく日", "lucky": "メモ帳" },
+        { "rank": 8, "sign": "かに座", "comment": "おうち時間でゆっくり回復", "lucky": "ブランケット" },
+        { "rank": 9, "sign": "おうし座", "comment": "おいしいもので元気チャージ", "lucky": "おみかん" },
+        { "rank": 10, "sign": "うお座", "comment": "音楽が気分を上げてくれる", "lucky": "ヘッドホン" },
+        { "rank": 11, "sign": "しし座", "comment": "早めの準備で一日なめらか", "lucky": "腕時計" },
+        { "rank": 12, "sign": "おひつじ座", "comment": "ひと休みが次の力になる", "lucky": "あったかい靴下" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、さそり座ですわ。集中力が冴えわたる一日です。", "read": "今日のいちいは、さそりざですわ。集中力が冴えわたる一日です。", "face": "smile" },
+        { "who": "itako", "text": "2位はやぎ座、3位はおとめ座ですわ。", "read": "にいはやぎざ、さんいはおとめざですわ。" },
+        { "who": "zundamon", "text": "上位のみんな、おめでとうなのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はおひつじ座。ひと休みが、次の力になりますわ。", "read": "じゅうにいは、おひつじざ。ひと休みが、次の力になりますわ。" },
+        { "who": "zundamon", "text": "あったかい靴下で、ゆっくりするのだ。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "わたしは週末、Vketを夜にまわります。", "read": "わたしは週末、ブイケットを夜にまわります。" },
+      { "who": "zundamon", "text": "今日もありがとうなのだ！また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
