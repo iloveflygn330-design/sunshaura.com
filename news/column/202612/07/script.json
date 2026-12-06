@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-07",
+  "speed": 1.15,
+  "guest": "zunko",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！月曜日のずんだもんなのだ！", "face": "smile" },
+      { "who": "zunko", "text": "おはよう、ずんだもん。今週もよろしくね。", "face": "smile" },
+      { "who": "zundamon", "text": "12月7日のVRニュースは3本なのだ。", "read": "じゅうにがつ、なのかのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの修正アップデートなのだ。", "read": "いっぽんめ。ブイアールチャットの、修正アップデートなのだ。" },
+      { "who": "zundamon", "text": "バージョンは2026.4.2p1なのだ。", "read": "バージョンは、にーぜろにーろく、てん、よん、てん、にー、ピーワンなのだ。" },
+      { "who": "zunko", "text": "修正版なんだね。何が変わったの？", "face": "look" },
+      { "who": "zundamon", "text": "視線とフェイストラッキングを、同時に使えるようになったのだ。" },
+      { "who": "zundamon", "text": "目の向きが、前より正確に伝わるのだ！", "face": "smile" },
+      { "who": "zunko", "text": "表情が細かく伝わると、会話も楽しくなりそう。", "face": "smile" },
+      { "who": "zundamon", "text": "Questで音が消える不具合も直ったのだ。", "read": "クエストで音が消える不具合も直ったのだ。" },
+      { "who": "zundamon", "text": "日本語の名前のパラメーターも、同期できるようになったのだ。" },
+      { "who": "zunko", "text": "それは助かる人が多そうだね。" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。「2026VRChatワールド10選」の投票なのだ。", "read": "にほんめ。にせんにじゅうろく、ブイアールチャットワールドじっせんの投票なのだ。" },
+      { "who": "zundamon", "text": "今年印象に残ったワールドを、みんなで選ぶのだ。" },
+      { "who": "zunko", "text": "どうやって投票するの？", "face": "look" },
+      { "who": "zundamon", "text": "好きなワールドを3つから10個選んで、送るのだ。", "read": "好きなワールドを、みっつからじゅっこ選んで、送るのだ。" },
+      { "who": "zundamon", "text": "締め切りは12月14日なのだ。", "read": "締め切りは、じゅうにがつ、じゅうよっかなのだ。" },
+      { "who": "zunko", "text": "結果はいつわかるのかな？" },
+      { "who": "zundamon", "text": "12月26日に、YouTubeで発表なのだ！", "read": "じゅうにがつ、にじゅうろくにちに、ユーチューブで発表なのだ！", "face": "smile" },
+      { "who": "zunko", "text": "今年行ったワールド、思い出してみようっと。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。SnapのARグラス「SPECS」なのだ。", "read": "さんぼんめ。スナップの、エーアールグラス、スペックスなのだ。" },
+      { "who": "zundamon", "text": "予約した人への出荷が、アメリカで始まったのだ。" },
+      { "who": "zunko", "text": "メガネ型なんだよね。重くないのかな？", "face": "look" },
+      { "who": "zundamon", "text": "全部フレームに入っていて、ケーブルもいらないのだ。" },
+      { "who": "zundamon", "text": "でも値段は、2,195ドルなのだ。", "read": "でも値段は、にせんひゃくきゅうじゅうごドルなのだ。", "face": "surprise" },
+      { "who": "zunko", "text": "わあ、すごく高いね！", "face": "surprise" },
+      { "who": "zundamon", "text": "日本での発売は、まだ決まっていないのだ。" },
+      { "who": "zundamon", "text": "ずんだ餅、何個分なのだ……。", "face": "amazement", "style": "なみだめ" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "さそり座", "comment": "集中力が冴えわたる一日", "lucky": "ノートパソコン" },
+        { "rank": 2, "sign": "やぎ座", "comment": "コツコツが大きな成果に", "lucky": "ボールペン" },
+        { "rank": 3, "sign": "ふたご座", "comment": "友達との会話で元気がわく", "lucky": "ヘッドホン" },
+        { "rank": 4, "sign": "しし座", "comment": "笑顔が周りを明るくする", "lucky": "手鏡" },
+        { "rank": 5, "sign": "うお座", "comment": "ひらめきを大事にすると吉", "lucky": "付せん" },
+        { "rank": 6, "sign": "てんびん座", "comment": "バランスよく過ごせる日", "lucky": "緑茶" },
+        { "rank": 7, "sign": "おうし座", "comment": "ていねいな作業が光る", "lucky": "マグカップ" },
+        { "rank": 8, "sign": "かに座", "comment": "家でのんびりすると運気アップ", "lucky": "クッション" },
+        { "rank": 9, "sign": "おひつじ座", "comment": "早起きで良いことがある", "lucky": "目覚まし時計" },
+        { "rank": 10, "sign": "みずがめ座", "comment": "新しい音楽が気分を変える", "lucky": "イヤホン" },
+        { "rank": 11, "sign": "おとめ座", "comment": "深呼吸で落ち着いていこう", "lucky": "ハーブティー" },
+        { "rank": 12, "sign": "いて座", "comment": "ゆっくり進めば大丈夫", "lucky": "手袋" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、さそり座ですわ。集中力が冴えわたる一日です。", "read": "今日のいちいは、さそりざですわ。集中力が冴えわたる一日です。", "face": "smile" },
+        { "who": "itako", "text": "2位はやぎ座、3位はふたご座ですわ。", "read": "にいは、やぎざ。さんいは、ふたござですわ。" },
+        { "who": "zundamon", "text": "コツコツが成果になるのは、うれしいのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はいて座。ゆっくり進めば大丈夫ですわ。", "read": "じゅうにいは、いてざ。ゆっくり進めば大丈夫ですわ。" },
+        { "who": "zundamon", "text": "寒いから、手袋をして出かけるのだ！" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "zunko", "text": "今日もありがとう。いい一週間にしようね。", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
