@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "title": "Vket 2026 Winter開催中、企業ブースの見どころほか、今日のVRニュース3本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "今日は、12月20日まで開催中の「バーチャルマーケット2026 Winter」の企業ブース紹介、100回目を迎えたVRChatのクラブイベント「青色クラブ」、Steamに戻ってきたソーシャルVR「Somnium Space」の3本をお届けします。",
+  "items": [
+    {
+      "headline": "Vket 2026 Winter開催中、企業ブースの見どころ",
+      "category": "イベント",
+      "overview": "VRChat内で開催中の「バーチャルマーケット2026 Winter」について、PANORAが企業ブースの見どころをまとめました。会期は12月5日から20日までで、会場は全22ワールドです。企業ブースは「パラリアル横浜」と「パラリアルスペイン」の2ワールドに集まっており、ゲームやクイズで遊べる展示が多く並んでいます。12月19日・20日には、新宿でリアル会場の「VketReal 2026」も開かれます。",
+      "points": [
+        "富士急ハイランドやSHURE、洋服の青山など多彩な企業が出展",
+        "焼津市は10回連続の出展で、マグロ解体ゲームを用意",
+        "VketRealは入場無料、クリエイターエリアは1日2,000円の事前券",
+        "招待ワールドとして「Murder4」なども登場"
+      ],
+      "sources": [
+        {
+          "name": "PANORA",
+          "url": "https://panora.tokyo/archives/165248"
+        }
+      ]
+    },
+    {
+      "headline": "VRChatの「青色クラブ」、100回目の営業を達成",
+      "category": "イベント",
+      "overview": "VRChatで地下駐車場をイメージした音楽とお酒のクラブ「青色クラブ」が、12月4日に100回目の営業を迎えました。PANORAでは、オーナーの藍上アオイさんへのインタビューが公開されています。2022年2月に始まったクラブで、主に1人で運営してきたそうです。2026年は7月から11月まで休止していましたが、11月20日に音楽フェス「ESPERA」とのコラボで再開しました。",
+      "points": [
+        "100回目はポスター100枚・楽曲100曲の記念パーティー",
+        "オーナーは10年続けることを目標にしている",
+        "新しいバージョン（Ver3.0）を制作中とのこと"
+      ],
+      "sources": [
+        {
+          "name": "PANORA",
+          "url": "https://panora.tokyo/archives/165145"
+        }
+      ]
+    },
+    {
+      "headline": "ソーシャルVR「Somnium Space」がSteamに復帰",
+      "category": "その他",
+      "overview": "18歳以上向けのソーシャルVR「Somnium Space」が、日本時間12月8日0時にSteamで早期アクセスとして配信されました。基本プレイは無料で、利用には無料の年齢確認が必要です。2021年にSteamから外れていましたが、Steamは暗号資産やNFTを扱うゲームを認めておらず、Steam版はそのルールに合わせた内容になるとみられています。早期アクセスは1〜2年続ける予定とされています。",
+      "points": [
+        "対象は18歳以上。年齢確認が必須",
+        "Windows 11のPC VRとデスクトップで遊べる",
+        "Steam FrameやSteam Deckにも対応予定とされている",
+        "VRChatとはルールや対象年齢が違うので確認してから"
+      ],
+      "sources": [
+        {
+          "name": "FlameLitt",
+          "url": "https://flamelitt.com/articles/somnium-space-steam-release-vrchat-differences-18-plus/"
+        },
+        {
+          "name": "Road to VR",
+          "url": "https://roadtovr.com/social-vr-somnium-space-steam-return/"
+        },
+        {
+          "name": "MoguLive",
+          "url": "https://www.moguravr.com/somnium-space-steam-return/"
+        }
+      ]
+    }
+  ],
+  "outro": "Vketは会期の折り返しが近づいてきました。気になるブースは早めにチェックしておきましょう。"
+}
