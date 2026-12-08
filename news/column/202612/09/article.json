@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "title": "VketReal 2026 Winterの企業ブースが公開ほか、今日のVRニュース3本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "今日は、12月19日・20日に新宿で開かれるリアルイベント「VketReal 2026 Winter」の企業ブース発表を中心にお届けします。VRChat用PCの選び方を語る配信イベントの告知と、海外の「VR Games Showcase」で発表された新作ゲームもまとめました。",
+  "items": [
+    {
+      "headline": "VketReal 2026 Winter、企業ブースを一挙公開",
+      "category": "イベント",
+      "overview": "HIKKYが主催するXR体験型のリアルイベント「VketReal 2026 Winter」の企業出展ブースが発表されました。会場は東京・新宿住友ビルの三角広場で、12月19日（土）・20日（日）の2日間、各日10時から19時まで開かれます。ホンダモーターサイクルジャパンのバイクとアバターを組み合わせた体験や、フェイストラッキングを使ったラーメン早食いVRなどが紹介されています。VRChatも出展し、新作の公式グッズを販売します。",
+      "points": [
+        "12月19日・20日、新宿住友ビル三角広場で開催",
+        "無料エリアあり、有料エリアは前売2,000円・当日2,500円",
+        "VRChatのブースでは新作公式グッズを販売",
+        "人型ロボットのけん玉やVRキャラのぬいぐるみなども出展"
+      ],
+      "sources": [
+        {
+          "name": "PANORA",
+          "url": "https://panora.tokyo/archives/166148"
+        }
+      ]
+    },
+    {
+      "headline": "VRChat用PCの選び方を語る座談会、12月17日に配信",
+      "category": "イベント",
+      "overview": "BTOパソコンメーカーのサイコムが、VRChat用PCの選び方を考える座談会の第2回を、12月17日（木）21時からライブ配信すると発表しました。今回は予算と遊び方に合わせたPC選びを、価格帯別に考える内容です。配信はサイコムのYouTubeと公式Xで行われ、VRChat内の「JP 初心者プラザ」でも同時に開催されます。企画・制作・配信は株式会社Vが担当します。",
+      "points": [
+        "12月17日（木）21時からYouTube・Xでライブ配信",
+        "VRChat内の会場は先着60名、サイコムのグループ参加が必要",
+        "第1回はPC利用アンケートに1,300件超の回答",
+        "これからPCを買う人は予算別の考え方が参考になりそう"
+      ],
+      "sources": [
+        {
+          "name": "PR TIMES（株式会社V）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000209.000049339.html"
+        }
+      ]
+    },
+    {
+      "headline": "「VR Games Showcase」放送、注目の新作が続々",
+      "category": "VR機器・技術",
+      "overview": "海外のVRゲーム紹介番組「VR Games Showcase」の12月回が放送され、多くの新作タイトルが紹介されました。『Ghosts of Tabor』の対戦専用スピンオフ『Ghosts of Tabor: Fury』は基本無料で、12月16日にQuestで配信されます。パズルゲーム『Lumines Arise』は、Metaから独立したCamouflajの移植で12月14日にQuestへ登場します。ほかにもFPS『Guardians Planetfall』が2月11日に発売されるなど、2027年に向けた新作が並びました。",
+      "points": [
+        "『Ghosts of Tabor: Fury』は基本無料、12月16日配信",
+        "『Lumines Arise』のQuest版は12月14日に登場",
+        "『Guardians Planetfall』はPC VRとQuestで2月11日発売",
+        "『Two Point Hospital』のMR版も2027年春に予定"
+      ],
+      "sources": [
+        {
+          "name": "UploadVR",
+          "url": "https://www.uploadvr.com/vr-games-showcase-recap-december-2026/"
+        }
+      ]
+    }
+  ],
+  "outro": "VketRealは無料エリアもあるので、年末に新宿へ行く予定がある人はのぞいてみてはいかがでしょうか。"
+}
