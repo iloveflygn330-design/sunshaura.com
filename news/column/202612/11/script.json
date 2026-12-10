@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "speed": 1.15,
+  "guest": "zunko",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんなのだ！", "face": "smile" },
+      { "who": "zunko", "text": "おはようございます。今日もよろしくね。", "face": "smile" },
+      { "who": "zundamon", "text": "12月11日のVRニュースは3本なのだ。", "read": "じゅうにがつじゅういちにちのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。アニメ「ご注文はうさぎですか？」の話なのだ。", "read": "いっぽんめ。アニメ、ごちゅうもんはうさぎですか？の話なのだ。" },
+      { "who": "zundamon", "text": "作品の木組みの街が、VRChatで展示されるのだ。", "read": "作品の木組みの街が、ブイアールチャットで展示されるのだ。", "face": "smile" },
+      { "who": "zunko", "text": "わあ、ラビットハウスにも行けるんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "行けるのだ。クリスマスの飾りつけもあるのだ。" },
+      { "who": "zundamon", "text": "公開は12月21日の夜6時から、参加は無料なのだ。", "read": "公開は、じゅうにがつにじゅういちにちの夜、ろくじから。参加は無料なのだ。" },
+      { "who": "zunko", "text": "VRゴーグルがないと入れないのかな？", "read": "ブイアールゴーグルがないと入れないのかな？", "face": "look" },
+      { "who": "zundamon", "text": "スマホやパソコンからでも入れるのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "建物の配置は、原作と違うこともあるそうなのだ。" },
+      { "who": "zunko", "text": "冬休みに、のんびりお散歩したいですね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。Beat Saberに新しい曲が来たのだ。", "read": "にほんめ。ビートセイバーに新しい曲が来たのだ。" },
+      { "who": "zundamon", "text": "ロックの曲を10曲集めた、追加パックなのだ。", "read": "ロックの曲を、じゅっきょく集めた、追加パックなのだ。" },
+      { "who": "zunko", "text": "どんなアーティストが入っているんですか？" },
+      { "who": "zundamon", "text": "SlipknotやEvanescenceなど、激しめなのだ。", "read": "スリップノットや、エヴァネッセンスなど、激しめなのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "パックは12.99ドル、1曲なら1.99ドルなのだ。", "read": "パックは、じゅうにてんきゅうきゅうドル。いっきょくなら、いってんきゅうきゅうドルなのだ。" },
+      { "who": "zunko", "text": "QuestとSteamで遊べるんですね。", "read": "クエストとスチームで遊べるんですね。" },
+      { "who": "zundamon", "text": "そうなのだ。PS VR2には来ないのだ。", "read": "そうなのだ。ピーエスブイアールツーには来ないのだ。", "face": "amazement" },
+      { "who": "zunko", "text": "腕がへとへとになりそう。いい運動になりますね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。隕石になって走るレースゲームなのだ。", "read": "さんぼんめ。いんせきになって走るレースゲームなのだ。" },
+      { "who": "zunko", "text": "隕石に、なるんですか……？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。宇宙でほかの隕石と競走するのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "重くなって頑丈になったり、燃料で加速したりするのだ。" },
+      { "who": "zundamon", "text": "PS VR2で、2027年の春に出る予定なのだ。", "read": "ピーエスブイアールツーで、にせんにじゅうななねんの春に出る予定なのだ。" },
+      { "who": "zunko", "text": "ずんだもんも、ずんだ餅になって走れたらいいのにね。", "face": "smile" },
+      { "who": "zundamon", "text": "それは、ちょっと出てほしいのだ……！", "face": "look", "style": "あまあま" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "うお座", "comment": "ひらめきが形になる日", "lucky": "スケッチブック" },
+        { "rank": 2, "sign": "やぎ座", "comment": "コツコツ続けたことが実る", "lucky": "マグカップ" },
+        { "rank": 3, "sign": "ふたご座", "comment": "久しぶりの友達と話がはずむ", "lucky": "ホットココア" },
+        { "rank": 4, "sign": "おうし座", "comment": "おいしいものに出会える", "lucky": "おにぎり" },
+        { "rank": 5, "sign": "いて座", "comment": "新しい場所へ行くと吉", "lucky": "スニーカー" },
+        { "rank": 6, "sign": "さそり座", "comment": "集中力が高まる一日", "lucky": "ヘッドホン" },
+        { "rank": 7, "sign": "みずがめ座", "comment": "ちょっとした発見がある", "lucky": "メモ帳" },
+        { "rank": 8, "sign": "おひつじ座", "comment": "早めの行動で余裕が生まれる", "lucky": "腕時計" },
+        { "rank": 9, "sign": "かに座", "comment": "部屋の片づけで気分すっきり", "lucky": "観葉植物" },
+        { "rank": 10, "sign": "おとめ座", "comment": "ゆっくり休むと力がわく", "lucky": "ブランケット" },
+        { "rank": 11, "sign": "てんびん座", "comment": "人の話を聞くと良いヒントが", "lucky": "ボールペン" },
+        { "rank": 12, "sign": "しし座", "comment": "あわてず一呼吸おくと吉", "lucky": "温かいお茶" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、うお座。ひらめきが形になる日ですわ。", "read": "今日のいちいは、うおざ。ひらめきが形になる日ですわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はやぎ座、3位はふたご座です。", "read": "にいは、やぎざ。さんいは、ふたござです。" },
+        { "who": "zundamon", "text": "うお座のみんな、おめでとうなのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はしし座。一呼吸おけば大丈夫ですわ。", "read": "じゅうにいは、ししざ。ひとこきゅうおけば大丈夫ですわ。" },
+        { "who": "zundamon", "text": "ラッキーアイテムは温かいお茶なのだ。ほっとするのだ。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "zunko", "text": "今日も聞いてくれて、ありがとうございました。", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}

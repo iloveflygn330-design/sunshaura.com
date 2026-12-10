@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "title": "「ごちうさ」のVRChat特別展示が12月21日から無料公開ほか、今日のVRニュース3本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "今日はVRChatで開かれるアニメの特別展示と、VRゲームの新しい話題を2つお届けします。人気リズムゲームの追加楽曲や、隕石になって宇宙を駆けるレースゲームの発表など、冬のVRを楽しむ材料がそろいました。",
+  "items": [
+    {
+      "headline": "「ごちうさ」の特別展示、VRChatで12月21日から無料公開",
+      "category": "イベント",
+      "overview": "アニメ「ご注文はうさぎですか？」の特別企画『ご注文はVR木組みの街ですか？』が、VRChat内の「Anique Museum」で公開されます。作中の木組みの街を再現したバーチャル展示で、ラビットハウスなどを歩いて見て回れます。会場はクリスマスシーズンに合わせた装飾になっています。公開は2026年12月21日（月）18時からで、参加は無料です。",
+      "points": [
+        "スマホ・タブレット（iOS/Android）やPCからも入場でき、VR機器は必須ではない",
+        "作品世界を再構成した展示のため、建物の配置などは原作と異なる場合がある",
+        "主催はAnique。詳しい情報は特設サイトや公式SNSで順次発表される"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/" }
+      ]
+    },
+    {
+      "headline": "Beat Saber、ロック曲10曲の追加パック「Rock Mixtape 2」配信",
+      "category": "VR機器・技術",
+      "overview": "VRリズムゲーム「Beat Saber」に、新しい音楽パック「Rock Mixtape 2: Heavy Hitters」が追加されました。Evanescence、System Of A Down、Slipknot、Bring Me The Horizon（BABYMETAL参加曲）など、ロック・メタル系のアーティストの10曲が収録されています。Quest版とSteam版で購入できます。",
+      "points": [
+        "価格はパック全体で12.99ドル、1曲ずつなら1.99ドル",
+        "対応はQuestとPC VR（Steam）。PS VR2版には追加されない",
+        "激しいロック曲が中心で、体を大きく動かしたい人向けの内容"
+      ],
+      "sources": [
+        { "name": "UploadVR", "url": "https://www.uploadvr.com/beat-saber-rock-mixtape-2-heavy-hitters-out-now/" }
+      ]
+    },
+    {
+      "headline": "隕石になって宇宙を競走する「Meteora」、PS VR2で2027年春",
+      "category": "VR機器・技術",
+      "overview": "Big Boot Gamesは、宇宙を舞台にしたサバイバルレースゲーム「Meteora: The Race Against Spacetime」を発表しました。プレイヤーは隕石になり、変化していく宇宙の中でほかの隕石と競走します。パワーアップで質量を増やして頑丈になったり、燃料を足して加速したりできます。先日の「VR Games Showcase」で予告映像が公開されました。",
+      "points": [
+        "PS5とPS VR2の両方で遊べ、2027年春の発売を予定",
+        "PS VR2版はすでにウィッシュリストに登録できる",
+        "難易度の選択や世界ランキングがあり、くり返し遊べる作り"
+      ],
+      "sources": [
+        { "name": "UploadVR", "url": "https://www.uploadvr.com/become-a-meteor-streaking-across-space-in-meteora-coming-ps-vr2-in-spring-2027/" }
+      ]
+    }
+  ],
+  "outro": "「ごちうさ」の展示はスマホからでも行けるので、VR機器がない人も冬休みの予定に入れてみてはいかがでしょうか。"
+}
