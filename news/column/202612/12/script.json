@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-12",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！今日もずんだもんがお届けするのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "土曜の朝から元気ですね。わたしはまだ眠いです。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "12月12日のVRニュースは、なんと5本なのだ。", "read": "じゅうにがつじゅうににちのブイアールニュースは、なんと、ごほんなのだ。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの年越しイベントの話なのだ。", "read": "いっぽんめ。ブイアールチャットの年越しイベントの話なのだ。" },
+      { "who": "zundamon", "text": "ラッパーのbbno$が、VRChatでライブをするのだ！", "read": "ラッパーの、ベイビーノーマネーが、ブイアールチャットでライブをするのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "年越しライブですか。夜ふかしは得意です。", "face": "look" },
+      { "who": "zundamon", "text": "でも日本だと、元日の13時40分スタートなのだ。", "read": "でも日本だと、がんじつの、じゅうさんじよんじゅっぷんスタートなのだ。", "face": "surprise" },
+      { "who": "kiritan", "text": "お昼なんですね。それなら寝坊しても間に合います。" },
+      { "who": "zundamon", "text": "ゲストのIronmouseがカウントダウンするのだ。", "read": "ゲストの、アイアンマウスが、カウントダウンするのだ。" },
+      { "who": "zundamon", "text": "参加は無料で、VRゴーグルがなくても入れるのだ。", "read": "参加は無料で、ブイアールゴーグルがなくても入れるのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "お正月の予定、ひとつ埋まりましたね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。映画『超かぐや姫！』のワールドなのだ。", "read": "にほんめ。映画、ちょうかぐやひめのワールドなのだ。" },
+      { "who": "zundamon", "text": "仮想空間ツクヨミが、VRChatで全部公開されたのだ。", "read": "仮想空間ツクヨミが、ブイアールチャットで全部公開されたのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "全部、ということは、前は一部だけだったんですか？", "face": "look" },
+      { "who": "zundamon", "text": "9月はチュートリアルだけで、今回は9エリアなのだ。", "read": "くがつはチュートリアルだけで、今回は、きゅうエリアなのだ。" },
+      { "who": "zundamon", "text": "12月26日の夜9時には、無料ライブもあるのだ。", "read": "じゅうにがつにじゅうろくにちの夜くじには、無料ライブもあるのだ。" },
+      { "who": "zundamon", "text": "ライブ映像は、元日から全国19館で上映されるのだ。", "read": "ライブ映像は、がんじつから、全国じゅうきゅうかんで上映されるのだ。" },
+      { "who": "kiritan", "text": "料金はいくらですか？", "face": "look" },
+      { "who": "zundamon", "text": "一律2,500円なのだ。", "read": "いちりつ、にせんごひゃくえんなのだ。" },
+      { "who": "kiritan", "text": "ワールドを歩いてから観ると、楽しそうですね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。アバターの着せ替えツールなのだ。", "read": "さんぼんめ。アバターの着せ替えツールなのだ。" },
+      { "who": "zundamon", "text": "YOYOGI MORIが「YM Tailor」を公開したのだ。", "read": "ヨヨギモリが、ワイエムテイラーを公開したのだ。" },
+      { "who": "zundamon", "text": "体型ガイドを使って、服を別のアバターに合わせるのだ。" },
+      { "who": "kiritan", "text": "対応していない服を着せるのは、地味に大変ですからね。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "まめひなたやGrusにも対応しているのだ！", "read": "まめひなたや、グルスにも対応しているのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "アバター購入者は、BOOTHから手に入るのだ。", "read": "アバター購入者は、ブースから手に入るのだ。" },
+      { "who": "kiritan", "text": "改変の幅が広がりそうです。" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。VRChatを机の上で立体で見るアプリなのだ。", "read": "よんほんめ。ブイアールチャットを、机の上で立体で見るアプリなのだ。" },
+      { "who": "zundamon", "text": "名前は「Vマド mini」。ソニーのディスプレイを使うのだ。", "read": "名前は、ブイマドミニ。ソニーのディスプレイを使うのだ。" },
+      { "who": "kiritan", "text": "メガネなしで立体に見えるんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。小さな窓からのぞく感じなのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "VRChatはデスクトップモードで使うのだ。", "read": "ブイアールチャットは、デスクトップモードで使うのだ。" },
+      { "who": "zundamon", "text": "アプリは1,500円で、BOOTHで売っているのだ。", "read": "アプリは、せんごひゃくえんで、ブースで売っているのだ。" },
+      { "who": "kiritan", "text": "ディスプレイのほうが、ずっと高いですけどね。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "そこは、見なかったことにするのだ……。", "face": "look", "style": "ヒソヒソ" }
+    ]},
+    { "type": "news", "item": 4, "lines": [
+      { "who": "zundamon", "text": "5本目。VR機器が当たるクリスマス企画なのだ！", "read": "ごほんめ。ブイアール機器が当たる、クリスマス企画なのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "VRChatとBigscreenが、いっしょに開催しているのだ。", "read": "ブイアールチャットと、ビッグスクリーンが、いっしょに開催しているのだ。" },
+      { "who": "zundamon", "text": "1等はBeyond 2eに、コントローラーなどのセットなのだ。", "read": "いっとうは、ビヨンドツーイーに、コントローラーなどのセットなのだ。" },
+      { "who": "kiritan", "text": "それは豪華ですね。ほかの賞もあるんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "2等と3等もあって、全部にVRC+の1年分が付くのだ。", "read": "にとうと、さんとうもあって、全部に、ブイアールシープラスのいちねんぶんが付くのだ。" },
+      { "who": "zundamon", "text": "締め切りは12月22日の夕方なのだ。", "read": "しめきりは、じゅうにがつにじゅうににちの夕方なのだ。" },
+      { "who": "kiritan", "text": "18歳以上が条件なので、わたしは見てるだけです。", "read": "じゅうはっさい以上が条件なので、わたしは見てるだけです。", "face": "nihilistic" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "おひつじ座", "comment": "思い切った一歩が実を結ぶ日", "lucky": "赤いマフラー" },
+        { "rank": 2, "sign": "てんびん座", "comment": "友だちとの約束がうまくいく", "lucky": "手帳" },
+        { "rank": 3, "sign": "さそり座", "comment": "集中力が高まり作業がはかどる", "lucky": "ヘッドホン" },
+        { "rank": 4, "sign": "みずがめ座", "comment": "新しいアイデアが浮かびやすい", "lucky": "メモアプリ" },
+        { "rank": 5, "sign": "かに座", "comment": "おうち時間が心を満たす日", "lucky": "ブランケット" },
+        { "rank": 6, "sign": "うお座", "comment": "やさしい言葉が返ってくる", "lucky": "ホットミルク" },
+        { "rank": 7, "sign": "しし座", "comment": "写真を撮ると良い思い出に", "lucky": "カメラ" },
+        { "rank": 8, "sign": "おとめ座", "comment": "片づけで運気がすっきり", "lucky": "収納ボックス" },
+        { "rank": 9, "sign": "ふたご座", "comment": "のんびり散歩で気分転換", "lucky": "スニーカー" },
+        { "rank": 10, "sign": "やぎ座", "comment": "早めの準備が助けになる", "lucky": "目覚まし時計" },
+        { "rank": 11, "sign": "おうし座", "comment": "甘いもので元気チャージ", "lucky": "チョコレート" },
+        { "rank": 12, "sign": "いて座", "comment": "ゆっくり休むと調子が戻る", "lucky": "あったか靴下" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、おひつじ座。思い切った一歩が実を結びますわ。", "read": "今日のいちいは、おひつじざ。思い切った一歩が実を結びますわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はてんびん座、3位はさそり座です。", "read": "にいは、てんびんざ。さんいは、さそりざです。" },
+        { "who": "zundamon", "text": "おひつじ座のみんな、今日はチャンスなのだ！", "read": "おひつじざのみんな、今日はチャンスなのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はいて座。ゆっくり休めば調子が戻りますわ。", "read": "じゅうにいは、いてざ。ゆっくり休めば調子が戻りますわ。" },
+        { "who": "zundamon", "text": "ラッキーアイテムは、あったか靴下なのだ。ぬくぬくなのだ。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今日は5本。年末はイベントが多いですね。", "read": "今日は、ごほん。年末はイベントが多いですね。" },
+      { "who": "zundamon", "text": "また明日も聞いてほしいのだ！", "face": "smile" }
+    ]}
+  ]
+}
