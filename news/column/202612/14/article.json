@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-14",
+  "title": "VRChatで街歩きイベント「まよいご通り」が開幕へほか、今日のVRニュース4本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "今日は、VRChatで始まる体験型の街歩きイベント「まよいご通り」を中心にお届けします。あわせて、Pimax向けのフェイストラッキングキット、軽くなった次世代Discord「Phoenix」、口パクで文字を入力するメガネ装着型デバイスも紹介します。",
+  "items": [
+    {
+      "headline": "VRChatの街歩きイベント「まよいご通り」12月17日開幕",
+      "category": "イベント",
+      "overview": "VRChatで、少し不気味な街を自由に散策する体験型イベント「まよいご通り」が、12月17日（木）22時からグランドオープンします。参加者は喫茶店から出発し、屋台で食べ歩いたり、映画館でポップコーンを買ったり、子どものおつかいを手伝ったりして過ごせます。ロールプレイは不要で、本格的なホラー要素はないとしています。オープン後は、毎月第4木曜日の22時から定期開催される予定です。",
+      "points": [
+        "グランドオープンは12月17日（木）22時から",
+        "参加は事前応募制で、応募が多い場合は抽選",
+        "応募の締め切りは12月14日17時59分まで",
+        "迷子になることが苦手な人は注意するよう呼びかけている"
+      ],
+      "sources": [
+        { "name": "バーチャルライフマガジン", "url": "https://vr-lifemagazine.com/mayoigo-street_open/" }
+      ]
+    },
+    {
+      "headline": "Pimax向けフェイストラッキングキットが登場",
+      "category": "VR機器・技術",
+      "overview": "VRヘッドセットメーカーのPimaxとPaper_Trackerが共同で、口元の動きを読み取るフェイストラッキングキット「Face_Tracker Air」を発表しました。対応機種はDream Air・Dream Air SE・Crystal Super・Crystal Lightで、機種ごとの専用マウントでヘッドセットを改造せずに取り付けられます。価格は549香港ドル（約70ドル）で、すでに注文を受け付けています。無料のソフトを使うと、VRCFaceTrackingに対応した形式でデータを送れるため、VRChatのアバターの表情に反映できます。",
+      "points": [
+        "重さ21gで、赤外線カメラにより暗い場所でも動く",
+        "33種類の表情を最大90Hzで読み取れる",
+        "USB-Cか5GHzのWi-Fiで接続できる",
+        "Wi-Fiで使う場合は、日本の技適への対応を確認したい"
+      ],
+      "sources": [
+        { "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41731" },
+        { "name": "Pimax公式ブログ", "url": "https://www.pimax.com/explore/blogs/paper_tracker-and-pimax-release-face-tracking-for-dream-air-and-crystal-series" },
+        { "name": "Mogura VR", "url": "https://www.moguravr.com/pimax-paper-tracker-face-tracking/" }
+      ]
+    },
+    {
+      "headline": "次世代Discord「Phoenix」、テスト版で動作が軽く",
+      "category": "その他",
+      "overview": "Discordが、アプリを作り直した次世代版「Discord Phoenix」の先行テストを始めました。中身をRustという言語で書き直し、起動が速く、メモリの使用量が少なくなったとしています。現在はDiscord Nitroの加入者などが、設定の「Phoenix」から切り替えて試せます。テストが終わったあとは、すべてのユーザーに無料のアップデートとして提供される予定です。",
+      "points": [
+        "PCでのメモリ使用量が200〜290MB程度まで下がった例も報告されている",
+        "VRChatと同時に開いたときの負担が減ることが期待される",
+        "BetterDiscordなどの非公式改造は動かなくなる",
+        "イベント運営や配信の直前に切り替えるのは避けたほうがよい"
+      ],
+      "sources": [
+        { "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41737" },
+        { "name": "Dexerto", "url": "https://www.dexerto.com/gaming/how-to-switch-to-discord-phoenix-and-what-the-new-app-changes-3435803/" }
+      ]
+    },
+    {
+      "headline": "口パクで文字入力できるメガネ装着型デバイス「Telepath」",
+      "category": "VR機器・技術",
+      "overview": "アメリカ・サンフランシスコのBeyond Human Labsが、声を出さずに口を動かすだけで文字を入力できるデバイス「Telepath」を発表しました。今使っているメガネのつるに小さな機器を取り付け、電波で口の動きを読み取って、機械学習で文字に変換します。カメラやマイクは使いません。価格は350ドルで、米国で99ドルの返金可能な予約金による先行予約を受け付けています。",
+      "points": [
+        "出荷は2027年第3四半期ごろの予定",
+        "最初は英語のみで、日本語対応は発表されていない",
+        "静かな場所でも声を出さずにPCへ入力できる"
+      ],
+      "sources": [
+        { "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41734" },
+        { "name": "Mogura VR", "url": "https://www.moguravr.com/telepath-beyond-human-labs/" }
+      ]
+    }
+  ],
+  "outro": "まよいご通りに参加したい方は、今日の夕方が応募の締め切りです。今週も楽しいVRライフを！"
+}
