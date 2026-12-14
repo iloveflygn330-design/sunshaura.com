@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-15",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんのVRニュースなのだ！", "read": "おはようなのだ！ずんだもんのブイアールニュースなのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "おはようございます。朝はちょっと眠いです……。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "きりたん、がんばるのだ。今日は4本なのだ！", "read": "きりたん、がんばるのだ。今日は、よんほんなのだ！" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの人気キャラ決定戦なのだ。", "read": "いっぽんめ。ブイアールチャットの、人気キャラ決定戦なのだ。" },
+      { "who": "zundamon", "text": "「きゃらけっとグランプリ」の決選投票が始まったのだ。" },
+      { "who": "zundamon", "text": "61組の中から、3組が勝ち残ったのだ。", "read": "ろくじゅういちくみの中から、さんくみが勝ち残ったのだ。", "face": "surprise" },
+      { "who": "kiritan", "text": "どんなキャラが残ったんですか？", "face": "look" },
+      { "who": "zundamon", "text": "虚無フォン、食パンダ、にゃんごろうEvoなのだ。", "read": "きょむフォン、しょくパンダ、にゃんごろうエボなのだ。" },
+      { "who": "kiritan", "text": "食パンダ……名前だけでちょっと気になります。", "face": "smile" },
+      { "who": "zundamon", "text": "WEB投票は18日まで。会場での投票もあるのだ。", "read": "ウェブ投票は、じゅうはちにちまで。会場での投票もあるのだ。" },
+      { "who": "zundamon", "text": "結果はVketの閉会式で発表されるのだ！", "read": "結果は、ブイケットの閉会式で発表されるのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "ずんだもんは出なかったんですね。", "face": "look" },
+      { "who": "zundamon", "text": "そ、そもそも出てないのだ……。", "face": "surprise", "style": "なみだめ" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。自分の部屋にピアニストが来るライブなのだ。", "read": "にほんめ。自分の部屋に、ピアニストが来るライブなのだ。" },
+      { "who": "zundamon", "text": "「Private Aquarium」の第2回なのだ。", "read": "プライベートアクアリウムの、だいにかいなのだ。" },
+      { "who": "kiritan", "text": "部屋に来るって、どういうことですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "インスタンスを立てて待つと、演奏しに来てくれるのだ。" },
+      { "who": "zundamon", "text": "12月16日の夜11時から。参加は無料なのだ。", "read": "じゅうにがつじゅうろくにちの、夜じゅういちじから。参加は無料なのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "夜11時なら、わたしの活動時間ですね。", "read": "夜じゅういちじなら、わたしの活動時間ですね。", "face": "smile" },
+      { "who": "zundamon", "text": "PC向けで、Questだと見えない場合もあるのだ。", "read": "ピーシー向けで、クエストだと見えない場合もあるのだ。", "face": "look" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。珍飯亭の新作アバターなのだ。", "read": "さんぼんめ。ちんぱんていの、新作アバターなのだ。" },
+      { "who": "zundamon", "text": "名前は「百鬼」。鬼がモチーフの男の子なのだ。", "read": "名前は、もぎ。鬼がモチーフの男の子なのだ。" },
+      { "who": "zundamon", "text": "ドクロ柄のヘッドギアに、和風の服なのだ。" },
+      { "who": "kiritan", "text": "見た目がゲームのキャラっぽくて、かっこいいです。", "face": "smile" },
+      { "who": "zundamon", "text": "マイクに合わせて、ヘッドギアの文字が変わるのだ。" },
+      { "who": "kiritan", "text": "しゃべってるかどうか、一目で分かるんですね。", "face": "look" },
+      { "who": "zundamon", "text": "発売は今日の夕方6時。22日までは5500円なのだ。", "read": "発売は、今日の夕方ろくじ。にじゅうににちまでは、ごせんごひゃくえんなのだ。", "face": "surprise" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。ショップ「だまこや」が5周年なのだ！", "read": "よんほんめ。ショップ、だまこやが、ごしゅうねんなのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "抽選で30名に、好きな商品を1つプレゼントなのだ。", "read": "抽選で、さんじゅうめいに、好きな商品をひとつプレゼントなのだ。" },
+      { "who": "kiritan", "text": "値段に関係なく、好きなものを選べるんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。応募は3回に分かれているのだ。", "read": "そうなのだ。応募は、さんかいに分かれているのだ。" },
+      { "who": "zundamon", "text": "XとBOOTHでフォローして、リポストで応募なのだ。", "read": "エックスとブースでフォローして、リポストで応募なのだ。" },
+      { "who": "kiritan", "text": "3回あるなら、取りこぼしても次がありますね。", "read": "さんかいあるなら、取りこぼしても次がありますね。" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "やぎ座", "comment": "コツコツが実を結ぶ日", "lucky": "付箋" },
+        { "rank": 2, "sign": "しし座", "comment": "思い切った挑戦が吉", "lucky": "赤いマフラー" },
+        { "rank": 3, "sign": "うお座", "comment": "やさしい言葉が届く日", "lucky": "ハンドクリーム" },
+        { "rank": 4, "sign": "おうし座", "comment": "おいしい物で元気アップ", "lucky": "おにぎり" },
+        { "rank": 5, "sign": "さそり座", "comment": "集中力がぐんと高まる", "lucky": "シャープペン" },
+        { "rank": 6, "sign": "ふたご座", "comment": "会話から良いアイデア", "lucky": "マグカップ" },
+        { "rank": 7, "sign": "てんびん座", "comment": "片付けで気分すっきり", "lucky": "収納ボックス" },
+        { "rank": 8, "sign": "おひつじ座", "comment": "朝の散歩で運気上昇", "lucky": "手袋" },
+        { "rank": 9, "sign": "かに座", "comment": "家でのんびりが正解", "lucky": "クッション" },
+        { "rank": 10, "sign": "いて座", "comment": "予定を見直すと安心", "lucky": "カレンダー" },
+        { "rank": 11, "sign": "おとめ座", "comment": "早めの休憩で調子が戻る", "lucky": "あったかいお茶" },
+        { "rank": 12, "sign": "みずがめ座", "comment": "ゆっくり進めば大丈夫", "lucky": "お気に入りの毛布" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、やぎ座。コツコツが実を結びますわ。", "read": "今日のいちいは、やぎざ。コツコツが実を結びますわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はしし座、3位はうお座のみなさんです。", "read": "にいは、ししざ、さんいは、うおざのみなさんです。" },
+        { "who": "zundamon", "text": "やぎ座の人は、付箋を持っていくといいのだ！", "read": "やぎざの人は、付箋を持っていくといいのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はみずがめ座。ゆっくり進めば大丈夫ですわ。", "read": "じゅうにいは、みずがめざ。ゆっくり進めば大丈夫ですわ。" },
+        { "who": "zundamon", "text": "お気に入りの毛布で、ひと息つくのだ〜。", "face": "smile", "style": "あまあま" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今日もありがとうございました。また見てください。", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
