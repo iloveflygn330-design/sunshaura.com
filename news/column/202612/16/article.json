@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "title": "横須賀市がVRChatで無料の没入型演劇を1月に上演ほか、今日のVRニュース4本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "おはようございます。今日は、横須賀市がVRChatで行う無料の演劇イベントを中心に、SteamVR用の定番ツールの大型アップデート、PS VR2向けのレースゲーム、Discordの冬の通知音の4本をお届けします。",
+  "items": [
+    {
+      "headline": "横須賀市、VRChatで没入型演劇を1月に無料上演",
+      "category": "イベント",
+      "overview": "横須賀市の「メタバースヨコスカ」が、3周年企画として「VRイマーシブシアター」を開催します。演目は、歌うことが禁止された近未来を舞台に、ドブ板通りのライブハウスに集うロック好きの少女たちを描く新作『BLOOM//REBEL -ザ・ファントム・オブ・パンプキンハウス-』です。会場はVRChatのワールド「DOBUITA PUMPKIN LIVE HOUSE」で、上演はましろ小劇場 バーチャル演劇研究会が担当します。",
+      "points": [
+        "2027年1月16日（土）と19日（火）、どちらも22時15分〜22時45分",
+        "参加は無料。2回とも同じ内容の公演です",
+        "メタバースヨコスカのグループに参加し、グループインスタンスから入場",
+        "スマートフォン版のVRChatでは観られないので注意"
+      ],
+      "sources": [{ "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41902" }]
+    },
+    {
+      "headline": "SteamVR用ツール「OVR Advanced Settings」が大型更新",
+      "category": "VR機器・技術",
+      "overview": "VRChatユーザーにもよく使われているSteamVR用ツール「OVR Advanced Settings」が、12月2日の6.2.2で大きく更新され、12月14日には安定化パッチの6.2.4が配信されました。画面が作り直され、日本語を含む多言語に対応したほか、プレイエリアを傾けたり回転させたりできる新機能「Space Orient」が加わりました。Steam Frameで単体動作する版も用意されています。",
+      "points": [
+        "設定画面が日本語で使えるようになった",
+        "Space Orientは酔いやすいので、少しずつ試すのがおすすめ",
+        "6.2.4では保存時のチャペロン設定が壊れる不具合を修正",
+        "Steam版はSteamクライアントから最新版に更新できる"
+      ],
+      "sources": [{ "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41911" }]
+    },
+    {
+      "headline": "レースゲーム「FlatOut 4 VR」がPS VR2で発売",
+      "category": "VR機器・技術",
+      "overview": "車をぶつけ合うレースゲーム「FlatOut 4: Total Insanity VR」のPS VR2版が12月15日に発売されました。すでにSteamVR版が出ている作品で、価格は北米のPlayStation Storeで29.99ドルです。タイムトライアルやアリーナなどのモードがあり、オンラインでは最大8人で対戦できます。",
+      "points": [
+        "車内まで作り込まれた一人称視点で運転できる",
+        "オンライン対戦は最大8人、空いた枠はAIが埋める",
+        "酔いにくくする設定が3段階あり、最初はオンになっている",
+        "Quest版も予定されている"
+      ],
+      "sources": [
+        { "name": "PlayStation Store", "url": "https://store.playstation.com/concept/10019969" },
+        { "name": "Gematsu", "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15" }
+      ]
+    },
+    {
+      "headline": "Discordの通知音が冬仕様に、1月4日まで",
+      "category": "その他",
+      "overview": "Discordの通知音と着信音が、期間限定の「冬サウンドパック」に切り替わっています。ローファイジャズ風の着信音や冬らしい効果音が入っていて、自動で適用されます。期間は12月14日から2027年1月4日までで、対象はPC（Windows・Mac）とブラウザ版です。",
+      "points": [
+        "スマホアプリには設定項目がない",
+        "元に戻すには、ユーザー設定の「通知」→「イベントサウンドパック」で変更",
+        "項目が見当たらないときは、アプリを完全に再起動すると出ることがある"
+      ],
+      "sources": [{ "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41898" }]
+    }
+  ],
+  "outro": "年末に向けてイベントの告知が増えてきました。気になるものは予定に入れておきましょう。"
+}

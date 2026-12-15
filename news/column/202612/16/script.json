@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16",
+  "speed": 1.15,
+  "guest": "metan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！今日のVRニュースを始めるのだ！", "read": "おはようなのだ！今日のブイアールニュースを始めるのだ！", "face": "smile" },
+      { "who": "metan", "text": "おはよう。寒いけど、ちゃんと聞いてあげるわ。", "face": "look" },
+      { "who": "zundamon", "text": "めたん、ありがとうなのだ。今日は4本なのだ！", "read": "めたん、ありがとうなのだ。今日は、よんほんなのだ！" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。横須賀市がVRChatで演劇をやるのだ。", "read": "いっぽんめ。よこすかしが、ブイアールチャットで演劇をやるのだ。" },
+      { "who": "zundamon", "text": "メタバースヨコスカの3周年企画なのだ。", "read": "メタバースヨコスカの、さんしゅうねん企画なのだ。", "face": "smile" },
+      { "who": "metan", "text": "どんなお話なの？", "face": "look" },
+      { "who": "zundamon", "text": "歌うのが禁止された未来の、ライブハウスが舞台なのだ。" },
+      { "who": "zundamon", "text": "ロック好きの女の子たちが、音楽を守ろうとするのだ。" },
+      { "who": "metan", "text": "わたくし好みの設定じゃない。ちょっと燃えるわね。", "face": "smile" },
+      { "who": "zundamon", "text": "1月16日と19日の夜10時15分から。無料なのだ！", "read": "いちがつじゅうろくにちと、じゅうくにちの、夜じゅうじじゅうごふんから。無料なのだ！", "face": "smile" },
+      { "who": "metan", "text": "無料なら絶対行くわ。スマホ版でも観られる？", "face": "surprise" },
+      { "who": "zundamon", "text": "スマホ版は非対応なのだ。PCかVRで観るのだ。", "read": "スマホ版は非対応なのだ。ピーシーか、ブイアールで観るのだ。", "face": "look" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。OVR Advanced Settingsが大型更新なのだ。", "read": "にほんめ。オーブイアール・アドバンスドセッティングスが、大型更新なのだ。" },
+      { "who": "metan", "text": "SteamVRの設定をいじれるツールよね。", "read": "スチームブイアールの設定をいじれるツールよね。" },
+      { "who": "zundamon", "text": "そうなのだ。画面が日本語で使えるようになったのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "プレイエリアを傾けたり回したりする機能も増えたのだ。" },
+      { "who": "metan", "text": "なにそれ、寝転がって遊ぶ時に便利そう。", "face": "look" },
+      { "who": "zundamon", "text": "でも酔いやすいから、少しずつ試すのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "14日の6.2.4で、設定が壊れる不具合も直ったのだ。", "read": "じゅうよっかの、ろくてんにいてんよんで、設定が壊れる不具合も直ったのだ。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。FlatOut 4 VRがPS VR2で出たのだ。", "read": "さんぼんめ。フラットアウトフォー・ブイアールが、ピーエス・ブイアールツーで出たのだ。" },
+      { "who": "zundamon", "text": "車をガンガンぶつけ合うレースゲームなのだ。", "face": "smile" },
+      { "who": "metan", "text": "お値段は？そこが一番大事なのよ。", "face": "anger" },
+      { "who": "zundamon", "text": "北米のストアで29.99ドルなのだ。", "read": "ほくべいのストアで、にじゅうきゅうてんきゅうきゅうドルなのだ。" },
+      { "who": "metan", "text": "うっ……今月のお財布には、ちょっと重いわね。", "face": "anger", "style": "ヒソヒソ" },
+      { "who": "zundamon", "text": "オンラインで最大8人と対戦できるのだ。", "read": "オンラインで、さいだいはちにんと対戦できるのだ。" },
+      { "who": "zundamon", "text": "酔いにくくする設定も、最初からオンなのだ。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。Discordの通知音が冬仕様なのだ。", "read": "よんほんめ。ディスコードの通知音が、冬仕様なのだ。" },
+      { "who": "metan", "text": "あ、最近音が違うと思ったら、それね。", "face": "surprise" },
+      { "who": "zundamon", "text": "ジャズっぽい着信音で、1月4日までなのだ。", "read": "ジャズっぽい着信音で、いちがつよっかまでなのだ。" },
+      { "who": "zundamon", "text": "PCとブラウザ版だけで、自動で切り替わるのだ。", "read": "ピーシーとブラウザ版だけで、自動で切り替わるのだ。" },
+      { "who": "metan", "text": "元に戻したい時はどうするの？", "face": "look" },
+      { "who": "zundamon", "text": "設定の「通知」から、元の音に戻せるのだ。" },
+      { "who": "metan", "text": "せっかくだし、わたくしは冬の音のままにしとくわ。", "face": "eat" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "おひつじ座", "comment": "新しいことを始めると吉", "lucky": "ノート" },
+        { "rank": 2, "sign": "かに座", "comment": "身近な人と笑い合える日", "lucky": "みかん" },
+        { "rank": 3, "sign": "てんびん座", "comment": "迷ったら直感を信じて", "lucky": "銀色のペン" },
+        { "rank": 4, "sign": "みずがめ座", "comment": "ひらめきが冴える一日", "lucky": "ワイヤレスイヤホン" },
+        { "rank": 5, "sign": "ふたご座", "comment": "連絡がスムーズに進む", "lucky": "スマホスタンド" },
+        { "rank": 6, "sign": "おうし座", "comment": "あたたかい飲み物で一息", "lucky": "ココア" },
+        { "rank": 7, "sign": "いて座", "comment": "ちょっと遠回りが楽しい", "lucky": "スニーカー" },
+        { "rank": 8, "sign": "やぎ座", "comment": "整理整頓で運気アップ", "lucky": "クリアファイル" },
+        { "rank": 9, "sign": "しし座", "comment": "聞き役に回ると好印象", "lucky": "のど飴" },
+        { "rank": 10, "sign": "うお座", "comment": "早寝で明日がもっと良く", "lucky": "アイマスク" },
+        { "rank": 11, "sign": "さそり座", "comment": "小さな目標から始めよう", "lucky": "チェックリスト" },
+        { "rank": 12, "sign": "おとめ座", "comment": "深呼吸で気持ちが整う", "lucky": "ハーブティー" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "お待ちかね、星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位はおひつじ座。新しいことを始めると吉ですわ。", "read": "今日のいちいは、おひつじざ。新しいことを始めると吉ですわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はかに座、3位はてんびん座のみなさんです。", "read": "にいは、かにざ、さんいは、てんびんざのみなさんです。" },
+        { "who": "zundamon", "text": "おひつじ座の人は、ノートを持って出かけるのだ！", "read": "おひつじざの人は、ノートを持って出かけるのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はおとめ座。深呼吸で気持ちが整いますわ。", "read": "じゅうにいは、おとめざ。深呼吸で気持ちが整いますわ。" },
+        { "who": "zundamon", "text": "ハーブティーで、ほっとするといいのだ。", "face": "smile" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "metan", "text": "今日はここまでね。また聞きに来てあげるわ。", "face": "smile" },
+      { "who": "zundamon", "text": "みんな、また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
