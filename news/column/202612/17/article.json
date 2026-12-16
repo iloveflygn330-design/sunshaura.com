@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-17",
+  "title": "VRChatの動画プレイヤーでYouTubeが再生できない不具合ほか、今日のVRニュース4本",
+  "category": "VRChat公式",
+  "thumb": "",
+  "intro": "おはようございます。今日は、VRChatの動画プレイヤーでYouTubeが再生できない不具合を中心に、Quest単体のVRChatで指トラッキングが使えるShiftallの新アプリ、Steam Frame向けのSteamOSベータ、京都鉄道博物館に明日オープンするVR館の4本をお届けします。",
+  "items": [
+    {
+      "headline": "VRChatの動画プレイヤーでYouTubeが再生できない不具合",
+      "category": "VRChat公式",
+      "overview": "VRChat内の動画プレイヤーでYouTubeのURLを読み込むと、エラーや読み込みが終わらない状態になる不具合が広く報告されています。VRChatに同梱されている動画取得ツール「yt-dlp」が、YouTube側の変更に追いついていないことが背景とされています。VRChat公式は日本時間12月16日朝に不具合を認め、PC版の修正をまもなく配信するとしました。Android版とQuest単体版は対応が難しく、さらに時間がかかる見込みです。",
+      "points": [
+        "ProTVなど、YouTubeを使う多くの動画プレイヤーが影響を受けている",
+        "PC版は修正待ち。Steamで更新を確認してから再起動するとよい",
+        "Quest単体版・Android版の復旧は、PC版より遅れる見込み",
+        "yt-dlpの手動差し替えなど非公式の方法は、公式が推奨していない"
+      ],
+      "sources": [{ "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41929" }]
+    },
+    {
+      "headline": "Quest単体のVRChatで指トラッキング、AddCon+の新アプリ",
+      "category": "VR機器・技術",
+      "overview": "Shiftallは、コントローラー用の拡張アタッチメント「AddCon+」の専用アプリ「Shiftall AddCon Manager」を、Meta Horizonストアで公開しました。Quest本体にアプリを入れると、PCなしでAddCon+とBluetoothで直接つながります。これにより、Quest単体のVRChatでも、親指を含む5本の指のトラッキングや、追加のボタン・ホイールが使えるようになりました。",
+      "points": [
+        "対象はMeta Quest 3 / 3S / Pro",
+        "指トラッキングには、一度PCでアバターをOSC対応に改変する必要がある",
+        "追加ボタンやホイールだけなら、パブリックアバターでも使える",
+        "AddCon+本体の価格は税込19,900円"
+      ],
+      "sources": [{ "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41948" }]
+    },
+    {
+      "headline": "Steam Frame向けSteamOS 0.5.12ベータ、視線追跡を改善",
+      "category": "VR機器・技術",
+      "overview": "Valveが、VRヘッドセット「Steam Frame」向けに、ベータ版の「SteamOS 0.5.12」を配信しました。アイトラッキングの精度が上がり、遅延やノイズが減ったほか、コントローラーの指の検知や、電波の多い場所での無線接続も改善されています。内蔵のSteamVRは2.19.7に更新されました。",
+      "points": [
+        "アイトラッキングとコントローラーの指の検知がより安定",
+        "外部マイク・スピーカー使用時のノイズキャンセルを強化",
+        "ヘッドセットが自動でスリープしない問題などを修正",
+        "ベータチャンネル向けなので、使うには設定の切り替えが必要"
+      ],
+      "sources": [{ "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41933" }]
+    },
+    {
+      "headline": "京都鉄道博物館に「VR館」、12月18日オープン",
+      "category": "その他",
+      "overview": "京都鉄道博物館の扇形車庫エリアに、VR体験施設「VR館」が12月18日にオープンします。時空列車に乗って、約9000万年前の白亜紀の海から150年後の未来まで、京都の過去・現在・未来をめぐる約20分の体験です。開館10周年の記念企画の一つで、制作はSTYLYとJR西日本グループが担当しています。",
+      "points": [
+        "開業記念価格は、VR単体券1,500円（入館料は別）",
+        "入館とのセット券もあり、一般は2,700円",
+        "対象は7歳以上。チケットはアソビュー！の電子チケットのみ",
+        "記念価格は2027年2月28日まで。以降の価格は1月下旬に発表"
+      ],
+      "sources": [
+        { "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41939" },
+        { "name": "MoguLive", "url": "https://www.moguravr.com/kyoto-railway-museum-vr-miraistar/" }
+      ]
+    }
+  ],
+  "outro": "YouTubeが見られない方は、まずSteamでVRChatの更新を確認してみてください。今日もよい一日を。"
+}

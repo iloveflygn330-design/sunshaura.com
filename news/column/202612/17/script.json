@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-17",
+  "speed": 1.15,
+  "guest": "ankomon",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！木曜日のVRニュースなのだ！", "read": "おはようなのだ！もくようびのブイアールニュースなのだ！", "face": "smile" },
+      { "who": "ankomon", "text": "今日はあんこもんが来てやったもん。", "face": "point" },
+      { "who": "zundamon", "text": "来てくれてうれしいのだ。今日は4本なのだ！", "read": "来てくれてうれしいのだ。今日は、よんほんなのだ！", "face": "smile" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatでYouTubeが見られない不具合なのだ。", "read": "いっぽんめ。ブイアールチャットで、ユーチューブが見られない不具合なのだ。", "face": "surprise" },
+      { "who": "ankomon", "text": "えっ、ワールドの動画プレイヤーのこと？", "face": "think" },
+      { "who": "zundamon", "text": "そうなのだ。読み込みが終わらなかったりするのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "中の動画取得ツールが、YouTubeの変更に追いつけてないらしいのだ。", "read": "中の動画取得ツールが、ユーチューブの変更に追いつけてないらしいのだ。" },
+      { "who": "zundamon", "text": "公式も認めていて、PC版はもうすぐ直るのだ。", "read": "公式も認めていて、ピーシーばんは、もうすぐ直るのだ。" },
+      { "who": "ankomon", "text": "クエスト単体だとどうなるもん？", "face": "think" },
+      { "who": "zundamon", "text": "Quest版とAndroid版は、もう少しかかりそうなのだ。", "read": "クエストばんとアンドロイドばんは、もう少しかかりそうなのだ。", "face": "surprise", "style": "なみだめ" },
+      { "who": "zundamon", "text": "非公式の直し方は、公式がおすすめしてないから注意なのだ。" },
+      { "who": "ankomon", "text": "ちゃんと待つのがいちばんだもん。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。Shiftallのアプリが出たのだ。", "read": "にほんめ。シフトオールのアプリが出たのだ。" },
+      { "who": "zundamon", "text": "AddCon+をQuest本体に直接つなげるのだ。", "read": "アドコンプラスを、クエスト本体に直接つなげるのだ。" },
+      { "who": "ankomon", "text": "それって、PCがいらないってこと？", "read": "それって、ピーシーがいらないってこと？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。単体のVRChatで指が動かせるのだ！", "read": "そうなのだ。単体のブイアールチャットで、指が動かせるのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "ただ指を使うには、一度PCでアバターの改変がいるのだ。", "read": "ただ指を使うには、一度ピーシーで、アバターの改変がいるのだ。", "face": "look" },
+      { "who": "zundamon", "text": "ボタンやホイールだけなら、そのまま使えるのだ。" },
+      { "who": "ankomon", "text": "ボタンが増えたら、あんこもんの方が速く押せるもん。", "face": "point", "style": "つよつよ" },
+      { "who": "zundamon", "text": "何と勝負してるのだ……。", "face": "amazement" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。Steam Frameのベータ更新なのだ。", "read": "さんぼんめ。スチームフレームの、ベータ更新なのだ。" },
+      { "who": "zundamon", "text": "SteamOSの0.5.12で、視線の追跡が正確になったのだ。", "read": "スチームオーエスの、れいてんごてんじゅうにで、視線の追跡が正確になったのだ。" },
+      { "who": "ankomon", "text": "目の動きがアバターに出るやつだもん？", "face": "think" },
+      { "who": "zundamon", "text": "そうなのだ。遅れやブレが減ったらしいのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "無線の接続や、マイクのノイズ消しも良くなったのだ。" },
+      { "who": "ankomon", "text": "ベータってことは、誰でも使えるもん？", "read": "ベータってことは、誰でも使えるもん？", "face": "look" },
+      { "who": "zundamon", "text": "ベータに切り替えた人だけなのだ。気をつけるのだ。" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。京都鉄道博物館に、VR館ができるのだ。", "read": "よんほんめ。きょうとてつどうはくぶつかんに、ブイアールかんができるのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "オープンは明日、12月18日なのだ。", "read": "オープンは明日、じゅうにがつじゅうはちにちなのだ。" },
+      { "who": "ankomon", "text": "どんな体験ができるもん？", "face": "think" },
+      { "who": "zundamon", "text": "列車に乗って、恐竜の時代から未来まで行くのだ！", "face": "surprise" },
+      { "who": "zundamon", "text": "VR単体券は1500円なのだ。入館料は別なのだ。", "read": "ブイアールたんたいけんは、せんごひゃくえんなのだ。入館料は別なのだ。" },
+      { "who": "ankomon", "text": "7歳からなら、けっこう広く楽しめるもん。", "read": "ななさいからなら、けっこう広く楽しめるもん。", "face": "smile" },
+      { "who": "zundamon", "text": "冬休みのお出かけにもよさそうなのだ。", "face": "smile" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "しし座", "comment": "思い切った挑戦が実を結ぶ日", "lucky": "赤いマフラー" },
+        { "rank": 2, "sign": "うお座", "comment": "やさしい言葉が幸運を呼ぶ", "lucky": "ホットココア" },
+        { "rank": 3, "sign": "ふたご座", "comment": "新しい出会いがひらめきに", "lucky": "メモ帳" },
+        { "rank": 4, "sign": "おとめ座", "comment": "片付けで気分がすっきり", "lucky": "ハンドクリーム" },
+        { "rank": 5, "sign": "やぎ座", "comment": "コツコツが大きな成果に", "lucky": "腕時計" },
+        { "rank": 6, "sign": "さそり座", "comment": "好きなことに集中できる日", "lucky": "ヘッドホン" },
+        { "rank": 7, "sign": "おひつじ座", "comment": "朝の散歩でいい発見あり", "lucky": "手袋" },
+        { "rank": 8, "sign": "みずがめ座", "comment": "友達との会話にヒントあり", "lucky": "ボールペン" },
+        { "rank": 9, "sign": "おうし座", "comment": "おいしいものでパワー回復", "lucky": "おにぎり" },
+        { "rank": 10, "sign": "てんびん座", "comment": "迷ったら直感を信じて", "lucky": "しおり" },
+        { "rank": 11, "sign": "かに座", "comment": "早めの準備で一日が楽に", "lucky": "カレンダー" },
+        { "rank": 12, "sign": "いて座", "comment": "ひと休みが次の元気に", "lucky": "あったかい靴下" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "1位はしし座。思い切った挑戦が実を結びますわ。", "read": "いちいは、ししざ。思い切った挑戦が実を結びますわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はうお座、3位はふたご座です。", "read": "にいは、うおざ。さんいは、ふたござです。" },
+        { "who": "zundamon", "text": "しし座の人、今日は攻めるチャンスなのだ！", "read": "ししざの人、今日は攻めるチャンスなのだ！", "face": "surprise" },
+        { "who": "itako", "text": "12位はいて座。ひと休みが次の元気になりますわ。", "read": "じゅうにいは、いてざ。ひと休みが次の元気になりますわ。" },
+        { "who": "zundamon", "text": "あったかい靴下で、ゆっくりするといいのだ。", "face": "smile", "style": "あまあま" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "ankomon", "text": "明日も来てやってもいいもん。", "face": "look" },
+      { "who": "zundamon", "text": "ありがとうなのだ！また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
