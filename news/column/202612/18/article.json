@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "title": "VRChatがJPなどでサーバーメンテナンスを実施ほか、今日のVRニュース4本",
+  "category": "VRChat公式",
+  "thumb": "",
+  "intro": "おはようございます。今日は、昨日の夕方から夜にかけて行われたVRChatのサーバーメンテナンスを中心に、Modular Avatar 1.20.0のリリース、「2026年VR流行語大賞」の投稿募集、Meta QuestのPeacockアプリで見られるようになった3D映画の4本をお届けします。",
+  "items": [
+    {
+      "headline": "VRChatがJPリージョンなどでサーバーメンテナンス",
+      "category": "VRChat公式",
+      "overview": "VRChatは日本時間12月17日の夕方から夜にかけて、リアルタイム通信を担う「Realtime Networking」サーバーのメンテナンスを行いました。JPリージョンは17時30分〜21時30分、USW・USE・EUリージョンは19時〜23時が対象で、19時〜21時30分は全リージョンの作業時間が重なりました。対象リージョンのインスタンスにいたユーザーは、1回以上切断される可能性があると案内されていました。",
+      "points": [
+        "JPリージョンは17時30分〜21時30分が作業時間だった",
+        "作業中は、対象インスタンスで切断が起きる可能性があった",
+        "メンテナンスの理由は、記事では触れられていない",
+        "接続が不安定なときは、VRChat Statusで状況を確認できる"
+      ],
+      "sources": [{ "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41971" }]
+    },
+    {
+      "headline": "Modular Avatar 1.20.0、フェイストラッキング設定に対応",
+      "category": "アバター・制作",
+      "overview": "アバター改変ツール「Modular Avatar」のバージョン1.20.0が公開されました。新しいコンポーネント「MA Native Facial Tracking」が加わり、VRChatのネイティブフェイストラッキングを、元のアバターを直接書き換えない非破壊の手順の中で設定できるようになりました。あわせて、パラメーター容量の節約につながる変更や、複数の不具合修正も行われています。",
+      "points": [
+        "ネイティブフェイストラッキングを非破壊で設定できる",
+        "VRCSDK 3.11.0-beta.1以降で、Intパラメーターの容量を節約",
+        "Sync Parameter Sequenceの機能は廃止された",
+        "詳しい変更点と導入方法はGitHubのリリースページで確認できる"
+      ],
+      "sources": [
+        { "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=41974" },
+        { "name": "Modular Avatar（GitHub リリース）", "url": "https://github.com/bdunderscore/modular-avatar/releases" }
+      ]
+    },
+    {
+      "headline": "「2026年VR流行語大賞」が12月27日まで投稿を募集",
+      "category": "イベント",
+      "overview": "ウェブメディア「バーチャルライフマガジン」の年末企画として、今年のVRChatやVR業界で流行った言葉を読者の投稿で決める「2026年VR流行語大賞」が始まりました。投稿は1人1語までで、VRChat向けギフトサービス「VThanks」の専用ページから無料チケットを受け取り、届いた応募フォームに今年いちばん印象に残った一言を書いて応募します。結果は12月30日21時30分からの「バーチャルライフマガジンだれでも交流会」で発表されます。",
+      "points": [
+        "締め切りは12月27日（日）23時59分",
+        "応募者から抽選で100人に1000円分のQUOカードPayが当たる",
+        "上位3語は、VR書道家のすいほーさんが筆で書き上げる",
+        "PANORAやメタカル最前線なども協賛している"
+      ],
+      "sources": [{ "name": "PANORA", "url": "https://panora.tokyo/archives/167088" }]
+    },
+    {
+      "headline": "Meta QuestのPeacockアプリで3D映画が20本以上に",
+      "category": "VR機器・技術",
+      "overview": "Metaと米NBCユニバーサルの提携により、Meta Quest 3と3Sの動画配信アプリ「Peacock」で、20本以上の3D映画が見られるようになりました。「ヒックとドラゴン」3部作、「カンフー・パンダ」、「シュレック」、「ジュラシック・パーク」などが含まれます。今週から提供が始まったと伝えられています。",
+      "points": [
+        "対象はMeta Quest 3と3SのPeacockアプリ",
+        "アニメ映画から実写の大作まで、20本以上の3D作品がそろう",
+        "料金や日本での提供については、記事では触れられていない"
+      ],
+      "sources": [{ "name": "Yahoo Finance（MediaPost）", "url": "https://finance.yahoo.com/media-advertising/articles/meta-quest-expands-3d-film-213452842.html" }]
+    }
+  ],
+  "outro": "年末に向けて、VRChatまわりも今年を振り返る企画が増えてきました。流行語大賞に応募する方は、締め切りの12月27日をお忘れなく。"
+}
