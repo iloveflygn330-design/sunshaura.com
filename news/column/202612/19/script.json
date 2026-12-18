@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-19",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！土曜日のずんだもんなのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "おはようございます。わたしはこれから寝るところです。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "きりたん、ちゃんと聞いてから寝るのだ。", "face": "amazement" },
+      { "who": "zundamon", "text": "12月19日のVRニュースは4本なのだ。", "read": "じゅうにがつじゅうくにちのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの新機能の予告なのだ。", "read": "いっぽんめ。ブイアールチャットの新機能の予告なのだ。" },
+      { "who": "zundamon", "text": "声を処理するしくみが、まるごと新しくなるのだ。" },
+      { "who": "zundamon", "text": "重いアバターがいても、声が途切れにくくなるのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "重い集合写真の場で、声がカクカクするあれですね。", "face": "look" },
+      { "who": "zundamon", "text": "それなのだ。それに、画像を貼り付けて使えるのだ。" },
+      { "who": "zundamon", "text": "絵文字やステッカーにできるのだ。VRC+向けなのだ。", "read": "絵文字やステッカーにできるのだ。ブイアールシープラス向けなのだ。" },
+      { "who": "kiritan", "text": "改変した後の本当のランクも分かるんですよね？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。来年の1月から2月に届く予定なのだ。", "read": "そうなのだ。らいねんの、いちがつから、にがつに届く予定なのだ。" },
+      { "who": "kiritan", "text": "改変勢には、地味にうれしいやつです。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。初心者向けの無料ツアーなのだ。", "read": "にほんめ。初心者向けの無料ツアーなのだ。" },
+      { "who": "zundamon", "text": "PANORAが、12月21日から25日に開くのだ。", "read": "パノラが、じゅうにがつ、にじゅういちにちから、にじゅうごにちに開くのだ。" },
+      { "who": "zundamon", "text": "ガイドと一緒に、ツクヨミのワールドを巡るのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "知らない人と回るのは、ちょっと勇気がいりますね。", "face": "look" },
+      { "who": "zundamon", "text": "最初に動き方を教えてくれるから、安心なのだ。" },
+      { "who": "zundamon", "text": "毎晩20時から、定員は10人なのだ。", "read": "まいばん、にじゅうじから、ていいんは、じゅうにんなのだ。" },
+      { "who": "kiritan", "text": "夜の20時なら、わたしにとっては朝ですね。", "read": "夜のにじゅうじなら、わたしにとっては朝ですね。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "最後はみんなで記念撮影もあるのだ！", "face": "smile" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。涼宮ハルヒのワールドが登場するのだ。", "read": "さんぼんめ。すずみやハルヒのワールドが登場するのだ。" },
+      { "who": "zundamon", "text": "サンリオのバーチャルピューロランドに入るのだ。" },
+      { "who": "kiritan", "text": "サンリオとハルヒ、意外な組み合わせですね。", "face": "surprise" },
+      { "who": "zundamon", "text": "作品の舞台の北高を、歩いて楽しめるらしいのだ。", "read": "作品の舞台の、きたこうを、歩いて楽しめるらしいのだ。" },
+      { "who": "zundamon", "text": "公開は来年の1月下旬の予定なのだ。", "read": "公開は、らいねんの、いちがつげじゅんの予定なのだ。" },
+      { "who": "kiritan", "text": "ゴーグルがなくてもPCで行けるのは助かります。", "read": "ゴーグルがなくても、ピーシーで行けるのは助かります。" },
+      { "who": "zundamon", "text": "続報を楽しみに待つのだ！", "face": "smile" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。Questに動画アプリが6つ増えたのだ。", "read": "よんほんめ。クエストに動画アプリが、むっつ増えたのだ。" },
+      { "who": "zundamon", "text": "HBO Maxや、Crunchyrollなどなのだ。", "read": "エイチビーオーマックスや、クランチロールなどなのだ。" },
+      { "who": "kiritan", "text": "大きな画面でアニメが見られるのはいいですね。", "face": "smile" },
+      { "who": "zundamon", "text": "でもCrunchyrollは、日本では使えないのだ。", "read": "でもクランチロールは、日本では使えないのだ。", "face": "surprise", "style": "なみだめ" },
+      { "who": "kiritan", "text": "まさかの日本だけ対象外。残念です。", "face": "amazement" },
+      { "who": "zundamon", "text": "来年春のMetaの新しいゴーグルでも使える予定なのだ。", "read": "らいねんはるの、メタの新しいゴーグルでも使える予定なのだ。" },
+      { "who": "kiritan", "text": "見るものが増えると、また夜ふかしが進みます。", "face": "look" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "やぎ座", "comment": "新しい挑戦がうまくいく日", "lucky": "手帳" },
+        { "rank": 2, "sign": "ふたご座", "comment": "友だちとの会話に発見あり", "lucky": "マグカップ" },
+        { "rank": 3, "sign": "うお座", "comment": "写真を撮ると運気アップ", "lucky": "カメラ" },
+        { "rank": 4, "sign": "おうし座", "comment": "おいしい物で元気チャージ", "lucky": "あんまん" },
+        { "rank": 5, "sign": "しし座", "comment": "思い切った一言が届く日", "lucky": "赤いペン" },
+        { "rank": 6, "sign": "さそり座", "comment": "片づけで気分すっきり", "lucky": "収納ボックス" },
+        { "rank": 7, "sign": "おとめ座", "comment": "のんびり散歩でひらめく", "lucky": "スニーカー" },
+        { "rank": 8, "sign": "かに座", "comment": "家族との時間が心を温める", "lucky": "ブランケット" },
+        { "rank": 9, "sign": "おひつじ座", "comment": "早めの準備で余裕が出る", "lucky": "腕時計" },
+        { "rank": 10, "sign": "てんびん座", "comment": "好きな音楽で気分転換", "lucky": "ヘッドホン" },
+        { "rank": 11, "sign": "みずがめ座", "comment": "小さな親切が返ってくる", "lucky": "ハンカチ" },
+        { "rank": 12, "sign": "いて座", "comment": "ゆっくり休むと運が戻る", "lucky": "あったか靴下" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "お待ちかねの星座占いなのだ！イタコ、頼むのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、やぎ座。新しい挑戦がうまくいきますわ。", "read": "今日のいちいは、やぎざ。新しい挑戦がうまくいきますわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はふたご座、3位はうお座ですわ。", "read": "にいは、ふたござ。さんいは、うおざですわ。" },
+        { "who": "zundamon", "text": "新しい挑戦なら、ずんだ餅の新作を考えるのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はいて座。あったか靴下で、ゆっくり休んで。", "read": "じゅうにいは、いてざ。あったかくつしたで、ゆっくり休んで。" },
+        { "who": "zundamon", "text": "休むのも大事なのだ。僕も一緒にごろごろするのだ。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今日もありがとうございました。では、おやすみなさい。", "face": "smile" },
+      { "who": "zundamon", "text": "きりたん、ほんとに寝ちゃったのだ…。", "face": "amazement" },
+      { "who": "zundamon", "text": "みんなは、よい週末を過ごすのだ！また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}

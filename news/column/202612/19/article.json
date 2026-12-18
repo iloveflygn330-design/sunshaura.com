@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-19",
+  "title": "VRChat、新音声基盤や画像の貼り付けを来年初めに提供へほか、今日のVRニュース4本",
+  "category": "VRChat公式",
+  "thumb": "",
+  "intro": "おはようございます。今日は、VRChatの開発者向けアップデートで予告された新機能を中心に、VRChat初心者向けの無料ツアー、『涼宮ハルヒ』の公式ワールド、Meta Questの新しい動画アプリの話題をお届けします。",
+  "items": [
+    {
+      "headline": "VRChat、新音声基盤や画像の貼り付けを来年初めに提供へ",
+      "category": "VRChat公式",
+      "overview": "VRChatが12月17日に公開したDeveloper Updateで、2027年1月から遅くとも2月までに提供する予定の新機能が紹介されました。音声処理をマルチスレッド化する「New Voice Audio Stack」により、重いアバターや処理の遅れがあっても声が途切れにくくなります。また、PCの画像をコピー＆ペーストやドラッグ＆ドロップで取り込み、Printsやプロフィール画像、絵文字、ステッカーに使えるようになります。SDKでは、ビルド後のアバターの推定パフォーマンスランクを確認できるようになります。",
+      "points": [
+        "新しい音声基盤は音質より安定性が目的。声の途切れを抑える",
+        "画像の貼り付け・ドラッグ＆ドロップはVRC+向けの機能",
+        "Modular Avatarなどを使った後の本当のランクが分かるように",
+        "アバターの圧縮後・非圧縮時のサイズも表示される予定"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/vrchat-dev-update-dec-2026-voice-stack-sdk/" },
+        { "name": "メタカル最前線", "url": "https://metacul-frontier.com/?p=42104" }
+      ]
+    },
+    {
+      "headline": "PANORAがVRChat初心者向け無料ツアーを12月21日から開催",
+      "category": "イベント",
+      "overview": "PANORAが、VRChat初心者向けの無料ツアー「『超かぐや姫！』ファンと回る、はじめてのツクヨミ旅行」を12月21日から25日まで開催すると発表しました。会場はVRChatの「VRツクヨミワールド」で、毎日20時から60〜90分ほど、ガイドと一緒に操作の基本を覚えながら映画ゆかりの風景を巡ります。12月26日21時からの「ツクヨミ感謝祭」に向けた企画です。",
+      "points": [
+        "参加費は無料、各回の定員は10人。Googleフォームで申し込む",
+        "移動やポータルの作り方など、基本操作のチュートリアルつき",
+        "PCのVRだけでなく、デスクトップモードでも参加できる",
+        "最後に記念撮影と、希望者どうしのフレンド登録の時間がある"
+      ],
+      "sources": [
+        { "name": "PANORA", "url": "https://panora.tokyo/archives/167238" }
+      ]
+    },
+    {
+      "headline": "『涼宮ハルヒ』のワールドがバーチャルピューロランドに",
+      "category": "ワールド",
+      "overview": "サンリオがVRChatで展開する「Virtual Sanrio Puroland」に、『涼宮ハルヒの憂鬱』のワールドが加わると発表されました。公開は2027年1月下旬の予定で、作品に登場する「北高」をバーチャル空間で楽しめる内容とされています。2026年の「Sanrio Virtual Festival」ではSOS団によるステージも上演されていました。",
+      "points": [
+        "公開は2027年1月下旬の予定",
+        "VRゴーグルがなくても、ゲーミングPCがあれば遊べる",
+        "料金などの詳しい内容は、今後の続報で発表される"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/virtual-sanrio-puroland-suzumiya-haruhi-vrchat-world/" }
+      ]
+    },
+    {
+      "headline": "Meta QuestにHBO Maxなど動画アプリ6本が登場",
+      "category": "VR機器・技術",
+      "overview": "Meta Questに、HBO Max、Paramount+、AMC+、Crunchyroll、Kanopy、Letterboxdの6つのアプリが加わりました。Metaの発表は12月17日です。使える国はアプリごとに異なり、たとえばCrunchyrollはQuestを販売している国のうち日本を除く地域で提供されます。Metaは、これらのアプリとPeacockの3D映画を、2027年春に発売予定の「Meta VR Glasses」にも提供するとしています。",
+      "points": [
+        "HBO MaxはQuestを販売している20か国で利用できる",
+        "Paramount+では、米国の加入者がUFCなどのスポーツ中継を見られる",
+        "Crunchyrollは日本では提供されない",
+        "来春発売予定のMeta VR Glassesでも同じアプリが使える予定"
+      ],
+      "sources": [
+        { "name": "VR.org", "url": "https://vr.org/articles/meta-holiday-streaming-apps-peacock-3d-vr-glasses-catalog-2026" }
+      ]
+    }
+  ],
+  "outro": "VRChatの新機能はどれも年明けが楽しみですね。週末にツアーで初めてVRChatを体験してみるのもおすすめです。"
+}
