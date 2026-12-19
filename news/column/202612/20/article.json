@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-20",
+  "title": "VketReal 2026 Winterが新宿で開幕ほか、今日のVRニュース4本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "おはようございます。今日は、新宿で始まったリアルイベント「VketReal 2026 Winter」を中心に、VRChatの農業ワールドやVRMの年間アワード、Metaのスマートグラス向け新機能など4本をお届けします。",
+  "items": [
+    {
+      "headline": "VketReal 2026 Winter、新宿で2日間の開催がスタート",
+      "category": "イベント",
+      "overview": "HIKKYが主催するリアルイベント「VketReal 2026 Winter」が、12月19日・20日の2日間、東京・新宿住友ビル三角広場で開かれています。アバター制作者やエンジニアなどが出展する「パラリアルクリエイター」は250サークルを超え、過去最多の規模です。無料エリアでは、VRChatのユーザー制作ゲームを集めた「GameVket」や、会場の8人とVRChat側の最大50人が協力するスクワットゲーム「V決闘」も用意されています。",
+      "points": [
+        "開催時間は10時〜19時（クリエイター展示は18時まで）",
+        "無料エリアあり、有料エリアは前売2,000円・当日2,500円",
+        "出展者は日ごとに入れ替わるので、2日目だけの出会いも",
+        "会場とVRChatをつなぐ参加型の企画が用意されている"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/hikky-vketreal-2026-winter-shinjuku/" },
+        { "name": "VketReal 2026 Winter 公式サイト", "url": "https://vket.com/lp/2026Winter_real" }
+      ]
+    },
+    {
+      "headline": "VRChatの農業ワールド「ぽこぽこファーム」に注目",
+      "category": "ワールド",
+      "overview": "PANORAが、VRChatの無料ワールド「ぽこぽこファーム」の制作者さたにあさんへのインタビューを掲載しました。種を買って育て、収穫した作物を売ったり料理したりできるほか、釣りや箱庭の飾り付けも楽しめます。レベルが上がると、作業を手伝ってくれる猫を雇うこともできます。12月21日から31日までは、新しいマップが加わるクリスマスイベントが予定されています。",
+      "points": [
+        "PC・Android（Quest単体含む）・iOSに対応",
+        "料理を友だちと分け合うと、お互いに経験値がもらえる",
+        "12月9日の更新でキノコの小屋とハンモックが追加",
+        "12月21日〜31日はクリスマスイベントを予定"
+      ],
+      "sources": [
+        { "name": "PANORA", "url": "https://panora.tokyo/archives/167014" }
+      ]
+    },
+    {
+      "headline": "「VRMアワード2026」、最優秀賞はVRM4Uに",
+      "category": "アバター・制作",
+      "overview": "VRMコンソーシアムが「VRMアワード2026」の結果を発表しました。ノミネート20作品の中から、最優秀賞（賞金30万円）には、はるべえさんが開発したUnreal Engine向けプラグイン「VRM4U」が選ばれました。VRMモデルの骨格や表情、揺れものの読み込み、アニメーションの適用などに対応したツールです。ツール賞には「VRM1.0 to VRChat Converter」が選ばれるなど、各部門の受賞作も発表されています。",
+      "points": [
+        "最優秀賞は審査員の全会一致で決定",
+        "VRChat向けの変換ツールがツール賞を受賞",
+        "入院中の子ども向けVRプラネタリウムも体験賞に"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/vrm-consortium-vrm-awards-2026-vrm4u/" },
+        { "name": "PANORA", "url": "https://panora.tokyo/archives/167623" }
+      ]
+    },
+    {
+      "headline": "Meta、スマートグラスでのリアルなアバター通話を開始",
+      "category": "VR機器・技術",
+      "overview": "Metaは、本人そっくりに動くアバター「Hologram」を、米国のMeta Ray-Ban Display利用者向けに早期アクセスで提供し始めました。まずはWhatsAppのビデオ通話で使え、グラスの動きや音声をもとに、AIが本人の映像をリアルタイムで作ります。事前に5分ほど自分を撮影して準備する仕組みで、映像には透かしが入ります。2027年春発売予定の「Meta VR Glasses」では、全身のアバターにも対応する予定です。",
+      "points": [
+        "現時点では米国のみ、WhatsAppのビデオ通話から",
+        "完全な3Dではなく、AIが生成する2D映像",
+        "準備用の撮影データはAIの学習に使わないとMetaは説明"
+      ],
+      "sources": [
+        { "name": "UploadVR", "url": "https://www.uploadvr.com/metas-realistic-hologram-avatars-begin-rolling-out-on-meta-ray-ban-display-in-the-us/" }
+      ]
+    }
+  ],
+  "outro": "VketRealは今日20日が最終日です。行ける方も、VRChatから参加する方も、楽しい日曜日をお過ごしください。"
+}
