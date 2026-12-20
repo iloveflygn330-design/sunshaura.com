@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-21",
+  "title": "Gugenkaが今日XR展望を生配信、VRChat担当も登壇ほか、今日のVRニュース3本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "おはようございます。週末をはさんで少し静かな朝ですが、今日はGugenkaのXR事業発表の生配信を中心に、洞窟探検ゲーム「Cave Crave VR」のSteam版アップデートと、Apple Vision Pro向けの北極ドキュメンタリーの3本をお届けします。",
+  "items": [
+    {
+      "headline": "Gugenkaが今日XR展望を生配信、VRChat担当も登壇",
+      "category": "イベント",
+      "overview": "新潟のXRスタジオGugenkaが、オンライン配信「具現化ホライズン 2026」を12月21日の12時から13時まで、同社のYouTubeチャンネルで無料配信します。代表の三上昌史さんが、デジタルフィギュアサービス「ホロモデル」の2026年の歩みと、2027年のXR事業の展望を話します。ゲストにはVRChatの日本での事業開発を担当する北庄司英雄さんと、アニメイトウェーブの島田篤さんが登場し、XRとアニメIPについて語る予定です。",
+      "points": [
+        "配信は12月21日（月）12時〜13時、YouTubeで無料",
+        "ホロモデルは2027年にXREALのXRグラスへの対応を予定",
+        "2026年はUIを一新し、まばたき・視線の動きにも対応",
+        "VRChatの日本担当がアニメIPとXRについて話す"
+      ],
+      "sources": [
+        {
+          "name": "PR TIMES（Gugenka）",
+          "url": "https://prtimes.com/main/html/rd/p/000000407.000074603.html"
+        }
+      ]
+    },
+    {
+      "headline": "Cave Crave VR、Steam版がQuestとの4人協力に対応",
+      "category": "VR機器・技術",
+      "overview": "洞窟探検VRゲーム「Cave Crave VR」のSteam版に、無料アップデート「Descent Together」が12月18日に配信されました。最大4人で一緒に探検できるマルチプレイが加わり、Meta Quest版のプレイヤーとも一緒に遊べるようになりました。2018年にタイで少年サッカーチームが閉じ込められたタムルアン洞窟を、レーザー計測をもとに再現したマップも収録されています。水中のパートでは、実際に少年たちを最初に見つけたダイバーの一人、ジョン・ボランセンさんが案内役を務めます。",
+      "points": [
+        "アップデートは無料、洞窟は全部で12か所",
+        "Steam版とQuest版で、最大4人の協力プレイができる",
+        "有料の追加アドベンチャーは各2.99ドル",
+        "救助に関わった本人たちが案内や地形づくりに協力"
+      ],
+      "sources": [
+        {
+          "name": "MIXED",
+          "url": "https://mixed-news.com/en/cave-crave-vr-tham-luang-rescue-diver-steam-quest-crossplay/"
+        }
+      ]
+    },
+    {
+      "headline": "CNNの北極ドキュメンタリーがVision Proで公開",
+      "category": "VR機器・技術",
+      "overview": "CNNが制作した北極のドキュメンタリー「The Vanishing Edge」が、Apple Vision ProのApple TVアプリで公開されました。作品は約27分で、まわりをぐるりと見渡せる「Apple Immersive Video」の形式で撮影されています。ノルウェーのスバールバル諸島から北極の氷の端まで進み、氷の上を渡る様子や、セイウチの群れ、ホッキョクグマとの出会いを体験できます。案内役はCNNの気候担当記者ビル・ウィアーさんで、Appleが撮影機材と使い方の指導を提供しました。",
+      "points": [
+        "Vision ProのApple TVアプリで見られる、約27分の作品",
+        "その場にいるような立体映像で北極の自然を体験できる",
+        "取材はCNN、撮影機材と技術の支援はAppleが担当"
+      ],
+      "sources": [
+        {
+          "name": "iClarified",
+          "url": "https://www.iclarified.com/104598/cnns-arctic-documentary-the-vanishing-edge-arrives-on-apple-vision-pro"
+        }
+      ]
+    }
+  ],
+  "outro": "今日のお昼はGugenkaの配信で、来年のXRの動きをチェックしてみてはいかがでしょうか。今週もよろしくお願いします。"
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-21",
+  "speed": 1.15,
+  "guest": "zunko",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！月曜日のずんだもんなのだ。", "face": "smile" },
+      { "who": "zunko", "text": "おはよう、ずんだもん。今週もがんばろうね。", "face": "smile" },
+      { "who": "zundamon", "text": "12月21日のVRニュースは3本なのだ。", "read": "じゅうにがつにじゅういちにちのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。Gugenkaが今日のお昼に生配信するのだ。", "read": "いっぽんめ。グゲンカが、今日のお昼に生配信するのだ。" },
+      { "who": "zunko", "text": "デジタルフィギュアの会社だよね。何のお話？" },
+      { "who": "zundamon", "text": "ホロモデルの今年のふり返りと、来年の展望なのだ。" },
+      { "who": "zundamon", "text": "来年はXREALのグラスに対応する予定なのだ。", "read": "らいねんは、エックスリアルのグラスに対応する予定なのだ。", "face": "look" },
+      { "who": "zunko", "text": "机の上にフィギュアが出てくるの？すてき！", "face": "surprise" },
+      { "who": "zundamon", "text": "ゲストにVRChatの日本担当の人も出るのだ。", "read": "ゲストに、ブイアールチャットの日本担当の人も出るのだ。" },
+      { "who": "zundamon", "text": "12時から13時、YouTubeで無料なのだ。", "read": "じゅうにじから、じゅうさんじ。ユーチューブで無料なのだ。" },
+      { "who": "zunko", "text": "お昼休みに見られる時間なのがうれしいね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。洞窟探検ゲームのCave Crave VRなのだ。", "read": "にほんめ。洞窟探検ゲームの、ケイブクレイブ、ブイアールなのだ。" },
+      { "who": "zundamon", "text": "Steam版に無料アップデートが来たのだ。", "read": "スチーム版に、無料アップデートが来たのだ。" },
+      { "who": "zunko", "text": "どんなことができるようになったの？" },
+      { "who": "zundamon", "text": "最大4人で、一緒に洞窟を探検できるのだ。", "read": "さいだいよにんで、一緒に洞窟を探検できるのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "Quest版の人とも一緒に遊べるのだ。", "read": "クエスト版の人とも、一緒に遊べるのだ。" },
+      { "who": "zundamon", "text": "タイの救助で有名な洞窟も再現されているのだ。" },
+      { "who": "zunko", "text": "実際に救助したダイバーさんが案内するんだって？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。本物の声で案内してもらえるのだ。" },
+      { "who": "zunko", "text": "暗い洞窟も、みんなと一緒なら心強いね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。CNNの北極ドキュメンタリーなのだ。", "read": "さんぼんめ。シーエヌエヌの、北極ドキュメンタリーなのだ。" },
+      { "who": "zundamon", "text": "Apple Vision Proで見られるのだ。", "read": "アップル、ビジョンプロで見られるのだ。" },
+      { "who": "zunko", "text": "まわりをぐるっと見渡せる映像なのかな？" },
+      { "who": "zundamon", "text": "そうなのだ。約27分の立体映像なのだ。", "read": "そうなのだ。やく、にじゅうななふんの立体映像なのだ。" },
+      { "who": "zundamon", "text": "セイウチやホッキョクグマにも会えるのだ！", "face": "surprise" },
+      { "who": "zunko", "text": "寒いところに行かなくていいのは助かるね。", "face": "smile" },
+      { "who": "zundamon", "text": "ずんだ餅を食べながら、北極旅行なのだ。", "face": "smile" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "うお座", "comment": "新しい仲間と冒険が吉", "lucky": "ヘッドライト" },
+        { "rank": 2, "sign": "かに座", "comment": "お昼の時間に良い発見", "lucky": "おにぎり" },
+        { "rank": 3, "sign": "やぎ座", "comment": "計画を立てると前進", "lucky": "手帳" },
+        { "rank": 4, "sign": "ふたご座", "comment": "会話から良いヒント", "lucky": "マグカップ" },
+        { "rank": 5, "sign": "おとめ座", "comment": "片付けで気分すっきり", "lucky": "ふせん" },
+        { "rank": 6, "sign": "しし座", "comment": "動画鑑賞で気分転換", "lucky": "ブランケット" },
+        { "rank": 7, "sign": "おうし座", "comment": "ゆっくり進めて正解", "lucky": "ホットミルク" },
+        { "rank": 8, "sign": "いて座", "comment": "遠くの景色に癒される", "lucky": "写真集" },
+        { "rank": 9, "sign": "みずがめ座", "comment": "早めの休憩が吉", "lucky": "のど飴" },
+        { "rank": 10, "sign": "てんびん座", "comment": "小さな寄り道が楽しい", "lucky": "手袋" },
+        { "rank": 11, "sign": "おひつじ座", "comment": "深呼吸でリセット", "lucky": "ハーブティー" },
+        { "rank": 12, "sign": "さそり座", "comment": "あたたかくして過ごそう", "lucky": "ずんだ餅" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ。イタコ、お願いするのだ！", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、うお座ですわ。新しい仲間と冒険が吉です。", "read": "今日のいちいは、うおざですわ。新しい仲間と冒険が吉です。", "face": "smile" },
+        { "who": "itako", "text": "2位はかに座、3位はやぎ座ですわ。", "read": "にいはかにざ、さんいはやぎざですわ。" },
+        { "who": "zundamon", "text": "洞窟探検に誘うなら、うお座の人なのだ！" },
+        { "who": "itako", "text": "12位はさそり座。あたたかくして過ごしてくださいな。", "read": "じゅうにいは、さそりざ。あたたかくして過ごしてくださいな。" },
+        { "who": "zundamon", "text": "ラッキーアイテムはずんだ餅なのだ。完璧なのだ！", "face": "smile", "style": "あまあま" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "zunko", "text": "今日も聞いてくれてありがとう。", "face": "smile" },
+      { "who": "zundamon", "text": "今週もよろしくなのだ。また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
