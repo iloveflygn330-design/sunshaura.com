@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-22",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんなのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "おはようございます。朝は眠いですね。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "きりたん、がんばって起きるのだ。" },
+      { "who": "zundamon", "text": "12月22日のVRニュースは4本なのだ。", "read": "じゅうにがつにじゅうににちのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。映画『超かぐや姫！』の話題なのだ。", "read": "いっぽんめ。映画、ちょうかぐやひめの話題なのだ。" },
+      { "who": "zundamon", "text": "新しいボイスドラマの配信が始まったのだ。" },
+      { "who": "kiritan", "text": "映画の続きのお話ですか？", "face": "look" },
+      { "who": "zundamon", "text": "映画で描かれなかった出来事なのだ。全6話なのだ。", "read": "映画で描かれなかった出来事なのだ。ぜんろくわなのだ。" },
+      { "who": "zundamon", "text": "毎月1話ずつ、公式YouTubeで公開されるのだ。", "read": "まいつきいちわずつ、公式ユーチューブで公開されるのだ。" },
+      { "who": "zundamon", "text": "それに26日の夜9時から、無料ライブもあるのだ！", "read": "それに、にじゅうろくにちの夜くじから、無料ライブもあるのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "会場はどこなんですか？" },
+      { "who": "zundamon", "text": "YouTubeとVRChatで同時開催なのだ。", "read": "ユーチューブと、ブイアールチャットで同時開催なのだ。" },
+      { "who": "kiritan", "text": "VRなら、部屋から出ずに行けますね。", "read": "ブイアールなら、部屋から出ずに行けますね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。クリスマスのVRChatイベントなのだ。", "read": "にほんめ。クリスマスのブイアールチャットイベントなのだ。" },
+      { "who": "zundamon", "text": "その名も「投げサンタがやってくる」なのだ。" },
+      { "who": "kiritan", "text": "サンタを投げるんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "サンタ役のキャストとサイコロを振って遊ぶのだ。" },
+      { "who": "zundamon", "text": "25日の夜10時からで、参加は抽選なのだ。", "read": "にじゅうごにちの夜じゅうじからで、参加は抽選なのだ。" },
+      { "who": "zundamon", "text": "応募は23日の夜までなのだ。", "read": "応募は、にじゅうさんにちの夜までなのだ。" },
+      { "who": "kiritan", "text": "締め切りが近いので、気になる人は急ぎですね。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。VRのバンド情報サイトができたのだ。", "read": "さんぼんめ。ブイアールのバンド情報サイトができたのだ。" },
+      { "who": "zundamon", "text": "名前はVRC BAND DB.なのだ。", "read": "名前は、ブイアールシー、バンド、ディービーなのだ。" },
+      { "who": "kiritan", "text": "VRでバンド活動している人、多いんですか？", "read": "ブイアールでバンド活動している人、多いんですか？", "face": "look" },
+      { "who": "zundamon", "text": "多いけど、情報がバラバラで探しにくかったのだ。" },
+      { "who": "zundamon", "text": "バンド検索やメンバー募集、イベント表があるのだ。" },
+      { "who": "kiritan", "text": "仲間探しが楽になりそうですね。" },
+      { "who": "zundamon", "text": "僕もずんだのバンドを組みたいのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "楽器、何もできないですよね。", "face": "amazement" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。Steamウィンターセールなのだ。", "read": "よんほんめ。スチーム、ウィンターセールなのだ。" },
+      { "who": "kiritan", "text": "待ってました。ゲームの話です。", "face": "smile" },
+      { "who": "zundamon", "text": "おすすめのVRゲーム10本が紹介されたのだ。", "read": "おすすめのブイアールゲーム、じっぽんが紹介されたのだ。" },
+      { "who": "zundamon", "text": "Half-Life: Alyxは70%オフなのだ。", "read": "ハーフライフ、アリックスは、ななじゅっパーセントオフなのだ。", "face": "surprise" },
+      { "who": "kiritan", "text": "それは買うしかないですね。" },
+      { "who": "zundamon", "text": "でも値段は21日時点なのだ。買う前に確認なのだ。", "read": "でも値段は、にじゅういちにち時点なのだ。買う前に確認なのだ。" },
+      { "who": "kiritan", "text": "冬休みの予定が埋まりそうです。", "face": "smile" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "てんびん座", "comment": "音楽が良い流れを呼ぶ", "lucky": "ヘッドホン" },
+        { "rank": 2, "sign": "おひつじ座", "comment": "思い切った挑戦が吉", "lucky": "スニーカー" },
+        { "rank": 3, "sign": "しし座", "comment": "ほめ言葉が届く日", "lucky": "メモ帳" },
+        { "rank": 4, "sign": "さそり座", "comment": "集中力がぐっと高まる", "lucky": "緑茶" },
+        { "rank": 5, "sign": "みずがめ座", "comment": "新しいアプリが便利", "lucky": "モバイルバッテリー" },
+        { "rank": 6, "sign": "ふたご座", "comment": "友だちの誘いに乗ろう", "lucky": "パンケーキ" },
+        { "rank": 7, "sign": "やぎ座", "comment": "コツコツ作業が実る", "lucky": "シャープペン" },
+        { "rank": 8, "sign": "かに座", "comment": "家でのんびりが正解", "lucky": "クッション" },
+        { "rank": 9, "sign": "うお座", "comment": "早寝で明日が快調", "lucky": "アイマスク" },
+        { "rank": 10, "sign": "おとめ座", "comment": "整理整頓で運気回復", "lucky": "収納ボックス" },
+        { "rank": 11, "sign": "いて座", "comment": "寄り道で小さな発見", "lucky": "マフラー" },
+        { "rank": 12, "sign": "おうし座", "comment": "温かい飲み物でひと息", "lucky": "ずんだシェイク" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、てんびん座ですわ。音楽が良い流れを呼びます。", "read": "今日のいちいは、てんびんざですわ。音楽が良い流れを呼びます。", "face": "smile" },
+        { "who": "itako", "text": "2位はおひつじ座、3位はしし座ですわ。", "read": "にいは、おひつじざ。さんいは、ししざですわ。" },
+        { "who": "zundamon", "text": "てんびん座の人は、ライブに行くといいのだ！", "read": "てんびんざの人は、ライブに行くといいのだ！" },
+        { "who": "itako", "text": "12位はおうし座。温かい飲み物でひと息つきましょう。", "read": "じゅうにいは、おうしざ。温かい飲み物でひと息つきましょう。" },
+        { "who": "zundamon", "text": "ラッキーアイテムは、ずんだシェイクなのだ！", "face": "smile", "style": "あまあま" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今日もお疲れさまでした。わたしは二度寝します。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "きりたん、まだ朝なのだ！また明日なのだ！", "face": "surprise" }
+    ]}
+  ]
+}
