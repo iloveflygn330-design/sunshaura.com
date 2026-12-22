@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "speed": 1.15,
+  "guest": "metan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんなのだ。", "face": "smile" },
+      { "who": "metan", "text": "おはよう。今日もさっさと始めましょ。" },
+      { "who": "zundamon", "text": "12月23日のVRニュースは4本なのだ。", "read": "じゅうにがつにじゅうさんにちのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。サンリオの音楽フェスが決まったのだ！", "read": "いっぽんめ。サンリオの音楽フェスが決まったのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "Sanrio Virtual Festival 2027なのだ。", "read": "サンリオ、バーチャルフェスティバル、にせんにじゅうななのだ。" },
+      { "who": "metan", "text": "会場はどこなの？", "face": "look" },
+      { "who": "zundamon", "text": "VRChatの中のピューロランドなのだ。", "read": "ブイアールチャットの中の、ピューロランドなのだ。" },
+      { "who": "zundamon", "text": "来年2月20日から3月7日までなのだ。", "read": "らいねん、にがつはつかから、さんがつなのかまでなのだ。" },
+      { "who": "zundamon", "text": "特典付きチケットは1万2100円なのだ。", "read": "特典付きチケットは、いちまんにせんひゃくえんなのだ。" },
+      { "who": "metan", "text": "1万円超え…わたくしのお財布には厳しいわね。", "read": "いちまんえん超え…わたくしのお財布には厳しいわね。", "face": "anger" },
+      { "who": "zundamon", "text": "先行販売は1月17日までなのだ。", "read": "先行販売は、いちがつじゅうしちにちまでなのだ。" },
+      { "who": "zundamon", "text": "出演者はまだ発表されていないのだ。" },
+      { "who": "metan", "text": "出演者が分かってから決めるのもアリね。" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。サンリオキャラの振袖が出るのだ。", "read": "にほんめ。サンリオキャラの振袖が出るのだ。" },
+      { "who": "zundamon", "text": "Kimonowaっていう和装ブランドなのだ。", "read": "キモノワっていう和装ブランドなのだ。" },
+      { "who": "metan", "text": "どんな柄があるの？" },
+      { "who": "zundamon", "text": "キティ、シナモン、クロミ、ハンギョドンなのだ。" },
+      { "who": "zundamon", "text": "今日、23日に発売なのだ。", "read": "今日、にじゅうさんにちに発売なのだ。" },
+      { "who": "metan", "text": "お正月にアバターで着たら映えそうね。", "face": "smile" },
+      { "who": "zundamon", "text": "値段や対応アバターは販売ページで確認なのだ。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。新作アバター「RONIN」の話なのだ。", "read": "さんぼんめ。新作アバター、ローニンの話なのだ。" },
+      { "who": "zundamon", "text": "YOYOGI MORIから24日に発売なのだ。", "read": "ヨヨギモリから、にじゅうよっかに発売なのだ。" },
+      { "who": "metan", "text": "クリスマスイブに発売なのね。" },
+      { "who": "zundamon", "text": "イラストレーターnecoさんのデザインなのだ。", "read": "イラストレーター、ネコさんのデザインなのだ。" },
+      { "who": "zundamon", "text": "フルトラや着せ替えにも対応しているのだ。" },
+      { "who": "zundamon", "text": "1月14日までに買うと、おまけモデル付きなのだ。", "read": "いちがつじゅうよっかまでに買うと、おまけモデル付きなのだ。" },
+      { "who": "metan", "text": "おまけって聞くと、ちょっと心が揺れるわね。", "face": "look" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。BOOTHのカテゴリが変わったのだ。", "read": "よんほんめ。ブースのカテゴリが変わったのだ。" },
+      { "who": "zundamon", "text": "VRガジェット・トラッカーが新しくできたのだ。", "read": "ブイアールガジェット、トラッカーが新しくできたのだ。" },
+      { "who": "metan", "text": "フルトラの道具が探しやすくなるってこと？" },
+      { "who": "zundamon", "text": "そうなのだ。マウントやカメラも入りそうなのだ。" },
+      { "who": "zundamon", "text": "でも前の商品は「その他」に移されているのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "出品者は自分でカテゴリを変える必要があるのだ。" },
+      { "who": "metan", "text": "売る側は、早めに見直したほうがいいわね。" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "うお座", "comment": "ひらめきが形になる日", "lucky": "ペンライト" },
+        { "rank": 2, "sign": "ふたご座", "comment": "会話から楽しい予定が生まれそう", "lucky": "マフラー" },
+        { "rank": 3, "sign": "やぎ座", "comment": "コツコツ続けたことが実を結ぶ", "lucky": "手帳" },
+        { "rank": 4, "sign": "おとめ座", "comment": "整理整頓で気分すっきり", "lucky": "ブックカバー" },
+        { "rank": 5, "sign": "かに座", "comment": "身近な人とのんびり過ごすと吉", "lucky": "ホットココア" },
+        { "rank": 6, "sign": "いて座", "comment": "新しい場所に足を運んでみて", "lucky": "スニーカー" },
+        { "rank": 7, "sign": "おうし座", "comment": "おいしいものでパワー回復", "lucky": "いちごのケーキ" },
+        { "rank": 8, "sign": "みずがめ座", "comment": "自分らしい工夫が光りそう", "lucky": "シール" },
+        { "rank": 9, "sign": "てんびん座", "comment": "迷ったら直感を信じてOK", "lucky": "ハンドクリーム" },
+        { "rank": 10, "sign": "しし座", "comment": "少し休むと調子が戻りそう", "lucky": "クッション" },
+        { "rank": 11, "sign": "おひつじ座", "comment": "焦らず一歩ずつ進めば大丈夫", "lucky": "温かいスープ" },
+        { "rank": 12, "sign": "さそり座", "comment": "早めに寝て明日に備えて", "lucky": "アイマスク" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "1位はうお座。ひらめきが形になる日ですわ。", "read": "いちいは、うおざ。ひらめきが形になる日ですわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はふたご座、3位はやぎ座ですわ。", "read": "にいは、ふたござ。さんいは、やぎざですわ。" },
+        { "who": "zundamon", "text": "上位のみんな、おめでとうなのだ！" },
+        { "who": "itako", "text": "12位はさそり座。早めに寝て明日に備えて。", "read": "じゅうにいは、さそりざ。早めに寝て明日に備えて。" },
+        { "who": "zundamon", "text": "アイマスクでぐっすり寝るのだ。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "metan", "text": "今日はサンリオづくしだったわね。" },
+      { "who": "zundamon", "text": "また明日も見てほしいのだ！", "face": "smile" }
+    ]}
+  ]
+}
