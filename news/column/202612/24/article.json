@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-24",
+  "title": "「マツケンサンバⅡ」がVRChatで年末年始に再登場ほか、今日のVRニュース4本",
+  "category": "イベント",
+  "thumb": "",
+  "intro": "クリスマスイブのVRニュースです。今日は、VRChatで年末年始に開かれる「マツケンサンバⅡ」のイベントを中心に、ワールド制作に使える無料の宇宙スカイボックス作成ツール、VRMアバターでライブ演出を作れるアプリの大型アップデート、Meta Quest 3向けの深海VRスリラーの4本をお届けします。",
+  "items": [
+    {
+      "headline": "「マツケンサンバⅡ」が年末年始のVRChatに再登場",
+      "category": "イベント",
+      "overview": "ARROVAは、VRChatのワールド「TOKYO AVATAR GATE」で、年末年始イベント「マツケンサンバⅡ」を開催すると発表しました。9月に期間限定で行われたイベントの再演で、期間は12月28日0時から2027年1月7日23時59分までです。期間中は毎時0分と30分に「マツケンサンバⅡ」のライブ演出が流れ、黄金のステージで一緒に踊れます。あわせて、関連するデジタルファッションのセールや福袋の販売も予定されています。",
+      "points": [
+        "期間は12月28日〜1月7日、毎時0分と30分にライブ演出",
+        "会場はVRChatのワールド「TOKYO AVATAR GATE」",
+        "着物衣装とダンスギミックのセットは1,650円（税込）",
+        "12月25日12時から対象商品が20%オフのセール"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/" },
+        { "name": "PR TIMES（株式会社ARROVA）", "url": "https://prtimes.com/main/html/rd/p/000000077.000126965.html" }
+      ]
+    },
+    {
+      "headline": "宇宙のスカイボックスを作れる無料ツール「Sky Forge」",
+      "category": "ワールド",
+      "overview": "フランスのOddwave Labが、360度の宇宙のHDRI画像を作れるブラウザ用ツール「Sky Forge」を無料で公開しました。作った画像は、VRChatなどのワールド制作でスカイボックス（背景の空）として使えます。画像は数式やアルゴリズムによるプロシージャル生成で作られ、制作側は生成AIは使っていないとしています。宇宙の風景は実際の惑星のデータをもとに設計されています。",
+      "points": [
+        "無料で、ログイン不要のブラウザツール",
+        "360度の宇宙HDRI画像をワールドの背景に使える",
+        "生成AIではなくプロシージャル生成で作成",
+        "実際の惑星データをもとにした宇宙の風景"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/" }
+      ]
+    },
+    {
+      "headline": "VRMでライブ演出を作る「VRM Stage Studio」大型更新",
+      "category": "アバター・制作",
+      "overview": "VTuberで個人開発者の求名ゆくるさんが、Windows用アプリ「VRM Stage Studio」の大型アップデートを12月22日に公開しました。手持ちのVRMアバターを使って、歌枠や3Dライブなどのステージ演出を、Unityなしで作れるアプリです。今回の更新で、カメラや照明、衣装替えなどを曲に合わせて並べられるタイムラインや、曲の構成から演出を自動で提案する機能などが加わりました。BOOTHで販売されていて、無料の体験版もあります。",
+      "points": [
+        "Unityなしで、VRMアバターの3Dライブ演出を作れる",
+        "動画編集のようなタイムラインと演出の自動提案に対応",
+        "複数曲とMCをまとめて進行できるショーモードを追加",
+        "アプリ版は1月3日まで1,200円の記念価格（通常1,500円）"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://moguravr.com/gumyo-yukuru-vrm-stage-studio-major-update" }
+      ]
+    },
+    {
+      "headline": "Quest 3向け深海VRスリラー『DeepSee』発表",
+      "category": "VR機器・技術",
+      "overview": "インディースタジオのIndieVerse Studioが、Meta Quest 3と3S向けのVRゲーム『DeepSee』のティザーを公開しました。行方不明の乗組員を探して、深海にある廃施設を探索する1人用のSFスリラーです。両手を動かして泳ぎ、手首のスキャナーで調べものや謎解きをしながら、見回りの敵から隠れて進みます。2027年初めの発売を目指していて、Meta Questストアでウィッシュリストに登録できます。",
+      "points": [
+        "Quest 3／3Sの単体動作向け、オフラインの1人用",
+        "両手で泳ぐ操作と、手首のスキャナーでの謎解き",
+        "発売は2027年初めの予定、ウィッシュリスト受付中",
+        "座っても立っても遊べるなど、遊び方を選べる"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/indieverse-studio-deepsee-meta-quest-3-teaser/" }
+      ]
+    }
+  ],
+  "outro": "年末年始は、VRChatでみんなで踊って過ごすのも楽しそうですね。よいクリスマスイブをお過ごしください。"
+}

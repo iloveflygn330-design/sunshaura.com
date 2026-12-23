@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-24",
+  "speed": 1.15,
+  "guest": "ankomon",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんなのだ。", "face": "smile" },
+      { "who": "ankomon", "text": "今日はあんこもんも来てあげたもん。", "face": "point" },
+      { "who": "zundamon", "text": "クリスマスイブなのに強気なのだ…。", "face": "amazement" },
+      { "who": "zundamon", "text": "12月24日のVRニュースは4本なのだ。", "read": "じゅうにがつにじゅうよっかのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。マツケンサンバⅡがVRChatに帰ってくるのだ！", "read": "いっぽんめ。マツケンサンバツーが、ブイアールチャットに帰ってくるのだ！", "face": "smile" },
+      { "who": "ankomon", "text": "えっ、あの金ピカの曲？", "face": "surprise" },
+      { "who": "zundamon", "text": "9月にやったイベントの再演なのだ。", "read": "くがつにやったイベントの、さいえんなのだ。" },
+      { "who": "zundamon", "text": "12月28日から1月7日までやるのだ。", "read": "じゅうにがつにじゅうはちにちから、いちがつなのかまでやるのだ。" },
+      { "who": "zundamon", "text": "毎時0分と30分にライブが始まるのだ。", "read": "まいじ、れいふんと、さんじゅっぷんに、ライブが始まるのだ。" },
+      { "who": "ankomon", "text": "1時間に2回も踊れるってこと？", "read": "いちじかんに、にかいも踊れるってこと？", "face": "think" },
+      { "who": "zundamon", "text": "そうなのだ。黄金のステージで踊れるのだ。" },
+      { "who": "zundamon", "text": "25日から衣装なども20%オフなのだ。", "read": "にじゅうごにちから、衣装なども、にじゅっパーセントオフなのだ。" },
+      { "who": "ankomon", "text": "あんこもんの方が上手に踊れるもん！", "face": "point", "style": "つよつよ" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。宇宙の空を作れる無料ツールなのだ。", "read": "にほんめ。宇宙の空を作れる、無料ツールなのだ。" },
+      { "who": "zundamon", "text": "名前はSky Forgeなのだ。", "read": "名前は、スカイフォージなのだ。" },
+      { "who": "ankomon", "text": "空を作るって、どういうこと？", "face": "think" },
+      { "who": "zundamon", "text": "ワールドの背景になる360度の画像なのだ。", "read": "ワールドの背景になる、さんびゃくろくじゅうどの画像なのだ。" },
+      { "who": "zundamon", "text": "ブラウザで動いて、ログインもいらないのだ。" },
+      { "who": "zundamon", "text": "生成AIは使っていないそうなのだ。", "read": "せいせいエーアイは、使っていないそうなのだ。" },
+      { "who": "zundamon", "text": "本物の惑星のデータがもとなのだ。", "face": "look" },
+      { "who": "ankomon", "text": "あんこ色の宇宙も作れるかなぁ。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。VRM Stage Studioの大型更新なのだ。", "read": "さんぼんめ。ブイアールエム、ステージスタジオの、大型更新なのだ。" },
+      { "who": "zundamon", "text": "VRMアバターでライブ演出が作れるのだ。", "read": "ブイアールエムアバターで、ライブ演出が作れるのだ。" },
+      { "who": "zundamon", "text": "しかもUnityなしで使えるのだ。", "read": "しかも、ユニティなしで使えるのだ。" },
+      { "who": "ankomon", "text": "どんな機能が増えたの？" },
+      { "who": "zundamon", "text": "照明やカメラを曲に合わせて並べられるのだ。" },
+      { "who": "zundamon", "text": "曲を見て演出を提案してくれる機能もあるのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "1月3日までは記念価格の1200円なのだ。", "read": "いちがつみっかまでは、記念価格の、せんにひゃくえんなのだ。" },
+      { "who": "ankomon", "text": "あんこもんのソロライブ、できちゃうもん。", "face": "point" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。深海のVRスリラーが発表されたのだ。", "read": "よんほんめ。深海のブイアールスリラーが、発表されたのだ。" },
+      { "who": "zundamon", "text": "名前はDeepSee、Quest 3向けなのだ。", "read": "名前はディープシー、クエストスリー向けなのだ。" },
+      { "who": "ankomon", "text": "深海って、ちょっとこわいかも…。", "face": "think", "style": "よわよわ" },
+      { "who": "zundamon", "text": "両手を動かして泳いで進むのだ。" },
+      { "who": "zundamon", "text": "手首のスキャナーで謎を解くのだ。" },
+      { "who": "zundamon", "text": "見回りの敵からは隠れてやり過ごすのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "発売は2027年の初めの予定なのだ。", "read": "発売は、にせんにじゅうななねんの初めの予定なのだ。" },
+      { "who": "ankomon", "text": "ずんだもん、先に潜って見てきてほしいもん。" },
+      { "who": "zundamon", "text": "僕に行かせる気なのだ！？", "face": "surprise", "style": "なみだめ" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "しし座", "comment": "思いきった挑戦がうまくいく日", "lucky": "金色のリボン" },
+        { "rank": 2, "sign": "おひつじ座", "comment": "楽しい誘いに乗ってみて", "lucky": "サンタ帽" },
+        { "rank": 3, "sign": "かに座", "comment": "家でのんびりが幸運を呼ぶ", "lucky": "もこもこ靴下" },
+        { "rank": 4, "sign": "さそり座", "comment": "集中力が高まる一日", "lucky": "ボールペン" },
+        { "rank": 5, "sign": "てんびん座", "comment": "ちょっとした贈り物が喜ばれそう", "lucky": "クッキー" },
+        { "rank": 6, "sign": "おうし座", "comment": "好きな音楽で気分が上がる", "lucky": "ヘッドホン" },
+        { "rank": 7, "sign": "みずがめ座", "comment": "新しいアイデアを書き留めて", "lucky": "メモ帳" },
+        { "rank": 8, "sign": "いて座", "comment": "夜空を見上げると気分すっきり", "lucky": "星のキーホルダー" },
+        { "rank": 9, "sign": "ふたご座", "comment": "友だちとの会話にヒントあり", "lucky": "マグカップ" },
+        { "rank": 10, "sign": "やぎ座", "comment": "ひと休みで調子が整いそう", "lucky": "ハーブティー" },
+        { "rank": 11, "sign": "うお座", "comment": "ゆっくり準備すれば大丈夫", "lucky": "手袋" },
+        { "rank": 12, "sign": "おとめ座", "comment": "温かい飲み物でほっとひと息", "lucky": "ホットミルク" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、しし座ですわ。思いきった挑戦が吉ですの。", "read": "今日のいちいは、ししざですわ。思いきった挑戦が吉ですの。", "face": "smile" },
+        { "who": "itako", "text": "2位はおひつじ座、3位はかに座ですわ。", "read": "にいはおひつじざ、さんいはかにざですわ。" },
+        { "who": "zundamon", "text": "イブにぴったりの結果なのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はおとめ座。温かい飲み物でひと息ですわ。", "read": "じゅうにいはおとめざ。温かい飲み物でひと息ですわ。" },
+        { "who": "zundamon", "text": "ホットミルクでほっこりするのだ〜。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "ankomon", "text": "今日はこのへんで勘弁してあげるもん。", "face": "point" },
+      { "who": "zundamon", "text": "みんな、よいクリスマスイブを過ごすのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
