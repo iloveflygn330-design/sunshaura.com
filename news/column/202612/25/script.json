@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-25",
+  "speed": 1.15,
+  "guest": "zunko",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "メリークリスマスなのだ！ずんだもんなのだ。", "face": "smile" },
+      { "who": "zunko", "text": "メリークリスマス！今日もよろしくね、ずんだもん。", "face": "smile" },
+      { "who": "zundamon", "text": "ケーキより、ずんだ餅が食べたい気分なのだ。", "face": "look" },
+      { "who": "zundamon", "text": "12月25日のVRニュースは4本なのだ。", "read": "じゅうにがつにじゅうごにちのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。アバターのポーズを作るツールなのだ。", "read": "いっぽんめ。アバターのポーズを作るツールなのだ。" },
+      { "who": "zundamon", "text": "Yan-Kさんの「Pose Editor」が発表されたのだ。", "read": "ヤンケーさんの、ポーズエディターが発表されたのだ。" },
+      { "who": "zundamon", "text": "体のパーツをドラッグするだけで、ポーズが作れるのだ。" },
+      { "who": "zunko", "text": "えっ、つまんで動かすだけでいいの？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。スカートや髪もまとめて動くのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "2人のアバターに、手をつながせることもできるのだ。", "read": "ふたりのアバターに、手をつながせることもできるのだ。" },
+      { "who": "zunko", "text": "記念写真のポーズ作りに便利そうだね。", "face": "smile" },
+      { "who": "zundamon", "text": "Toolboxに入っていて、無料で使えるのだ。", "read": "ツールボックスに入っていて、無料で使えるのだ。" },
+      { "who": "zunko", "text": "年末の撮影会の準備にぴったりだね。" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。VRMアバターを見られるビューアーなのだ。", "read": "にほんめ。ブイアールエムアバターを見られるビューアーなのだ。" },
+      { "who": "zundamon", "text": "メルタの「Modely VRM Viewer」が無料公開なのだ。", "read": "メルタの、モデリー、ブイアールエムビューアーが無料公開なのだ。" },
+      { "who": "zundamon", "text": "ブラウザで動くから、インストールも登録もいらないのだ。" },
+      { "who": "zunko", "text": "スマホでも見られるの？", "face": "surprise" },
+      { "who": "zundamon", "text": "見られるのだ。2体を並べて比べることもできるのだ。", "read": "見られるのだ。にたいを並べて比べることもできるのだ。" },
+      { "who": "zundamon", "text": "表情や口の形も、すぐ確認できるのだ。", "face": "smile" },
+      { "who": "zunko", "text": "モデルのデータは外に送られないのかな？", "face": "look" },
+      { "who": "zundamon", "text": "基本はブラウザの中だけで処理されるそうなのだ。" },
+      { "who": "zunko", "text": "それなら気軽に試せて安心だね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。ベースステーションの販売の話なのだ。", "read": "さんぼんめ。ベースステーションの販売の話なのだ。" },
+      { "who": "zundamon", "text": "Bigscreenが、公式に販売を始めたのだ。", "read": "ビッグスクリーンが、公式に販売を始めたのだ。" },
+      { "who": "zundamon", "text": "1台229ドルで、まずはアメリカからなのだ。", "read": "いちだい、にひゃくにじゅうきゅうドルで、まずはアメリカからなのだ。" },
+      { "who": "zunko", "text": "ベースステーションって、Steamでは買えないの？", "read": "ベースステーションって、スチームでは買えないの？", "face": "surprise" },
+      { "who": "zundamon", "text": "Steam Frameの発売で、Steamでの販売は終わったのだ。", "read": "スチームフレームの発売で、スチームでの販売は終わったのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "今はBeyondを買う人だけが、一緒に買えるのだ。", "read": "今はビヨンドを買う人だけが、一緒に買えるのだ。" },
+      { "who": "zundamon", "text": "数週間のうちに、単体でも買えるようにする予定なのだ。" },
+      { "who": "zunko", "text": "ほかの国でも買えるようになるといいね。" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。体を動かして遊ぶパズルゲームなのだ。", "read": "よんほんめ。体を動かして遊ぶパズルゲームなのだ。" },
+      { "who": "zundamon", "text": "Quest 3向けの『Jewels Fit』が早期アクセス開始なのだ。", "read": "クエストスリー向けの、ジュエルズフィットが早期アクセス開始なのだ。" },
+      { "who": "zundamon", "text": "宝石を3つそろえて消す、おなじみのパズルなのだ。", "read": "宝石をみっつそろえて消す、おなじみのパズルなのだ。" },
+      { "who": "zundamon", "text": "でも入れ替えは、パンチやスクワットでやるのだ！", "face": "surprise" },
+      { "who": "zunko", "text": "パズルなのに、いい運動になりそう！", "face": "smile" },
+      { "who": "zundamon", "text": "部屋に盤面を浮かべるMRモードもあるのだ。", "read": "部屋に盤面を浮かべる、エムアールモードもあるのだ。" },
+      { "who": "zundamon", "text": "基本無料で、全部遊ぶには有料プランが必要なのだ。" },
+      { "who": "zunko", "text": "年末年始の食べすぎ対策にもなりそうだね。", "face": "look" },
+      { "who": "zundamon", "text": "ずんだ餅を食べる前に、スクワットするのだ。", "style": "ヘロヘロ" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "やぎ座", "comment": "準備してきたことが実を結ぶ日", "lucky": "手袋" },
+        { "rank": 2, "sign": "うお座", "comment": "やさしい言葉が幸運を呼びます", "lucky": "クリスマスカード" },
+        { "rank": 3, "sign": "ふたご座", "comment": "新しい友達ができそうな予感", "lucky": "マフラー" },
+        { "rank": 4, "sign": "おとめ座", "comment": "整理整頓で気分がすっきり", "lucky": "収納ボックス" },
+        { "rank": 5, "sign": "いて座", "comment": "思い切った挑戦がうまくいく", "lucky": "スニーカー" },
+        { "rank": 6, "sign": "みずがめ座", "comment": "ひらめきを書き留めておこう", "lucky": "付せん" },
+        { "rank": 7, "sign": "おひつじ座", "comment": "体を動かすと運気アップ", "lucky": "ペットボトルの水" },
+        { "rank": 8, "sign": "さそり座", "comment": "ゆっくり過ごすと力がたまる", "lucky": "ホットミルク" },
+        { "rank": 9, "sign": "てんびん座", "comment": "写真撮影で楽しい思い出を", "lucky": "スマホスタンド" },
+        { "rank": 10, "sign": "かに座", "comment": "家族や仲間との時間が吉", "lucky": "ボードゲーム" },
+        { "rank": 11, "sign": "おうし座", "comment": "甘いものでひと休みしよう", "lucky": "ショートケーキ" },
+        { "rank": 12, "sign": "しし座", "comment": "早めに寝ると明日が好調", "lucky": "あたたかい靴下" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "クリスマスの1位は、やぎ座ですわ。", "read": "クリスマスのいちいは、やぎざですわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はうお座、3位はふたご座です。", "read": "にいは、うおざ、さんいは、ふたござです。" },
+        { "who": "zundamon", "text": "やぎ座のみんな、おめでとうなのだ！", "read": "やぎざのみんな、おめでとうなのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はしし座。早めに寝ると明日が好調ですわ。", "read": "じゅうにいは、ししざ。早めに寝ると明日が好調ですわ。" },
+        { "who": "zundamon", "text": "あったかい靴下で、ぐっすり寝るのだ。" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "zunko", "text": "今日も聞いてくれてありがとう。すてきなクリスマスを！", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}

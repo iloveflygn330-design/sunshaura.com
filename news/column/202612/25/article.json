@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-25",
+  "title": "Yan-K Avatar Toolboxにドラッグで使えるポーズ編集ツールほか、今日のVRニュース4本",
+  "category": "アバター・制作",
+  "thumb": "",
+  "intro": "クリスマスの今日は、アバター改変や制作に役立つ無料ツールの話題を中心にお届けします。VRMアバターをブラウザで確認できるビューアーのほか、PC VR用ベースステーションの販売や、体を動かして遊ぶMeta Quest向けパズルゲームの話題も取り上げます。",
+  "items": [
+    {
+      "headline": "Yan-K Avatar Toolboxにポーズ編集ツールが登場",
+      "category": "アバター・制作",
+      "overview": "Yan-Kさんが、Unity上でアバターのポーズを作れる無料ツール「Pose Editor」を発表しました。体のパーツをドラッグして動かすとポーズができあがり、クリップとして保存できます。スカートや髪をまとめて動かしたり、2体のアバターに手をつながせたりもできるとしています。Pose Editorは、複数の制作用ツールをまとめた「Yan-K Avatar Toolbox」に含まれています。",
+      "points": [
+        "ドラッグ操作でアバターのポーズを作って保存できる",
+        "スカートや髪もまとめて動かせ、2体で手をつなぐことも可能",
+        "Toolboxは無料。500円の支援版も中身は同じ",
+        "BOOTHやGitHub、VCCなどで配布されている"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/yan-k-avatar-toolbox-pose-editor-free-release/" }
+      ]
+    },
+    {
+      "headline": "VRMアバターをブラウザで確認できるビューアー無料公開",
+      "category": "アバター・制作",
+      "overview": "3Dコンテンツサービス「Modely」を運営する株式会社メルタが、VRM形式のアバターをブラウザで確認できる「Modely VRM Viewer」を無料で公開しています。インストールや会員登録は不要で、PCとスマートフォンのブラウザで使えます。ファイルをドラッグ＆ドロップするだけで読み込め、2体を並べて比べたり、表情や口の形を確認したりできます。読み込んだモデルやモーションは、任意の音声合成機能を除いてブラウザ内だけで処理されるとしています。",
+      "points": [
+        "インストール・登録不要で、PCとスマホのブラウザで使える",
+        "VRM 0.xと1.0、モーションファイル（.vrma）に対応",
+        "2体の比較、表情や揺れもののボーン表示などができる",
+        "モデルはブラウザ内で処理（任意の音声合成機能を除く）"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/melta-modely-vrm-viewer-release/" }
+      ]
+    },
+    {
+      "headline": "Bigscreen、SteamVRベースステーションの販売を開始",
+      "category": "VR機器・技術",
+      "overview": "VRヘッドセット「Bigscreen Beyond」シリーズを手がけるBigscreenが、HTC製のSteamVRベースステーションの公式販売をアメリカから始めました。価格は1台229ドルです。これまではHTCやValveのSteamストアで売られていましたが、Steam Frameの発売に合わせてSteamでの販売が終わっていました。今は新たにBeyond 2または2eを買う人だけが購入でき、数週間のうちに単体購入や販売国の追加を予定しているとしています。",
+      "points": [
+        "1台229ドルで、SteamVR 2.0に対応したHTC製",
+        "まずはアメリカで、Beyond 2/2eを買う人向けに販売",
+        "数週間以内に単体購入と対応国の拡大を予定",
+        "Steamでの販売終了後の新しい入手先になる"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/bigscreen-steamvr-base-stations-official-sales/" }
+      ]
+    },
+    {
+      "headline": "全身で遊ぶMRパズル『Jewels Fit』早期アクセス開始",
+      "category": "VR機器・技術",
+      "overview": "yt-Studioが、Meta Quest 3と3S向けのゲーム『Jewels Fit』の早期アクセスを12月22日に始めました。宝石を3つそろえて消すパズルで、宝石の入れ替えをパンチやひざ蹴り、スクワットなど体の動きで行います。部屋の中に盤面を浮かべるMRモードのほか、8つのVRワールドで遊べます。基本無料で、すべてのモードを遊ぶにはサブスクリプションへの加入が必要です。",
+      "points": [
+        "パンチやスクワットで宝石を入れ替える3マッチパズル",
+        "部屋で遊ぶMRモードと、8つのVRワールドを収録",
+        "基本無料。全モードは有料プランで、7日間の無料体験あり",
+        "日本語に対応し、オフラインでも遊べる"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/yt-studio-jewels-fit-meta-quest-early-access/" }
+      ]
+    }
+  ],
+  "outro": "年末年始のおうち時間に、アバターの撮影準備や体を動かす遊びを試してみてはいかがでしょうか。メリークリスマス！"
+}
