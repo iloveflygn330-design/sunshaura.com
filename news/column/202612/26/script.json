@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-26",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "みんな、おはようなのだ！ずんだもんなのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "きりたんです。クリスマスも終わって、もう年末ですね。", "face": "normal" },
+      { "who": "zundamon", "text": "12月26日のVRニュースは3本なのだ。", "read": "じゅうにがつにじゅうろくにちのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。ゆっくり霊夢とゆっくり魔理沙が、", "read": "いっぽんめ。ゆっくりれいむと、ゆっくりまりさが、" },
+      { "who": "zundamon", "text": "VRChatのアバターになって発売されたのだ！", "read": "ブイアールチャットのアバターになって、発売されたのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "あの動画でよく見る、まんじゅう頭のふたりですか。", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。原作の許諾をちゃんと得た商品なのだ。", "read": "そうなのだ。げんさくの、きょだくをちゃんと得た商品なのだ。" },
+      { "who": "zundamon", "text": "お店はVRChatのアバターマーケットプレイスなのだ。", "read": "お店は、ブイアールチャットの、アバターマーケットプレイスなのだ。" },
+      { "who": "zundamon", "text": "値段はそれぞれ1200クレジットなのだ。", "read": "値段は、それぞれせんにひゃくクレジットなのだ。" },
+      { "who": "kiritan", "text": "PCでもスマホでも使えるんですか？", "read": "ピーシーでもスマホでも使えるんですか？" },
+      { "who": "zundamon", "text": "両方いけるのだ。吹き出しもつかんで動かせるのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "解説動画ごっこが、はかどりそうですね。", "face": "look" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。ボードゲームのメゾン・ド・ナイトメアが、", "read": "にほんめ。ボードゲームの、メゾンドナイトメアが、" },
+      { "who": "zundamon", "text": "VRChatで遊べるワールドになるのだ。", "read": "ブイアールチャットで遊べる、ワールドになるのだ。" },
+      { "who": "kiritan", "text": "どんなゲームなんですか？" },
+      { "who": "zundamon", "text": "お化けの女の子が住むホラーハウスを建てるのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "形の違う部屋を組み合わせて、経営するのだ。" },
+      { "who": "kiritan", "text": "陣取りっぽい駆け引きもありそう。ちょっと燃えます。", "face": "smile" },
+      { "who": "zundamon", "text": "クラファンが始まって、2月3日までなのだ。", "read": "クラファンが始まって、にがつみっかまでなのだ。" },
+      { "who": "zundamon", "text": "ワールド自体は、もう公開されているのだ。" },
+      { "who": "kiritan", "text": "友だちと集まって遊ぶには、ちょうどいいですね。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。映画ホーム・アローンの家を再現したVRが、", "read": "さんぼんめ。映画ホームアローンの家を再現したブイアールが、" },
+      { "who": "zundamon", "text": "無料で公開されているのだ。" },
+      { "who": "kiritan", "text": "あの、泥棒をこらしめる家ですか。", "face": "surprise" },
+      { "who": "zundamon", "text": "ブラウザで動くから、アプリはいらないのだ。" },
+      { "who": "zundamon", "text": "Questだけじゃなく、PCやスマホでも入れるのだ。", "read": "クエストだけじゃなく、ピーシーやスマホでも入れるのだ。" },
+      { "who": "kiritan", "text": "ミニゲームもあるんですよね？" },
+      { "who": "zundamon", "text": "15種類あって、最大50人で遊べるのだ！", "read": "じゅうごしゅるいあって、さいだいごじゅうにんで遊べるのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "50人で同じ家…。泥棒役がいたら大変ですね。", "read": "ごじゅうにんで同じ家…。泥棒役がいたら大変ですね。", "face": "nihilistic" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "おうし座", "comment": "大掃除で宝物が見つかるかも", "lucky": "ほうき" },
+        { "rank": 2, "sign": "かに座", "comment": "友だちとの約束がうまくいく", "lucky": "カレンダー" },
+        { "rank": 3, "sign": "さそり座", "comment": "新しい遊びにハマりそう", "lucky": "ボードゲーム" },
+        { "rank": 4, "sign": "みずがめ座", "comment": "ひらめきが冴える一日", "lucky": "メモ帳" },
+        { "rank": 5, "sign": "おひつじ座", "comment": "早起きで時間に余裕が", "lucky": "目覚まし時計" },
+        { "rank": 6, "sign": "しし座", "comment": "笑顔が人を呼び寄せる", "lucky": "手鏡" },
+        { "rank": 7, "sign": "やぎ座", "comment": "のんびり過ごすのが吉", "lucky": "ブランケット" },
+        { "rank": 8, "sign": "ふたご座", "comment": "おしゃべりで気分が晴れる", "lucky": "マグカップ" },
+        { "rank": 9, "sign": "うお座", "comment": "写真に良い思い出が残る", "lucky": "カメラ" },
+        { "rank": 10, "sign": "てんびん座", "comment": "少し休むと調子が戻る", "lucky": "ホットココア" },
+        { "rank": 11, "sign": "おとめ座", "comment": "片付けは小さな所から", "lucky": "収納ボックス" },
+        { "rank": 12, "sign": "いて座", "comment": "ゆっくり進めば大丈夫", "lucky": "みかん" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、お願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、おうし座ですわ。大掃除で宝物が見つかるかも。", "read": "今日のいちいは、おうしざですわ。おおそうじで宝物が見つかるかも。", "face": "smile" },
+        { "who": "itako", "text": "2位はかに座、3位はさそり座ですわ。", "read": "にいはかにざ、さんいはさそりざですわ。" },
+        { "who": "zundamon", "text": "大掃除で宝物…僕も部屋を探してみるのだ！", "face": "surprise" },
+        { "who": "itako", "text": "12位はいて座。ゆっくり進めば大丈夫ですわ。", "read": "じゅうにいは、いてざ。ゆっくり進めば大丈夫ですわ。" },
+        { "who": "itako", "text": "ラッキーアイテムは、みかんですわ。", "face": "smile" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今日もありがとうございました。年末、夜ふかしはほどほどに。" },
+      { "who": "zundamon", "text": "きりたんも、ほどほどにするのだ。また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
