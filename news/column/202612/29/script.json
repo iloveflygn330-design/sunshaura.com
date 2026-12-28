@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-29",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんなのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "おはようございます。年末なのに早起きですね。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "12月29日のVRニュースは4本なのだ。", "read": "じゅうにがつにじゅうくにちのブイアールニュースは、よんほんなのだ。" },
+      { "who": "kiritan", "text": "冬休みの予定づくりに、ちょうどよさそうです。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目は、VRChatの新記録なのだ！", "read": "いっぽんめは、ブイアールチャットの新記録なのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "Steamの同時接続が、約9万人になったのだ。", "read": "スチームの同時接続が、やくきゅうまんにんになったのだ。" },
+      { "who": "kiritan", "text": "9万人ですか。それは過去最高なんですか？", "read": "きゅうまんにんですか。それは過去最高なんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。12月26日の記録なのだ。", "read": "そうなのだ。じゅうにがつにじゅうろくにちの記録なのだ。" },
+      { "who": "zundamon", "text": "「超かぐや姫！」のライブと同じ時間帯だったのだ。", "read": "ちょうかぐやひめのライブと、同じ時間帯だったのだ。" },
+      { "who": "kiritan", "text": "じゃあ、全員がライブを見ていたんですか？", "face": "look" },
+      { "who": "zundamon", "text": "そこは分からないのだ。ほかで遊ぶ人もいるのだ。" },
+      { "who": "zundamon", "text": "それにQuest版やスマホ版は入ってないのだ。", "read": "それに、クエストばんや、スマホばんは入ってないのだ。" },
+      { "who": "kiritan", "text": "全部合わせたら、もっと多いわけですね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目は、海に浮かぶ塔のワールドなのだ。", "read": "にほんめは、海に浮かぶ塔のワールドなのだ。" },
+      { "who": "zundamon", "text": "ゲームの塔を再現した、ファンメイドなのだ。" },
+      { "who": "kiritan", "text": "ゲームが元なんですね。ちょっと気になります。", "face": "look" },
+      { "who": "zundamon", "text": "ボートで渡って、30階の屋上まで登れるのだ。", "read": "ボートで渡って、さんじゅっかいの屋上まで登れるのだ。" },
+      { "who": "kiritan", "text": "30階を階段で……わたしには無理そうです。", "read": "さんじゅっかいを階段で……わたしには無理そうです。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "各階に休める部屋があるから大丈夫なのだ。" },
+      { "who": "zundamon", "text": "屋上にはハンググライダーもあるのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "帰りは飛んで降りられるなら、行ってもいいです。" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目は、年末年始のおすすめワールドなのだ。", "read": "さんぼんめは、年末年始のおすすめワールドなのだ。" },
+      { "who": "zundamon", "text": "MoguLiveが6つ紹介しているのだ。", "read": "モグライブが、むっつ紹介しているのだ。" },
+      { "who": "kiritan", "text": "どんなワールドがあるんですか？" },
+      { "who": "zundamon", "text": "1時間くらいで遊べる、SFの冒険ワールドなのだ。", "read": "いちじかんくらいで遊べる、エスエフの冒険ワールドなのだ。" },
+      { "who": "zundamon", "text": "ボクシングで汗をかけるワールドもあるのだ。" },
+      { "who": "kiritan", "text": "冬休みの運動不足には、効きそうですね。", "face": "amazement" },
+      { "who": "zundamon", "text": "Hondaの、道の駅のワールドもあるのだ。", "read": "ホンダの、道の駅のワールドもあるのだ。" },
+      { "who": "kiritan", "text": "わたしは物語のほうから行ってみます。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目は、来年のVRゲームの話なのだ。", "read": "よんほんめは、来年のブイアールゲームの話なのだ。" },
+      { "who": "zundamon", "text": "Road to VRが、注目作を30本まとめたのだ。", "read": "ロードトゥブイアールが、注目作を、さんじゅっぽんまとめたのだ。" },
+      { "who": "kiritan", "text": "30本も。何が入っているんですか？", "read": "さんじゅっぽんも。何が入っているんですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "Beat Saberの新作が、春に出る予定なのだ。", "read": "ビートセイバーの新作が、春に出る予定なのだ。" },
+      { "who": "zundamon", "text": "逆転裁判5のVR版も、来年の予定なのだ。", "read": "ぎゃくてんさいばんファイブの、ブイアールばんも、来年の予定なのだ。" },
+      { "who": "kiritan", "text": "法廷でVR……異議ありって叫ぶんですかね。", "read": "ほうていでブイアール……いぎありって叫ぶんですかね。", "face": "look" },
+      { "who": "zundamon", "text": "PS VR2やPCVRの作品も入っているのだ。", "read": "ピーエスブイアールツーや、ピーシーブイアールの作品も入っているのだ。" },
+      { "who": "kiritan", "text": "来年は積みゲーが増えそうです。", "face": "nihilistic" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "ふたご座", "comment": "新しい場所で楽しい発見", "lucky": "スニーカー" },
+        { "rank": 2, "sign": "しし座", "comment": "思い切った挑戦が実を結ぶ", "lucky": "赤いペン" },
+        { "rank": 3, "sign": "やぎ座", "comment": "家族との時間が力になる", "lucky": "おせんべい" },
+        { "rank": 4, "sign": "うお座", "comment": "好きな音楽で気分が上向き", "lucky": "イヤホン" },
+        { "rank": 5, "sign": "おひつじ座", "comment": "早めの準備でゆとりが生まれる", "lucky": "カレンダー" },
+        { "rank": 6, "sign": "てんびん座", "comment": "人に親切にすると良いことが", "lucky": "のど飴" },
+        { "rank": 7, "sign": "かに座", "comment": "のんびり過ごすと運気回復", "lucky": "こたつ" },
+        { "rank": 8, "sign": "いて座", "comment": "本を読むとひらめきあり", "lucky": "しおり" },
+        { "rank": 9, "sign": "おとめ座", "comment": "整理整とんで気持ちすっきり", "lucky": "収納ボックス" },
+        { "rank": 10, "sign": "みずがめ座", "comment": "温かいごはんで元気チャージ", "lucky": "おみそ汁" },
+        { "rank": 11, "sign": "さそり座", "comment": "ひと休みが次の一歩に", "lucky": "湯たんぽ" },
+        { "rank": 12, "sign": "おうし座", "comment": "ゆっくり進めば明日は上向き", "lucky": "ハンドクリーム" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "1位はふたご座。新しい場所で発見がありますわ。", "read": "いちいは、ふたござ。新しい場所で発見がありますわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はしし座、3位はやぎ座ですわ。", "read": "にいは、ししざ。さんいは、やぎざですわ。" },
+        { "who": "zundamon", "text": "新しい場所なら、さっきの塔に行くといいのだ。" },
+        { "who": "itako", "text": "12位はおうし座。ゆっくり進めば明日は上向きですわ。", "read": "じゅうにいは、おうしざ。ゆっくり進めば、明日は上向きですわ。" },
+        { "who": "zundamon", "text": "おうし座のみんな、昨日は1位だったのだ。元気出すのだ。", "read": "おうしざのみんな、きのうはいちいだったのだ。元気出すのだ。", "face": "surprise" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今日も聞いてくれて、ありがとうございました。" },
+      { "who": "zundamon", "text": "年末も楽しくいくのだ。また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}

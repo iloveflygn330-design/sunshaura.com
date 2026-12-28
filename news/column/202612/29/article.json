@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "title": "VRChatのSteam同時接続が約9万人で過去最高に、ほか今日のVRニュース4本",
+  "category": "その他",
+  "thumb": "",
+  "intro": "年末のVRChatは大にぎわいです。今日は、Steamでの同時接続数が過去最高を更新した話題を中心に、海に浮かぶ塔のファンメイドワールド、年末年始に行きたいワールド特集、2027年に発売予定のVRゲームまとめの4本をお届けします。",
+  "items": [
+    {
+      "headline": "VRChatのSteam同時接続、約9万人で過去最高",
+      "category": "その他",
+      "overview": "VRChatのSteam版の同時接続プレイヤー数が、12月26日に89,979人を記録し、過去最高を更新したと報じられています。数値はSteamの統計サイトSteamDBによるものです。ピークは、アニメ映画『超かぐや姫！』のVRChatライブの開演と同じ時間帯でした。VRChatは2017年2月1日にSteamで公開されており、10周年を目前にした記録となります。",
+      "points": [
+        "Steam版だけの数字で、Quest版やスマホ版は含まれない",
+        "ライブの参加人数そのものを表す数字ではない",
+        "12月31日には bbno$ と Ironmouse の年越しライブも予定",
+        "2027年2月でSteam公開から10周年を迎える"
+      ],
+      "sources": [
+        { "name": "techhelp.ca", "url": "https://techhelp.ca/vrchat-steam-player-record/" },
+        { "name": "GAMES.GG", "url": "https://games.gg/ja/news/vrchatsteam%E3%81%AE%E5%90%8C%E6%99%82%E6%8E%A5%E7%B6%9A%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E6%95%B0%E3%81%A7%E6%96%B0%E8%A8%98%E9%8C%B2/" }
+      ]
+    },
+    {
+      "headline": "海に浮かぶ30階建ての塔「TSUGIHAGI TOWER」",
+      "category": "ワールド",
+      "overview": "サバイバルゲーム『CELESTAY Craft & Slowlife』に登場する拠点の塔を再現した、非公式のファンメイドワールド「TSUGIHAGI TOWER」がMoguLiveで紹介されました。制作は縛（ふぅ）さんです。ボートで海に浮かぶ塔へ渡り、階段で30階の屋上まで登れます。各階には休憩できる部屋があり、屋上にはハンググライダーも置かれています。",
+      "points": [
+        "PC向けのワールド（Questには非対応）",
+        "メニューで当たり判定を切って海中探索もできる",
+        "天気や時間帯も切り替えられる",
+        "原作の開発元もXで好意的に反応している"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/vrchat-world-tsugihagi-tower/" }
+      ]
+    },
+    {
+      "headline": "MoguLiveが年末年始のおすすめワールド6選を公開",
+      "category": "ワールド",
+      "overview": "MoguLiveが、年末年始の休みに行きたいVRChatワールド6つをまとめた記事を公開しました。物語を楽しむSF冒険ワールド「Project Lost Worlds」、Hondaが手がけた茨城県の道の駅の再現ワールド、1対1や大人数で遊べるボクシングワールド「VRC BOXING」などが紹介されています。初心者向けのチュートリアルや、ブランドの公式ワールドも含まれています。",
+      "points": [
+        "「Project Lost Worlds」は約1時間の物語で、続編も予定",
+        "Hondaのワールドでは原付のアバターギミックも",
+        "「VRC BOXING」は体を動かすフィットネスにも",
+        "休み中のワールド巡りの参考になる"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/" }
+      ]
+    },
+    {
+      "headline": "Road to VRが2027年の注目VRゲーム30本を紹介",
+      "category": "VR機器・技術",
+      "overview": "海外のVRニュースサイトRoad to VRが、2027年に楽しみなVRゲーム30本をまとめました。『Beat Saber: Flux』は2027年春にMetaのVRグラス向け、PS VR2の『Already Dead』は3月発売予定です。PCVR対応の『Squadron 42』は2027年6月30日の予定とされています。『逆転裁判5』のVR版も、2027年にMeta Quest向けに登場予定として挙げられています。",
+      "points": [
+        "Quest・PCVR・PS VR2の注目作がまとめて分かる",
+        "Metaの新しいVRグラス向けのタイトルも登場",
+        "発売時期が未定の作品は「まだ先」として別枠で紹介",
+        "来年のVRゲーム選びの参考に"
+      ],
+      "sources": [
+        { "name": "Road to VR", "url": "https://roadtovr.com/vr-games-releasing-2027-quest-steamvr-psvr-2/" }
+      ]
+    }
+  ],
+  "outro": "年越しもVRChatはイベントが目白押しです。混雑に気をつけながら、年末のVRを楽しんでください。"
+}
