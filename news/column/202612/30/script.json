@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-30",
+  "speed": 1.15,
+  "guest": "metan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！ずんだもんなのだ！", "face": "smile" },
+      { "who": "metan", "text": "おはよう。今年もあと2日ね。", "read": "おはよう。今年もあとふつかね。" },
+      { "who": "zundamon", "text": "12月30日のVRニュースは3本なのだ。", "read": "じゅうにがつさんじゅうにちのブイアールニュースは、さんぼんなのだ。" },
+      { "who": "metan", "text": "年越しの話題が多そうね。さっそく聞かせて。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目は「超かぐや姫！」の年越し企画なのだ！", "read": "いっぽんめは、ちょうかぐやひめの年越し企画なのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "VRChatのVRツクヨミワールドで行われるのだ。", "read": "ブイアールチャットの、ブイアールツクヨミワールドで行われるのだ。" },
+      { "who": "zundamon", "text": "大晦日の23時30分に、鳥居のあたりに集合なのだ。", "read": "おおみそかの、にじゅうさんじさんじゅっぷんに、鳥居のあたりに集合なのだ。" },
+      { "who": "metan", "text": "集まって、何が起きるの？", "face": "look" },
+      { "who": "zundamon", "text": "ワールド全体に、除夜の鐘が鳴り響くのだ。" },
+      { "who": "metan", "text": "仮想空間で除夜の鐘なんて、ちょっと風流じゃない。", "face": "smile" },
+      { "who": "zundamon", "text": "ヤチヨからの新年のあいさつも、あるかもなのだ。", "face": "look" },
+      { "who": "metan", "text": "「かも」なのね。期待しすぎないで待つわ。", "face": "amazement" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目は「VThanks年賀状」なのだ。", "read": "にほんめは、ブイサンクス年賀状なのだ。" },
+      { "who": "zundamon", "text": "アバター写真で年賀状を作って送れるのだ。" },
+      { "who": "zundamon", "text": "8種類のペンで、手書きの飾りも付けられるのだ。", "read": "はっしゅるいのペンで、手書きの飾りも付けられるのだ。" },
+      { "who": "metan", "text": "フレンドに送るなら、いつ届くようにできるの？" },
+      { "who": "zundamon", "text": "1月1日の0時に届くよう、予約もできるのだ！", "read": "いちがつついたちのれいじに届くよう、予約もできるのだ！", "face": "smile" },
+      { "who": "metan", "text": "はがき代がかからないのは、正直ありがたいわね。", "face": "eat" },
+      { "who": "zundamon", "text": "運営は株式会社Vで、VRChat公式ではないのだ。", "read": "運営は株式会社ブイで、ブイアールチャット公式ではないのだ。" },
+      { "who": "metan", "text": "そこは覚えておくわ。一枚くらい送ってあげてもいいけど。", "face": "look" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目は、東京タワーのVR体験なのだ。", "read": "さんぼんめは、東京タワーのブイアール体験なのだ。" },
+      { "who": "zundamon", "text": "エベレスト初登頂を追体験できるコンテンツなのだ。" },
+      { "who": "metan", "text": "歩き回るタイプなの？", "face": "surprise" },
+      { "who": "zundamon", "text": "そうなのだ。はしごでクレバスを渡ったりするのだ。" },
+      { "who": "zundamon", "text": "年末年始は、営業時間が延長されるのだ。" },
+      { "who": "zundamon", "text": "1月1日から11日は、朝9時30分から21時までなのだ。", "read": "いちがつついたちからじゅういちにちは、あさくじさんじゅっぷんから、にじゅういちじまでなのだ。" },
+      { "who": "metan", "text": "混みそうだから、予約してから行くのがよさそうね。" },
+      { "who": "zundamon", "text": "寒い季節に雪山体験、気合いが入るのだ！", "face": "smile" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "さそり座", "comment": "決めたことがスムーズに進む日", "lucky": "手帳" },
+        { "rank": 2, "sign": "おとめ座", "comment": "片づけで気分がすっきり", "lucky": "ブラシ" },
+        { "rank": 3, "sign": "うお座", "comment": "久しぶりの人との会話が吉", "lucky": "年賀状" },
+        { "rank": 4, "sign": "かに座", "comment": "家でのんびりが幸運の鍵", "lucky": "毛布" },
+        { "rank": 5, "sign": "しし座", "comment": "写真を撮ると良い思い出に", "lucky": "カメラ" },
+        { "rank": 6, "sign": "おうし座", "comment": "あたたかい食べ物で元気に", "lucky": "おしるこ" },
+        { "rank": 7, "sign": "ふたご座", "comment": "小さな買い物に当たりあり", "lucky": "マグカップ" },
+        { "rank": 8, "sign": "てんびん座", "comment": "音楽を聴くと心が整う", "lucky": "ヘッドホン" },
+        { "rank": 9, "sign": "やぎ座", "comment": "一年の振り返りに良い日", "lucky": "ノート" },
+        { "rank": 10, "sign": "いて座", "comment": "少し遠回りで新発見", "lucky": "マフラー" },
+        { "rank": 11, "sign": "おひつじ座", "comment": "早めの準備で余裕が生まれる", "lucky": "カレンダー" },
+        { "rank": 12, "sign": "みずがめ座", "comment": "ひと休みで運気が回復", "lucky": "温かいお茶" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、さそり座ですわ。決めたことが進む日です。", "read": "今日のいちいは、さそりざですわ。決めたことが進む日です。", "face": "smile" },
+        { "who": "itako", "text": "2位はおとめ座、3位はうお座ですわ。", "read": "にいはおとめざ、さんいはうおざですわ。" },
+        { "who": "zundamon", "text": "うお座のラッキーアイテムは、年賀状なのだ？", "read": "うおざのラッキーアイテムは、年賀状なのだ？", "face": "surprise" },
+        { "who": "itako", "text": "12位はみずがめ座。ひと休みすれば運気は戻りますわ。", "read": "じゅうにいは、みずがめざ。ひと休みすれば運気は戻りますわ。" },
+        { "who": "zundamon", "text": "温かいお茶で、ほっとひと息なのだ。", "face": "smile" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "metan", "text": "今日もありがとう。年越しの準備、忘れないでね。", "face": "smile" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
