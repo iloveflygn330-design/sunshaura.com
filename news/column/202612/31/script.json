@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-31",
+  "speed": 1.15,
+  "guest": "ankomon",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "おはようなのだ！大晦日のずんだもんなのだ。", "face": "smile" },
+      { "who": "ankomon", "text": "今年最後も、あんこもんが来てやったもん。", "face": "point" },
+      { "who": "zundamon", "text": "最後まで張り合ってくるのだ…。", "face": "amazement" },
+      { "who": "zundamon", "text": "12月31日のVRニュースは4本なのだ。", "read": "じゅうにがつさんじゅういちにちのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの年越しライブなのだ！", "read": "いっぽんめ。ブイアールチャットの、年越しライブなのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "出演はbbno$、ゲストはIronmouseなのだ。", "read": "出演は、ベイビーノーマネー。ゲストは、アイアンマウスなのだ。" },
+      { "who": "ankomon", "text": "日本だと何時に始まるの？", "face": "think" },
+      { "who": "zundamon", "text": "日本時間だと元日の13時40分なのだ。", "read": "にほんじかんだと、がんじつの、じゅうさんじよんじゅっぷんなのだ。" },
+      { "who": "zundamon", "text": "スマホやTwitchからも見られるのだ。", "read": "スマホや、ツイッチからも見られるのだ。" },
+      { "who": "zundamon", "text": "VRChatの中で参加すると、限定アイテムがもらえるのだ。", "read": "ブイアールチャットの中で参加すると、限定アイテムがもらえるのだ。" },
+      { "who": "ankomon", "text": "お昼なら、ゆっくり起きても間に合うもん。", "face": "smile" },
+      { "who": "zundamon", "text": "二段ジャンプの小物は1月2日まで誰でも使えるのだ。", "read": "にだんジャンプの小物は、いちがつふつかまで、誰でも使えるのだ。" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。サイバーフォーミュラの展示会なのだ。", "read": "にほんめ。サイバーフォーミュラの、展示会なのだ。" },
+      { "who": "zundamon", "text": "放送35周年を記念して、VRChatで開かれるのだ。", "read": "ほうそう、さんじゅうごしゅうねんを記念して、ブイアールチャットで開かれるのだ。" },
+      { "who": "ankomon", "text": "何が見られるの？", "face": "think" },
+      { "who": "zundamon", "text": "マシンやピット、サーキットを間近で見られるのだ。" },
+      { "who": "zundamon", "text": "1月9日から、入場は無料なのだ。", "read": "いちがつここのかから、入場は無料なのだ。" },
+      { "who": "zundamon", "text": "スマホやPCでも行けて、VR機器はいらないのだ。", "read": "スマホや、ピーシーでも行けて、ブイアール機器はいらないのだ。" },
+      { "who": "ankomon", "text": "レースなら、あんこもんの方が速いもん！", "face": "point", "style": "つよつよ" },
+      { "who": "zundamon", "text": "展示を見るだけなのだ…。", "face": "amazement" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。夜の横丁ワールド、うつろ横丁なのだ。", "read": "さんぼんめ。夜の横丁ワールド、うつろよこちょうなのだ。" },
+      { "who": "zundamon", "text": "大正ロマンと和の町並みを合わせた街なのだ。" },
+      { "who": "zundamon", "text": "提灯や水路、霧がとってもきれいなのだ。", "face": "smile" },
+      { "who": "ankomon", "text": "迷子になったりしないの？", "face": "think" },
+      { "who": "zundamon", "text": "ほぼ一本道だから、のんびり歩けるのだ。" },
+      { "who": "zundamon", "text": "奥には茶屋や天守閣、バーもあるのだ。" },
+      { "who": "zundamon", "text": "ただしPC版だけの対応なのだ。", "read": "ただし、ピーシーばんだけの対応なのだ。" },
+      { "who": "ankomon", "text": "年の瀬に散歩するのに良さそうだもん。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。2026年に一番遊ばれたVRゲームなのだ。", "read": "よんほんめ。にせんにじゅうろくねんに、一番遊ばれたブイアールゲームなのだ。" },
+      { "who": "zundamon", "text": "Steamが4つのランクで発表したのだ。", "read": "スチームが、よっつのランクで発表したのだ。" },
+      { "who": "ankomon", "text": "VRChatは入ってるの？", "read": "ブイアールチャットは、入ってるの？", "face": "surprise" },
+      { "who": "zundamon", "text": "一番上のプラチナに入っているのだ！", "face": "smile", "style": "あまあま" },
+      { "who": "zundamon", "text": "Beat Saberやハーフライフ アリックスも一緒なのだ。", "read": "ビートセイバーや、ハーフライフアリックスも一緒なのだ。" },
+      { "who": "zundamon", "text": "ランクの中は順位なしで、名前順なのだ。" },
+      { "who": "ankomon", "text": "順位がないなら、引き分けってことだもん。", "face": "look" },
+      { "who": "zundamon", "text": "セール中のゲームも多いのだ。" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "やぎ座", "comment": "一年の努力が実を結ぶ日", "lucky": "手帳" },
+        { "rank": 2, "sign": "ふたご座", "comment": "友だちとの会話が弾みそう", "lucky": "年越しそば" },
+        { "rank": 3, "sign": "おひつじ座", "comment": "新しい計画が浮かびそう", "lucky": "カレンダー" },
+        { "rank": 4, "sign": "てんびん座", "comment": "部屋の片付けがはかどる", "lucky": "ほうき" },
+        { "rank": 5, "sign": "うお座", "comment": "のんびり過ごすと運気アップ", "lucky": "こたつ" },
+        { "rank": 6, "sign": "いて座", "comment": "遠くの人から連絡が来そう", "lucky": "スマホスタンド" },
+        { "rank": 7, "sign": "しし座", "comment": "写真に良い思い出が残る", "lucky": "カメラ" },
+        { "rank": 8, "sign": "かに座", "comment": "家族との時間を大切に", "lucky": "みかん" },
+        { "rank": 9, "sign": "みずがめ座", "comment": "夜ふかしは計画的に", "lucky": "あたたかいお茶" },
+        { "rank": 10, "sign": "おとめ座", "comment": "一年をふり返ると発見あり", "lucky": "アルバム" },
+        { "rank": 11, "sign": "さそり座", "comment": "早めの準備で気持ちに余裕", "lucky": "腕時計" },
+        { "rank": 12, "sign": "おうし座", "comment": "ゆっくり休めば新年は好調", "lucky": "ふかふかの毛布" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、今年最後もお願いするのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、やぎ座ですわ。一年の努力が実を結ぶ日です。", "read": "今日のいちいは、やぎざですわ。いちねんの努力が、実を結ぶ日です。", "face": "smile" },
+        { "who": "itako", "text": "続いて2位はふたご座、3位はおひつじ座です。", "read": "続いて、にいは、ふたござ。さんいは、おひつじざです。" },
+        { "who": "zundamon", "text": "締めくくりに良い順位なのだ。" },
+        { "who": "itako", "text": "12位はおうし座。ゆっくり休めば、新年は好調ですわ。", "read": "じゅうにいは、おうしざ。ゆっくり休めば、新年は好調ですわ。" },
+        { "who": "zundamon", "text": "毛布にくるまって、新年に備えるのだ。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "ankomon", "text": "来年こそ、あんこもんが勝つもん。", "face": "point" },
+      { "who": "zundamon", "text": "今年も一年ありがとうなのだ！良いお年をなのだ！", "face": "smile" }
+    ]}
+  ]
+}

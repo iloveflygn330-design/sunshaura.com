@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-31",
+  "title": "VRChatの年越しライブにbbno$とIronmouseが出演ほか、今日のVRニュース4本",
+  "category": "VRChat公式",
+  "thumb": "",
+  "intro": "2026年最後の記事です。今日は、VRChat公式の年越しライブの開始時刻と特典、『新世紀GPXサイバーフォーミュラ』のバーチャル展示会、大正ロマンの夜の横丁ワールド、そしてSteamが発表した2026年に最もプレイされたPC VRゲームの4本をお届けします。",
+  "items": [
+    {
+      "headline": "VRChat公式の年越しライブ、日本時間は元日13時40分から",
+      "category": "VRChat公式",
+      "overview": "VRChat公式の年越しイベントで、ラッパーのbbno$によるカウントダウンライブが行われます。スペシャルゲストとしてVTuberのIronmouseも出演します。開始は米国東部時間12月31日23時40分で、日本時間では1月1日13時40分です。VRChatの中だけでなく、スマートフォンやTwitchからも視聴でき、VR機器がなくても参加できます。",
+      "points": [
+        "日本時間は元日の13時40分スタート",
+        "VRChat内で参加すると限定アイテムがもらえる",
+        "年越しワールドは2000年代のパソコン風デザイン",
+        "二段ジャンプできる小物は1月2日まで誰でも使える"
+      ],
+      "sources": [
+        { "name": "MIXED", "url": "https://mixed-news.com/en/vrchat-new-years-eve-2027-bbno-ironmouse-concert-time/" },
+        { "name": "VRChat（Steamのお知らせ）", "url": "https://store.steampowered.com/news/app/438100/view/737064457493021217?l=tchinese" }
+      ]
+    },
+    {
+      "headline": "『サイバーフォーミュラ』のバーチャル展示会がVRChatで",
+      "category": "イベント",
+      "overview": "放送35周年を迎えるアニメ『新世紀GPXサイバーフォーミュラ』のバーチャル展示会が、2027年1月9日からVRChatで開かれます。会場はAnique株式会社のワールド「Anique Museum」です。作品の世界を再現した空間を歩き回り、マシンやピットエリア、サーキットを観客やチームの目線で間近に見られます。",
+      "points": [
+        "2027年1月9日0時から開催、入場は無料",
+        "スマホ・タブレット・PCでも参加でき、VR機器は不要",
+        "会期中に展示内容が更新される予定",
+        "新規イラストのグッズもAnique Shopで販売予定"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/cyber-formula-vrchat-exhibition/" }
+      ]
+    },
+    {
+      "headline": "大正ロマンの夜の街並み「うつろ横丁」",
+      "category": "ワールド",
+      "overview": "MoguLiveの連載「映えるVRChatワールド」で、ワールド「うつろ横丁 -Utsuro Yokocho-」が紹介されました。作者は、アバター「カルメラ」などで知られるヨネマルさんです。大正時代の雰囲気と和の町並みを合わせた夜の横丁で、提灯や灯籠、水路、霧が幻想的な景色をつくっています。",
+      "points": [
+        "入口から奥までほぼ一本道で散策しやすい",
+        "茶屋や庭園、天守閣、バー「うつろ舟」がある",
+        "入口近くでアバター「カルメラ」の試着ができる",
+        "PC版のみ対応のワールド"
+      ],
+      "sources": [
+        { "name": "MoguLive", "url": "https://www.moguravr.com/vrchat-world-utsuro-yokocho/" }
+      ]
+    },
+    {
+      "headline": "Steamが2026年に最も遊ばれたPC VRゲームを発表",
+      "category": "VR機器・技術",
+      "overview": "Steamが、2026年に最も多くの人に遊ばれたPC VRゲームを発表しました。年間のユニークプレイヤー数をもとに、プラチナ・ゴールド・シルバー・ブロンズの4段階に分けています。最上位のプラチナには、VRChatのほか『Beat Saber』『Half-Life: Alyx』『Gorilla Tag』などが入りました。",
+      "points": [
+        "VRChatは最上位のプラチナ帯に入った",
+        "各段階の中は順位なしで、アルファベット順の並び",
+        "VR非対応のゲームも一部リストに含まれている",
+        "リスト内の多くのゲームがセール中"
+      ],
+      "sources": [
+        { "name": "Road to VR", "url": "https://roadtovr.com/steam-most-played-vr-games-2026-sale-discounts/" }
+      ]
+    }
+  ],
+  "outro": "今年も1年間ありがとうございました。年越しはVRChatで、新しい年をみんなで迎えましょう。"
+}
