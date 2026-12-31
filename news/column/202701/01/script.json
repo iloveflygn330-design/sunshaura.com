@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "speed": 1.15,
+  "guest": "zunko",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "あけましておめでとうなのだ！ずんだもんなのだ。", "face": "smile" },
+      { "who": "zunko", "text": "おめでとうございます。今年もよろしくね、ずんだもん。", "face": "smile" },
+      { "who": "zundamon", "text": "お正月はずんだ餅もいっぱい食べたいのだ。", "face": "smile" },
+      { "who": "zundamon", "text": "1月1日のVRニュースは4本なのだ。", "read": "いちがつついたちのブイアールニュースは、よんほんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatのキーパーソンのお話なのだ。", "read": "いっぽんめ。ブイアールチャットの、キーパーソンのお話なのだ。" },
+      { "who": "zundamon", "text": "5組が、去年と今年について語っているのだ。", "read": "ごくみが、去年と今年について語っているのだ。" },
+      { "who": "zunko", "text": "去年はどんな年だったって言ってるの？" },
+      { "who": "zundamon", "text": "アニメやVTuberとのコラボが増えた年なのだ。", "read": "アニメや、ブイチューバーとのコラボが増えた年なのだ。" },
+      { "who": "zundamon", "text": "お金を払って見る公演も増えたそうなのだ。" },
+      { "who": "zundamon", "text": "AIで、ワールド作りが楽になるって声もあるのだ。", "read": "エーアイで、ワールド作りが楽になるって声もあるのだ。" },
+      { "who": "zunko", "text": "作る人がずっと続けられるといいですね。" },
+      { "who": "zundamon", "text": "今年もにぎやかになりそうなのだ。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目。AIが作ったワールドの記録なのだ。", "read": "にほんめ。エーアイが作ったワールドの記録なのだ。" },
+      { "who": "zundamon", "text": "バーチャル美少女ねむさんが公開したのだ。" },
+      { "who": "zunko", "text": "AIが作ったって、どこまでですか？", "read": "エーアイが作ったって、どこまでですか？", "face": "surprise" },
+      { "who": "zundamon", "text": "BlenderもUnityも、AIが操作したのだ。", "read": "ブレンダーもユニティも、エーアイが操作したのだ。" },
+      { "who": "zundamon", "text": "ねむさんは指示を出していただけなのだ。" },
+      { "who": "zundamon", "text": "3日間、作業はおよそ20時間で完成なのだ。", "read": "みっかかん、作業はおよそ、にじゅうじかんで完成なのだ。" },
+      { "who": "zundamon", "text": "地上404階のドームが舞台の謎解きなのだ。", "read": "ちじょう、よんひゃくよんかいのドームが舞台の、謎解きなのだ。", "face": "look" },
+      { "who": "zunko", "text": "すごい時代になりましたね。", "face": "surprise" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目。12月のおすすめワールドなのだ。", "read": "さんぼんめ。じゅうにがつの、おすすめワールドなのだ。" },
+      { "who": "zundamon", "text": "バーチャルライフマガジンが10個選んだのだ。", "read": "バーチャルライフマガジンが、じゅっこ選んだのだ。" },
+      { "who": "zunko", "text": "どんなワールドがあるんですか？" },
+      { "who": "zundamon", "text": "ピラミッドの中を歩けるワールドがあるのだ。" },
+      { "who": "zundamon", "text": "エンジンを部品から組み立てるワールドもあるのだ。" },
+      { "who": "zunko", "text": "部品はいくつくらいあるの？" },
+      { "who": "zundamon", "text": "なんと1676個なのだ！", "read": "なんと、せんろっぴゃくななじゅうろっこなのだ！", "face": "surprise" },
+      { "who": "zunko", "text": "お正月休みにじっくり挑戦できそうですね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 3, "lines": [
+      { "who": "zundamon", "text": "4本目。2026年のベストVRゲームなのだ。", "read": "よんほんめ。にせんにじゅうろくねんの、ベストブイアールゲームなのだ。" },
+      { "who": "zundamon", "text": "海外のUploadVRが発表したのだ。", "read": "かいがいの、アップロードブイアールが発表したのだ。" },
+      { "who": "zunko", "text": "一番に選ばれたのはどれですか？" },
+      { "who": "zundamon", "text": "サバイバルのInto The Radius 2なのだ。", "read": "サバイバルの、イントゥザレイディアスツーなのだ。" },
+      { "who": "zundamon", "text": "2位はレースゲームのFlatOut 4なのだ。", "read": "にいは、レースゲームのフラットアウトフォーなのだ。" },
+      { "who": "zunko", "text": "年末年始に遊ぶゲームを探すのにいいですね。", "face": "smile" },
+      { "who": "zundamon", "text": "ずんだ餅のゲームは無かったのだ…。", "face": "surprise", "style": "なみだめ" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "おとめ座", "comment": "新しい目標が見つかる日", "lucky": "おみくじ" },
+        { "rank": 2, "sign": "かに座", "comment": "家族との時間で心が温まる", "lucky": "おせち" },
+        { "rank": 3, "sign": "みずがめ座", "comment": "ひらめきが冴えわたる", "lucky": "ノート" },
+        { "rank": 4, "sign": "さそり座", "comment": "初詣で良いことがありそう", "lucky": "お守り" },
+        { "rank": 5, "sign": "しし座", "comment": "笑顔が幸運を呼び込む", "lucky": "鏡餅" },
+        { "rank": 6, "sign": "おうし座", "comment": "おいしい物に出会えそう", "lucky": "お雑煮" },
+        { "rank": 7, "sign": "てんびん座", "comment": "ゆったり過ごすと吉", "lucky": "ブランケット" },
+        { "rank": 8, "sign": "やぎ座", "comment": "小さな計画を立ててみて", "lucky": "手帳" },
+        { "rank": 9, "sign": "うお座", "comment": "懐かしい人と話せそう", "lucky": "年賀状" },
+        { "rank": 10, "sign": "おひつじ座", "comment": "体を動かすとすっきり", "lucky": "スニーカー" },
+        { "rank": 11, "sign": "いて座", "comment": "寄り道で発見がありそう", "lucky": "地図" },
+        { "rank": 12, "sign": "ふたご座", "comment": "のんびり休めば運気回復", "lucky": "温かいお茶" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は新年最初の星座占いなのだ！イタコ、頼むのだ。", "face": "smile" },
+        { "who": "itako", "text": "1位はおとめ座。新しい目標が見つかる日ですわ。", "read": "いちいは、おとめざ。新しい目標が見つかる日ですわ。", "face": "smile" },
+        { "who": "itako", "text": "2位はかに座、3位はみずがめ座です。", "read": "にいは、かにざ。さんいは、みずがめざです。" },
+        { "who": "zundamon", "text": "お正月から運がいいのだ！", "face": "smile" },
+        { "who": "itako", "text": "12位はふたご座。のんびり休めば大丈夫ですわ。", "read": "じゅうにいは、ふたござ。のんびり休めば大丈夫ですわ。" },
+        { "who": "zundamon", "text": "お茶を飲んで、ゆっくりするのだ〜。", "style": "ヘロヘロ" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "zunko", "text": "今年もたくさんのニュースを届けましょうね。", "face": "smile" },
+      { "who": "zundamon", "text": "今年もよろしくなのだ！また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}
