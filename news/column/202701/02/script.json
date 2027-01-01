@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-02",
+  "speed": 1.15,
+  "guest": "kiritan",
+  "sections": [
+    { "type": "opening", "lines": [
+      { "who": "zundamon", "text": "あけましておめでとうなのだ！ずんだもんなのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "おめでとうございます。お正月も夜ふかしでした。", "face": "nihilistic" },
+      { "who": "zundamon", "text": "1月2日のVRニュースは3本なのだ。", "read": "いちがつふつかのブイアールニュースは、さんぼんなのだ。" }
+    ]},
+    { "type": "news", "item": 0, "lines": [
+      { "who": "zundamon", "text": "1本目。VRChatの年越しで、すごい記録が出たのだ。", "read": "いっぽんめ。ブイアールチャットの年越しで、すごい記録が出たのだ。", "face": "surprise" },
+      { "who": "zundamon", "text": "bbno$とIronmouseのライブに、人が集まったのだ。", "read": "ビーボとアイアンマウスのライブに、人が集まったのだ。" },
+      { "who": "zundamon", "text": "公式の発表では、20万人を超えたのだ！", "read": "公式の発表では、にじゅうまんにんを超えたのだ！", "face": "smile" },
+      { "who": "kiritan", "text": "前の記録は、どのくらいだったんですか？", "face": "look" },
+      { "who": "zundamon", "text": "約15万8千人なのだ。大きく更新したのだ。", "read": "やく、じゅうごまんはっせんにんなのだ。大きく更新したのだ。" },
+      { "who": "zundamon", "text": "でも直後にサーバーの障害が起きたのだ。", "face": "surprise", "style": "なみだめ" },
+      { "who": "zundamon", "text": "ログインやフレンド表示が、1時間ほど不安定だったのだ。", "read": "ログインやフレンド表示が、いちじかんほど不安定だったのだ。" },
+      { "who": "kiritan", "text": "人気ゲームの発売日あるあるですね。", "face": "nihilistic" },
+      { "who": "kiritan", "text": "それだけ人が来たなら、うれしい悲鳴でしょう。" }
+    ]},
+    { "type": "news", "item": 1, "lines": [
+      { "who": "zundamon", "text": "2本目は、その年越しライブの続きなのだ。", "read": "にほんめは、その年越しライブの続きなのだ。" },
+      { "who": "zundamon", "text": "入れなかった人に、限定アイテムを追加で配ったのだ。" },
+      { "who": "zundamon", "text": "ハンバーガーを撃ち出す、おもちゃの銃なのだ。", "face": "smile" },
+      { "who": "kiritan", "text": "ハンバーガーを撃つ銃……発想がよく分かりません。", "face": "amazement" },
+      { "who": "zundamon", "text": "bbno$本人も「ごめん」って返していたのだ。", "read": "ビーボ本人も、ごめんって返していたのだ。" },
+      { "who": "zundamon", "text": "アンコール公演は今日の11時45分からなのだ。", "read": "アンコール公演は、今日のじゅういちじよんじゅうごふんからなのだ。" },
+      { "who": "zundamon", "text": "明日の夜21時45分にも、もう1回あるのだ。", "read": "明日の夜、にじゅういちじよんじゅうごふんにも、もういっかいあるのだ。" },
+      { "who": "kiritan", "text": "夜の回なら、わたしでも起きていられますね。", "face": "smile" }
+    ]},
+    { "type": "news", "item": 2, "lines": [
+      { "who": "zundamon", "text": "3本目は、VRで世界の文化遺産を巡る話なのだ。", "read": "さんぼんめは、ブイアールで世界の文化遺産を巡る話なのだ。" },
+      { "who": "zundamon", "text": "CyArkという団体のサイトが、VRに対応したのだ。", "read": "サイアークという団体のサイトが、ブイアールに対応したのだ。" },
+      { "who": "zundamon", "text": "13のガイド付きツアーを、VRで見られるのだ。", "read": "じゅうさんのガイド付きツアーを、ブイアールで見られるのだ。" },
+      { "who": "kiritan", "text": "アプリを入れないといけないんですか？", "face": "look" },
+      { "who": "zundamon", "text": "ブラウザで開くだけで、登録もいらないのだ！", "face": "smile" },
+      { "who": "zundamon", "text": "ヨルダンのペトラなども入っているのだ。" },
+      { "who": "kiritan", "text": "外に出ずに旅行できるのは、正直ありがたいです。", "face": "smile" },
+      { "who": "zundamon", "text": "きりたんらしい感想なのだ。" }
+    ]},
+    { "type": "fortune",
+      "ranking": [
+        { "rank": 1, "sign": "しし座", "comment": "新しい場所で良い出会いあり", "lucky": "お年玉袋" },
+        { "rank": 2, "sign": "うお座", "comment": "のんびり過ごすと運気アップ", "lucky": "こたつ" },
+        { "rank": 3, "sign": "おひつじ座", "comment": "思い切った挑戦が吉", "lucky": "おみくじ" },
+        { "rank": 4, "sign": "ふたご座", "comment": "友だちとの会話が楽しい日", "lucky": "ヘッドセット" },
+        { "rank": 5, "sign": "てんびん座", "comment": "片づけで気分すっきり", "lucky": "ハンドタオル" },
+        { "rank": 6, "sign": "やぎ座", "comment": "今年の目標を書くと吉", "lucky": "手帳" },
+        { "rank": 7, "sign": "かに座", "comment": "家族との時間を大切に", "lucky": "みかん" },
+        { "rank": 8, "sign": "さそり座", "comment": "静かな時間にひらめきあり", "lucky": "ホットココア" },
+        { "rank": 9, "sign": "いて座", "comment": "遠くの景色に元気をもらえる", "lucky": "旅行ガイド" },
+        { "rank": 10, "sign": "おうし座", "comment": "おいしい物で元気チャージ", "lucky": "お雑煮" },
+        { "rank": 11, "sign": "みずがめ座", "comment": "早めの準備で安心な一日", "lucky": "モバイルバッテリー" },
+        { "rank": 12, "sign": "おとめ座", "comment": "ひと休みすれば明日は好調", "lucky": "ずんだ餅" }
+      ],
+      "lines": [
+        { "who": "zundamon", "text": "最後は星座占いなのだ！イタコ、よろしくなのだ。", "face": "smile" },
+        { "who": "itako", "text": "今日の1位は、しし座ですわ。新しい場所で良い出会いがあるでしょう。", "read": "今日のいちいは、ししざですわ。新しい場所で良い出会いがあるでしょう。", "face": "smile" },
+        { "who": "itako", "text": "2位はうお座、3位はおひつじ座ですわ。", "read": "にいはうおざ、さんいはおひつじざですわ。" },
+        { "who": "zundamon", "text": "みんな、おめでとうなのだ！" },
+        { "who": "itako", "text": "12位はおとめ座。ひと休みすれば、明日は好調ですわ。", "read": "じゅうにいはおとめざ。ひと休みすれば、明日は好調ですわ。" },
+        { "who": "zundamon", "text": "ラッキーアイテムはずんだ餅なのだ！ぴったりなのだ。", "face": "smile", "style": "あまあま" }
+      ]
+    },
+    { "type": "ending", "lines": [
+      { "who": "kiritan", "text": "今年もよろしくお願いします。" },
+      { "who": "zundamon", "text": "また明日なのだ！", "face": "smile" }
+    ]}
+  ]
+}

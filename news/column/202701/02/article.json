@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-02",
+  "title": "VRChatの年越しに20万人超、直後にサーバー障害ほか、今日のVRニュース3本",
+  "category": "VRChat公式",
+  "thumb": "",
+  "intro": "年越しのVRChatは、bbno$とIronmouseのライブに人が集まり、同時接続が過去最高を大きく更新しました。今日は、その記録と直後の障害、入れなかった人向けの追加配布とアンコール公演、そしてVRで世界遺産を巡れる無料ツアーの話題をお届けします。",
+  "items": [
+    {
+      "headline": "VRChatの年越しで20万人超、直後にサーバー障害",
+      "category": "VRChat公式",
+      "overview": "ニューヨークの年越し（日本時間1月1日14時）に合わせたbbno$とIronmouseのライブで、VRChatは「20万人を超える人がオンラインになった」と発表しました。これまでの記録は約15万8千人で、大きく更新したことになります。一方、年越し直後の日本時間14時ごろにAPIの障害が起き、ログインやフレンドリスト、インスタンスへの参加などに影響が出ました。障害は15時ごろに解消したと発表されています。",
+      "points": [
+        "これまでの記録約15万8千人を大きく更新",
+        "日本の0時にもSteam版の同時接続が過去最高に",
+        "障害はログインやフレンド表示などに影響し、約1時間で解消",
+        "今回はQuestやスマホからも参加でき、入口が広がった"
+      ],
+      "sources": [
+        { "name": "steamdb.com（日本語）", "url": "https://steamdb.com/ja/steam/vrchat-toshikoshi-20-man-nin" },
+        { "name": "Dexerto", "url": "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/" },
+        { "name": "VR.org", "url": "https://vr.org/articles/this-week-in-vr-2027-01-01" }
+      ]
+    },
+    {
+      "headline": "年越しライブ、追加配布とアンコール公演を実施",
+      "category": "イベント",
+      "overview": "障害でライブに入れなかった人のために、VRChatは限定アイテム「bbno$ Burger Blaster」（ハンバーガーを撃ち出すおもちゃの銃）を、日本時間1月1日17時から17時40分まで、年越しイベントのワールドで追加配布しました。VRChatの公式投稿に、bbno$本人が「my bad」と返す一幕もありました。また、bbno$のステージは日本時間1月2日11時45分と1月3日21時45分の2回、無料でアンコール公演が行われる予定です。",
+      "points": [
+        "入れなかった人向けに限定アイテムを追加配布",
+        "アンコールは1月2日11時45分と3日21時45分（日本時間）",
+        "Twitchでのライブ視聴は8万8千人以上とVRChatが発表",
+        "見逃した人はアンコールで参加するチャンス"
+      ],
+      "sources": [
+        { "name": "steamdb.com（日本語）", "url": "https://steamdb.com/ja/steam/vrchat-toshikoshi-20-man-nin" },
+        { "name": "steamdb.com（英語）", "url": "https://steamdb.com/en/steam/vrchat-200000-new-years-eve" },
+        { "name": "stupidDOPE", "url": "https://stupiddope.com/2027/01/vrchat-tops-200000-users-as-bbno-and-ironmouse-crash-the-new-year-concert/" }
+      ]
+    },
+    {
+      "headline": "世界の文化遺産をVRで巡る無料ツアーがQuestなどに対応",
+      "category": "VR機器・技術",
+      "overview": "文化遺産を3Dで記録している非営利団体CyArkの無料サイト「Tapestry」が、VRヘッドセットでの見学に対応しました。約80ある体験のうち、5大陸にまたがる13のガイド付きツアーがVR向けに作られています。WebXRを使うため、Meta Questのブラウザや、Apple Vision ProのSafariから、登録やアプリのダウンロードなしで見られます。",
+      "points": [
+        "無料・アカウント登録なしで、ブラウザから入れる",
+        "米国のクリフ・パレスやヨルダンのペトラなどを収録",
+        "テレポート移動や解説ポイントは今後追加予定",
+        "おうちで年末年始の「VR旅行」にも使える"
+      ],
+      "sources": [
+        { "name": "UploadVR", "url": "https://www.uploadvr.com/tapestry-brings-virtual-tours-to-meta-quest-apple-vision-pro/" }
+      ]
+    }
+  ],
+  "outro": "アンコール公演は今日と明日にもあります。年越しに入れなかった人は、この機会にのぞいてみてください。"
+}
